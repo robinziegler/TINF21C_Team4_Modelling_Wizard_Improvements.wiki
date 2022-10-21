@@ -13,6 +13,14 @@ This project is a product of the course "Software Engineering" at Baden-Wuerttem
 
 
 ## Design and Software development by
+- [Dana Frey](https://github.com/DanaFrey)
+- [Fabian Kreuzer](https://github.com/Fabiankreuzer)
+- [Nils Hoffmann](https://github.com/HoffmannNils)
+- [Maximilian Trumpp](https://github.com/maximiliantrumpp)
+- [Michael Grote](https://github.com/michi3214)
+- [Robin Ziegler](https://github.com/robinziegler)
+
+## Previous developement by
 - TINF17C DHBW Stuttgart
 - Master Student Raj Kumar Pulaparthi, Otto-von-Guericke University Magdeburg
 - TINF19C DHBW Stuttgart
