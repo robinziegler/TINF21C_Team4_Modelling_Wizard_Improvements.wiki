@@ -37,67 +37,68 @@ All Business Processes are included in the old [wiki](https://github.com/H4CK3R-
 |Triggering event|When the user opens the application and uses the 'new device'.|
 
 ### 3.2.2 <UC.002> Create device in advanced mode
-|Use Caces Objective||
+|Use Caces Objective|User in advanced mode wants to create a device by inserting the data manually into the user interface of the application and by manually adding device interfaces.|
 |--|--|
-|System Boundary||
-|Precondition||
-|Postcondition on success||
-|Contributed user||
-|Triggering event||
+|System Boundary|The application itself.|
+|Precondition|The user needs to know the minimal required parameters for the device. If it’s a complex device, the user needs to know which interfaces are included. The program needs to be opened on the user’s system.|
+|Postcondition on success|The entered data is displaced completely and correctly. The user needs to easily find where to edit which parameter or where to add or remove interfaces.|
+|Contributed user|Every end-user of the application in advanced mode.|
+|Triggering event|When the user opens the application and uses the ‘new device’ button.|
 
 ### 3.2.3 <UC.003> Edit device in easy mode
-|Use Caces Objective||
+|Use Caces Objective|User in easy mode wants to edit a device by inserting the changed data manually into the user interface of the application.|
 |--|--|
-|System Boundary||
-|Precondition||
-|Postcondition on success||
-|Contributed user||
-|Triggering event||
+|System Boundary|The application itself.|
+|Precondition|The program needs to be opened on the user’s system and the file needs to be opened.|
+|Postcondition on success|The entered data is displayed completely and correctly. The user needs to easily find where to edit which parameter.|
+|Contributed user|Every end-user of the application in easy mode.|
+|Triggering event|When the user opens the application and opens a file by using the ‘open’ button in easy mode.|
 
 ### 3.2.4 <UC.004> Edit device in advanced mode
-|Use Caces Objective||
+|Use Caces Objective|User in advanced mode wants to edit a device by inserting the changed data manually into the user interface of the application and by manually adding or removing interfaces.|
 |--|--|
-|System Boundary||
-|Precondition||
-|Postcondition on success||
-|Contributed user||
-|Triggering event||
+|System Boundary|The application itself.|
+|Precondition|The user needs to know the minimal required parameters for the device. The program needs to be opened on the user’s system.|
+|Postcondition on success|The entered data is displaced completely and correctly. The user needs to easily find where to edit which parameter or where to add or remove interfaces.|
+|Contributed user|Every end-user of the application in advanced mode.|
+|Triggering event|When the user opens the application and opens a file by using the ‘open’ button in advanced mode.|
 
 ### 3.2.5 <UC.005> Export device
-|Use Caces Objective||
+|Use Caces Objective|The user wants to export a created or edited device.|
 |--|--|
-|System Boundary||
-|Precondition||
-|Postcondition on success||
-|Contributed user||
-|Triggering event||
+|System Boundary|The application itself.|
+|Precondition|The user has created/added or loaded a device.|
+|Postcondition on success|The entered data is displayed completely and correctly. The user has one device opened.|
+|Contributed user|Every end-user of the application.|
+|Triggering event|When the user uses the ‘export’ button.|
 
 ### 3.2.6 <UC.006> Format output as CAEX version 2.15/3.0
-|Use Caces Objective||
+|Use Caces Objective|The user wants to save a created or edited device.|
 |--|--|
-|System Boundary||
-|Precondition||
-|Postcondition on success||
-|Contributed user||
-|Triggering event||
+|System Boundary|The application itself.|
+|Precondition|The user has created/added or loaded a device.|
+|Postcondition on success|The entered data is displayed completely and correctly. The user has one device opened.|
+|Contributed user|Every end-user of the application in advanced mode.|
+|Triggering event|When the user uses the ‘save' button.|
 
 ### 3.2.7 <UC.007> Load interfaces from library
-|Use Caces Objective||
+|Use Caces Objective|The user wants to import an existing library.|
 |--|--|
-|System Boundary||
-|Precondition||
-|Postcondition on success||
-|Contributed user||
-|Triggering event||
+|System Boundary|The application itself.|
+|Precondition|The user needs a correct library file. The program needs to be opened on the user’s system.|
+|Postcondition on success|The entered library is displayed completely and correctly. All imported interfaces should be displayed.|
+|Contributed user|The entered library is displayed completely and correctly. All imported interfaces should be displayed.|
+|Triggering event|When the user opens the application and uses the ‘import interface’ button.|
 
 ### 3.2.8 <UC.008> Add attachment for the device
-|Use Caces Objective||
+|Use Caces Objective|User wants to add an attachment to an opened device.|
 |--|--|
-|System Boundary||
-|Precondition||
-|Postcondition on success||
-|Contributed user||
-|Triggering event||
+|System Boundary|The application itself.|
+|Precondition|The user needs an attachment. The program needs to be opened on the user’s system.|
+|Postcondition on success|The attachment is attached to the device.|
+|Contributed user|Every end-user of the application.|
+|Triggering event|When the user opens the application and uses the ‘Add Attachment’ button to add an attachment.
+              |
 
 ## 3.3 Features
 In this chapter, the definable features are described and illustrated with figures.
