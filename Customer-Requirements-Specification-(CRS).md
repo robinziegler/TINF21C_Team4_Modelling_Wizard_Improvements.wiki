@@ -100,8 +100,16 @@ All Business Processes are included in the old [wiki](https://github.com/H4CK3R-
 |Triggering event||
 
 ## 3.3 Features
-### 3.3.1 /LF/
-Description
+In this chapter, the definable features are described and illustrated with figures.
+
+### 3.3.1 /LF/Import
+The application should be able to import a file by the absolute path to the file
+
+### 3.3.2 /LF/FileValidation
+The system shall be able to detect wrongly formatted imported files and throw an error to the user.
+
+## 3.3.2 /LF30/ErrorHandling
+The system shall be able to handle errors (unexpected shut down, wrongly formatted files, ...) and throw an error to the user.
 
 # 4.Product Data
 ## 4.1
