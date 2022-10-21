@@ -27,7 +27,7 @@ An IODD (IO Device Description) file describes the sensor and actuator of a plan
 All Business Processes are included in the old [wiki](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/blob/04980943011ff843bdf6ded0b3f02ac33294d35e/PROJECT/CRS/TINF20C_CRS_ModellingDevices_Team_1_0v1-2.pdf) of the application. Due to the requirement to fix the bugs and improve usability, now new business processes have emerged.
 
 ## 3.2 Use Cases
-### <UC.001> Create device in easy mode
+### 3.2.1 <UC.001> Create device in easy mode
 |Use Caces Objective|User in easy mode wants to create a device by inserting the data manually into the user interface of the application|
 |--|--|
 |System Boundary|The application itself|
@@ -36,46 +36,68 @@ All Business Processes are included in the old [wiki](https://github.com/H4CK3R-
 |Contributed user|Every end-user of the application in easy mode.|
 |Triggering event|When the user opens the application and uses the 'new device'.|
 
-### 3.2.2 
-|Related Business Process|<>|
-|--|--|
+### 3.2.2 <UC.002> Create device in advanced mode
 |Use Caces Objective||
+|--|--|
 |System Boundary||
 |Precondition||
 |Postcondition on success||
 |Contributed user||
 |Triggering event||
 
-### 3.2.3 
-|Related Business Process|<>|
-|--|--|
+### 3.2.3 <UC.003> Edit device in easy mode
 |Use Caces Objective||
+|--|--|
 |System Boundary||
 |Precondition||
 |Postcondition on success||
 |Contributed user||
 |Triggering event||
 
-### 3.2.4 
-|Related Business Process|<>|
-|--|--|
+### 3.2.4 <UC.004> Edit device in advanced mode
 |Use Caces Objective||
+|--|--|
 |System Boundary||
 |Precondition||
 |Postcondition on success||
 |Contributed user||
 |Triggering event||
 
-### 3.2.5 
-|Related Business Process|<>|
-|--|--|
+### 3.2.5 <UC.005> Export device
 |Use Caces Objective||
+|--|--|
 |System Boundary||
 |Precondition||
 |Postcondition on success||
 |Contributed user||
 |Triggering event||
 
+### 3.2.6 <UC.006> Format output as CAEX version 2.15/3.0
+|Use Caces Objective||
+|--|--|
+|System Boundary||
+|Precondition||
+|Postcondition on success||
+|Contributed user||
+|Triggering event||
+
+### 3.2.7 <UC.007> Load interfaces from library
+|Use Caces Objective||
+|--|--|
+|System Boundary||
+|Precondition||
+|Postcondition on success||
+|Contributed user||
+|Triggering event||
+
+### 3.2.8 <UC.008> Add attachment for the device
+|Use Caces Objective||
+|--|--|
+|System Boundary||
+|Precondition||
+|Postcondition on success||
+|Contributed user||
+|Triggering event||
 
 ## 3.3 Features
 ### 3.3.1 /LF/
