@@ -1,5 +1,5 @@
 # Table of contents
-<!-- toc -->
+__TOC__
 
 # Changelog
 |Version|Date|Author|Comment|
