@@ -22,21 +22,75 @@ moveable objects, which is called Kinematics.
 and I/O connections are implemented via this format.
 An IODD (IO Device Description) file describes the sensor and actuator of a plant or component. It also contains information on identify, parameters, process data, communication and more. It is written in XML-format, same as AML, which ensures a conversion.
 
-# 3. Business Process
+# 3. Product Usage
+## 3.1 Business Process
+All Business Processes are included in the [old wiki](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/blob/04980943011ff843bdf6ded0b3f02ac33294d35e/PROJECT/CRS/TINF20C_CRS_ModellingDevices_Team_1_0v1-2.pdf).
 
-
-# 4. Use Cases
+## 3.2 Use Cases
+### 3.2.1 
 |Related Business Process|<>|
 |--|--|
-|||
-# 5. Features
+|Use Caces Objective||
+|System Boundary||
+|Precondition||
+|Postcondition on success||
+|Contributed user||
+|Triggering event||
 
-# 6. Other Product Characteristics
+### 3.2.2 
+|Related Business Process|<>|
+|--|--|
+|Use Caces Objective||
+|System Boundary||
+|Precondition||
+|Postcondition on success||
+|Contributed user||
+|Triggering event||
 
-# 7. Prototype of the UI 
-## 7.1 Prototype of the UI in easy mode
+### 3.2.3 
+|Related Business Process|<>|
+|--|--|
+|Use Caces Objective||
+|System Boundary||
+|Precondition||
+|Postcondition on success||
+|Contributed user||
+|Triggering event||
 
-## 7.2 Prototype of the UI in advanced mode
+### 3.2.4 
+|Related Business Process|<>|
+|--|--|
+|Use Caces Objective||
+|System Boundary||
+|Precondition||
+|Postcondition on success||
+|Contributed user||
+|Triggering event||
+
+### 3.2.5 
+|Related Business Process|<>|
+|--|--|
+|Use Caces Objective||
+|System Boundary||
+|Precondition||
+|Postcondition on success||
+|Contributed user||
+|Triggering event||
+
+
+## 3.3 Features
+### 3.3.1 /LF/
+Description
+
+# 4.Production Data
+##4.1
+
+# 5. Other Product Characteristics
+
+# 6. Prototype of the UI 
+## 6.1 Prototype of the UI in easy mode
+
+## 6.2 Prototype of the UI in advanced mode
 
 
 
