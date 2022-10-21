@@ -103,15 +103,50 @@ All Business Processes are included in the old [wiki](https://github.com/H4CK3R-
 ### 3.3.1 /LF/
 Description
 
-# 4.Production Data
-##4.1
+# 4.Product Data
+## 4.1
 
-# 5. Other Product Characteristics
+# 5. Bug Fixes
+[/BUG10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/5)
 
-# 6. Prototype of the UI 
+[/BUG20/OpenSavedFile](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/12)
+
+# 6. Prototypes of the UI 
 ## 6.1 Prototype of the UI in easy mode
 
 ## 6.2 Prototype of the UI in advanced mode
 
+# 7. Enhancements
+[/ENH10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/13)
+
+[/ENH20/DeviceName](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/11)
+
+[/ENH30/EasyMode](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/10)
+
+[/ENH40/ErrorHandeling](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/9)
+
+[/ENH50/RemoveInputFields](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/8)
+
+[/ENH60/SaveButtons](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/7)
+
+[/ENH70/OpenAndImport](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/6)
+
+# 7. References
+[1][GitHub Repository from TINF20C](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices)
+
+# 8. Glossary
+AML Automation Markup Language is an open standard data format for storing and exchanging plant planning data
+
+AML DD AML Device Description
+
+AMLX AML Package
+
+CAEX Computer-Aided Engineering Exchange
+
+CLI Command Line Interface
+
+GUI Graphical User Interface
+
+IODD Input/Output Device Description
 
 
