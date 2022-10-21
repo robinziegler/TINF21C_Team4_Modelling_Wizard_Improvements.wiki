@@ -108,8 +108,24 @@ The application should be able to import a file by the absolute path to the file
 ### 3.3.2 /LF/FileValidation
 The system shall be able to detect wrongly formatted imported files and throw an error to the user.
 
-## 3.3.2 /LF30/ErrorHandling
+## 3.3.3 /LF30/ErrorHandling
 The system shall be able to handle errors (unexpected shut down, wrongly formatted files, ...) and throw an error to the user.
+
+## 3.3.4 /LF40/GUI
+
+The system should display a graphical user interface after startup of the standalone application. The user will interact with this GUI for every other functionality of the application. For this, the application has to be converted from a plugin to a full application on its own.
+
+## 3.3.5 /LF50/ Display device in a readable way
+When a device is loaded or created the attributes of the element should be displayed directly and easily readable for the user.
+
+## 3.3.6 /LF60/ Edit device
+When the attributes of a loaded device are displayed to the user, the user should be able to edit every attribute he wants to change.
+
+## 3.3.7 /LF70/ Create device
+When the application is started, the user should be able to create a new and empty device model.
+
+## 3.3.8 /LF80/ Export device
+When the user has edited a device, he should be able to save the device to a file.
 
 # 4.Product Data
 ## 4.1
