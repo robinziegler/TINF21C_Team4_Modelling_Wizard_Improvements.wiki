@@ -26,6 +26,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user opens the application and uses the 'New' function to create a new device|
 
+
 ![image](https://user-images.githubusercontent.com/96415701/197347594-296780b9-f434-47c6-9022-0745f64c37f6.png)
 
 
