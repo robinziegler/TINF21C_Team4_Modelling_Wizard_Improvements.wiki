@@ -143,7 +143,7 @@ When the user has edited a device, he should be able to save the device to a fil
 
 # 5. Bug fixes
 [/BUG10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/5)
-[/BUG20/OpenFixedFiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/12)
+[/BUG20/OpenSavedFiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/12)
 
 # 6. References
 * [SRS by Repository of TINF20C](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/wiki/1.-Software-Requirements--Specification#UC3 )
