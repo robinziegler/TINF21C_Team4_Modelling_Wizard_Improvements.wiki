@@ -31,6 +31,13 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 
 ## 2.2 <UC.002> Save device
 
+|Use Case's Objective:|User wants to save a device by either using the ‘Save’ or the ‘Save & Close’ function|
+| -- | -- |
+|System Boundary:|The application itself|
+| -- | -- |
+| -- | -- |
+| -- | -- |
+| -- | -- |
 
 
 ## 2.3 <UC.003> Create interface or load interface from library
