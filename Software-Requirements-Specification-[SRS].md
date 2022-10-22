@@ -34,17 +34,37 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Use Case's Objective:|User wants to save a device by either using the ‘Save’ or the ‘Save & Close’ function|
 | -- | -- |
 |System Boundary:|The application itself|
-| -- | -- |
-| -- | -- |
-| -- | -- |
-| -- | -- |
+|Precondition:|The user created a device|
+|Postcondition on success:|The user created or loaded at least one device successfully|
+|Involved Users:|Every end-user of the application|
+|Triggering Event:|When the user has an opened device which the user wants to save|
+
+![image](https://user-images.githubusercontent.com/96415701/197352339-9ddffa87-4235-4a3b-83f2-ba612f723fb5.png)
+
 
 
 ## 2.3 <UC.003> Create interface or load interface from library
 
+|Use Case's Objective:|Creating a device interface by inserting the data manually into the user interface. Or to add an interface from one of the existing libraries
+| -- | -- |
+|System Boundary:|The application itself|
+|Precondition:|The user needs to have the minimal required data for the device or interface to be added.|
+|Postcondition on success:|The user has submitted the specific data completely and correctly|
+|Involved Users:|The user has submitted the specific data completely and correctly|
+|Triggering Event:|When the user wants to add or create a device interface|
+
+![image](https://user-images.githubusercontent.com/96415701/197352429-519841d5-a427-4458-92ab-59d103122484.png)
+
 
 ## 2.4 <UC.004> View device data and device interface data
 
+|Use Case's Objective:|After at least one device was successfully created, the device data should be visible and editable on the user interface|
+| -- | -- |
+|System Boundary:|The application itself|
+|Precondition:|The user created or loaded a device|
+|Postcondition on success:| -- |
+| -- | -- |
+| -- | -- |
 
 ## 2.5 <UC.005> Add attachments to device
 
