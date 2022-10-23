@@ -4,13 +4,25 @@
 | -- | -- | -- | -- |
 |0.1|07.10.2022|Dana Frey|created|
 |0.2|14.10.2022|Dana Frey|Added ‘Introduction’ and ‘Use Cases’|
-|0.3|17.10.2022|Dana Frey|Added Features|
+|0.3|17.10.2022|Dana Frey|Added 'Features'|
 |0.4|21.10.2022|Dana Frey|reworks|
+|0.5|23.10.2022|Dana Frey|Added 'Enhancements' and did reworks|
 
 # 1. Introduction
 
 Our project deals with the already existing program called „Modelling Wizard“. The program can create a device model in a graphical user interface (GUI). It is possible to add device interfaces (such as physical ports) or file attachments to the created device model. If the user already owns descriptive files, those files can be used to create a device model as well. The current version of the Modelling Wizard is capable of handling AMLX, AML, EDZ, IODD and GSD imports and CAEX version 2.15/3.0 exports.
 The goal of our project is to create a more user-friendly version of the Modelling Wizard which includes an improved version of the GUI as well as fixing bugs and refactoring the code by the team beforehand.
+
+## 1.1 Product Environment
+
+AutomationML (AML) is the short form of Automation MarkUp Language and is used to describe parts of automation plants as objects. These objects can consist of multiple other objects and can be part of a larger assembly of objects. That way AML can be used to describe a single screw or an entire robot with the necessary level of detail. AML makes use of various standards to describe the following plant components:
+
+1.	CAEX (Computer Aided Engineering Exchange) to describe attributes of objects and their relations in a hierarchical structure. This is called a system topology. In this respect, CAEX forms the overarching integration framework of AutomationML.
+2.	COLLADA to describe the geometry and 3D Models of an object
+3.	COLLADA also integrates motion planning. It describes the connections and relations of moveable objects, which is called Kinematics.
+4.	PLCopen XML describes the logic. Internal behavior and states if objects, action-sequences and I/O connections are implemented via this format. An IODD (IO Device Description) file describes the sensor and actuator of a plant or component. It also contains information on identify, parameters, process data, communication and more. It is written in XML-format, same as AML, which ensures a conversion.
+
+
 
 
 # 2. Use Cases
@@ -145,10 +157,19 @@ When the user has edited a device, he should be able to save the device to a fil
 [/BUG10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/5)
 [/BUG20/OpenSavedFiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/12)
 
-# 6. References
+# 6. Enhancements
+[/ENH/10]()
+[/ENH/20]()
+[/ENH/30]()
+[/ENH/40]()
+[/ENH/50]()
+[/ENH/60]()
+[/ENH/70]()
+
+# 7. References
 * [SRS by Repository of TINF20C](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/wiki/1.-Software-Requirements--Specification#UC3 )
 
-# 7. Glossary
+# 8. Glossary
 
 |AML|Automation Markup Language is an open standard data format for storing and exchanging plant planning data|
 | -- |     -- |
