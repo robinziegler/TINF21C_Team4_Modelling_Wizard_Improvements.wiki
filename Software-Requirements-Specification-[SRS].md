@@ -158,13 +158,13 @@ When the user has edited a device, he should be able to save the device to a fil
 [/BUG20/OpenSavedFiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/12)
 
 # 6. Enhancements
-[/ENH/10]()
-[/ENH/20]()
-[/ENH/30]()
-[/ENH/40]()
-[/ENH/50]()
-[/ENH/60]()
-[/ENH/70]()
+[/ENH/10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/13)
+[/ENH/20/DeviceName](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/11)
+[/ENH/30/EasyMode](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/10)
+[/ENH/40/ErrorHandling](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/9)
+[/ENH/50/RemoveFileInputs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/8)
+[/ENH/60/SaveButtons](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/7)
+[/ENH/70/OpenAndImport](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/6)
 
 # 7. References
 * [SRS by Repository of TINF20C](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/wiki/1.-Software-Requirements--Specification#UC3 )
