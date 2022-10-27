@@ -126,7 +126,8 @@ The system shall be able to handle errors (unexpected shut down, wrongly formatt
 
 The system should display a graphical user interface after startup of the standalone application. The user will interact with this GUI for every other functionality of the application. For this, the application must be converted from a plugin to a full application on its own.
 
--missing picture of GUI (get from Max-
+GUI in easy mode:
+![image](https://user-images.githubusercontent.com/96415701/198368049-ee5204db-92a5-42d2-9af4-f271c6bd99a3.png)
 
 ## 3.1.5 <LF15> Display device in a readable way
 
