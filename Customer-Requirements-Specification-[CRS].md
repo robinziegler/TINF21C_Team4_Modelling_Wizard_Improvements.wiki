@@ -138,10 +138,10 @@ When the user has edited a device, he should be able to save the device to a fil
 
 # 6. Prototypes of the UI 
 ## 6.1 Prototype of the UI in easy mode
-![EasyMode](https://user-images.githubusercontent.com/96117277/198146355-a11f031b-2e51-4344-92b0-937a2492c4de.jpg)
+![AdvancedMode](https://user-images.githubusercontent.com/96117277/198146532-2bb52457-4921-46b4-a2c4-445847c0cce6.jpg)
 
 ## 6.2 Prototype of the UI in advanced mode
-![AdvancedMode](https://user-images.githubusercontent.com/96117277/198146532-2bb52457-4921-46b4-a2c4-445847c0cce6.jpg)
+![EasyMode](https://user-images.githubusercontent.com/96117277/198146355-a11f031b-2e51-4344-92b0-937a2492c4de.jpg)
 
 # 7. Enhancements
 [/ENH10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/13)
