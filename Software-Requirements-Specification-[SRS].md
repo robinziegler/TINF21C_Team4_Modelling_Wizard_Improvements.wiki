@@ -2,11 +2,11 @@
 
 |Version|Date|Author|Comment|
 | -- | -- | -- | -- |
-|0.1|07.10.2022|Dana Frey|created|
-|0.2|14.10.2022|Dana Frey|Added ‘Introduction’ and ‘Use Cases’|
-|0.3|17.10.2022|Dana Frey|Added 'Features'|
-|0.4|21.10.2022|Dana Frey|reworks|
-|0.5|23.10.2022|Dana Frey|Added 'Enhancements' and did reworks|
+|0.1|07.10.2022|[Dana Frey](https://github.com/DanaFrey)|created|
+|0.2|14.10.2022|[Dana Frey](https://github.com/DanaFrey)|Added ‘Introduction’ and ‘Use Cases’|
+|0.3|17.10.2022|[Dana Frey](https://github.com/DanaFrey)|Added 'Features'|
+|0.4|21.10.2022|[Dana Frey](https://github.com/DanaFrey)|reworks|
+|0.5|23.10.2022|[Dana Frey](https://github.com/DanaFrey)|Added 'Enhancements' and did reworks|
 
 # 1. Introduction
 
