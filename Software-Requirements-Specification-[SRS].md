@@ -129,6 +129,10 @@ The system should display a graphical user interface after startup of the standa
 GUI in easy mode:
 ![image](https://user-images.githubusercontent.com/96415701/198368049-ee5204db-92a5-42d2-9af4-f271c6bd99a3.png)
 
+GUI in advanced mode:
+![image](https://user-images.githubusercontent.com/96415701/198368274-31b90d77-8c9d-4c3b-a896-dc7238a1e8a6.png)
+
+
 ## 3.1.5 <LF15> Display device in a readable way
 
 When a device is loaded or created the attributes of the element should be displayed directly and easily readable for the user.
