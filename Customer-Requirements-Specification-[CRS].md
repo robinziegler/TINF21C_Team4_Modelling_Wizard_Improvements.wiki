@@ -7,7 +7,7 @@
 |V0.1|15.10.2022|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Created first version|
 |V0.2|18.10.2022|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Edit|
 |V0.3|21.10.2022|[Maximilian Trumpp](https://github.com/maximiliantrumpp)||
-
+|V1.0|28.10.2022|[Maximilian Trumpp](https://github.com/maximiliantrumpp)||
 
 # 1. Goal
 The Goal is to revise the whole application. The focus should be on the revision of the UI and on the improve of the usability of the application. To improve the usability of the app, more parts of the easy mode should be moved to the advanced mode. Future more some functions, which are available over two menu points, with different options, should be bundled into one menu point. The normal user just wants to create or import an existing device and change single values and not wants to create a complex device. For a better usability its necessary to refractor the hole code, with the refactoring of the code the existing bugs needs to be fixed. In the case of an error the customers wished to be better informed and if possible, to directly jump with the cursor into the field, where the error was triggered.
