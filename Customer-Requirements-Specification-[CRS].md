@@ -143,21 +143,6 @@ When the user has edited a device, he should be able to save the device to a fil
 ## 6.2 Prototype of the UI in advanced mode
 ![EasyMode](https://user-images.githubusercontent.com/96117277/198146355-a11f031b-2e51-4344-92b0-937a2492c4de.jpg)
 
-# 7. Enhancements
-[/ENH10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/13)
-
-[/ENH20/DeviceName](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/11)
-
-[/ENH30/EasyMode](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/10)
-
-[/ENH40/ErrorHandeling](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/9)
-
-[/ENH50/RemoveInputFields](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/8)
-
-[/ENH60/SaveButtons](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/7)
-
-[/ENH70/OpenAndImport](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/6)
-
 # 7. References
 [1][GitHub Repository from TINF20C](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices)
 
