@@ -131,22 +131,17 @@ When the user has edited a device, he should be able to save the device to a fil
 # 4.Product Data
 ## 4.1
 
-# 5. Bug Fixes
-[/BUG10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/5)
-
-[/BUG20/OpenSavedFile](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/12)
-
-# 6. Prototypes of the UI 
-## 6.1 Prototype of the UI in easy mode
+# 5. Prototypes of the UI 
+## 5.1 Prototype of the UI in easy mode
 ![AdvancedMode](https://user-images.githubusercontent.com/96117277/198146532-2bb52457-4921-46b4-a2c4-445847c0cce6.jpg)
 
-## 6.2 Prototype of the UI in advanced mode
+## 5.2 Prototype of the UI in advanced mode
 ![EasyMode](https://user-images.githubusercontent.com/96117277/198146355-a11f031b-2e51-4344-92b0-937a2492c4de.jpg)
 
-# 7. References
+# 6. References
 [1][GitHub Repository from TINF20C](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices)
 
-# 8. Glossary
+# 7. Glossary
 AML Automation Markup Language is an open standard data format for storing and exchanging plant planning data
 
 AML DD AML Device Description
