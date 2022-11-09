@@ -7,60 +7,6 @@
 | 0.3 | 18.10.2022 | Nils Hoffmann | Rework of some chapters |
 | 1.0 | 20.10.2022 | Fabian Kreuzer | Visual updates |
 
-# Table of Contents
-
-[Introduction](#[_Toc118632772](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/System-Architecture--Specification-%5BSAS%5D#introduction))
-
-[Glossar](#[_Toc118632773](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/System-Architecture--Specification-%5BSAS%5D#glossar))
-
-[System Overview](#_Toc118632774)
-
-[System Environment](#_Toc118632775)
-
-[Software Environment](#_Toc118632776)
-
-[Quality Goals](#_Toc118632777)
-
-[Runtime Quality Attributs](#_Toc118632778)
-
-[Non-Runtime quality attributes](#_Toc118632779)
-
-[Quality Concept](#_Toc118632780)
-
-[Usability Concept](#_Toc118632781)
-
-[Code Quality](#_Toc118632782)
-
-[Architectural Concept](#_Toc118632783)
-
-[Architectural Model](#_Toc118632784)
-
-[Component Diagram](#_Toc118632785)
-
-[System design](#_Toc118632786)
-
-[Subsystem specification](#_Toc118632787)
-
-[\<MOD.001\>: Graphical User Interface (GUI)](#_Toc118632788)
-
-[\<MOD.002\>: Controller](#_Toc118632789)
-
-[\<MOD.003\>: Runtime](#_Toc118632790)
-
-[Technical Concepts](#_Toc118632791)
-
-[Persistence](#_Toc118632792)
-
-[Communication with other IT-Systems](#_Toc118632793)
-
-[Deployment](#_Toc118632794)
-
-[Data validation](#_Toc118632795)
-
-[Exception handling](#_Toc118632796)
-
-[Figures](#_Toc118632797)
-
 # Introduction
 
 _This project targets the improvement and debugging of an existing standalone application which was based on a plugin for the AutomationML editor. This includes modifications on the existing "Easy/Advanced mode" functionality and the "Import" option. Also, improvements on the general usability and user-friendliness are intended in the events of this project. Furthermore, there are multiple cases where it is planned to fix bugs and errors_
