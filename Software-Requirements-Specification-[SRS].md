@@ -151,9 +151,11 @@ When the user has edited a device, he should be able to save the device to a fil
 
 ## 3.1.9 <LF19> Easy Mode
 
+When the user wants to hide the information visible in the "Role Class Library"-Tab.
 
 ## 3.2.0 <LF20> Advanced Mode
 
+When the user wants to show the information non-visible (before) in the "Role Class Library"-Tab.
 
 # 4. Product data
 
@@ -161,6 +163,9 @@ When the user has edited a device, he should be able to save the device to a fil
 # 5. Bug fixes
 [/BUG10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/5)
 [/BUG20/OpenSavedFiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/12)
+[/BUG30/DeleteWithoutConfirmation](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/27)
+[/BUG40/DeletedInterface](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/28)
+
 
 # 6. Enhancements
 
