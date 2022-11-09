@@ -124,7 +124,7 @@ The system architecture is based on the previous Project, made by Students of th
 
 The application is designed according to a Model-View-Control (MVC) architecture pattern, which could be best described as a cycle. In this architecture the user can only see and interact with the application via the GUI. But the actual processing is not done in the GUI the background processing of the input is done by the controller. The controller then interacts with the model which updates the view (cf. Figure 1).
 
-![](RackMultipart20221109-1-w1gm7l_html_cb19606cb9698f63.png)
+![image](https://user-images.githubusercontent.com/96117483/200802884-4a770bc7-574e-4739-b92d-018893b469c3.png)
 
 _Figure 1 – MVC Architecture_
 
