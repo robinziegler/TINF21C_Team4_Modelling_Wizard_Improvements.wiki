@@ -161,6 +161,10 @@ When the user wants to hide the information visible in the "Role Class Library"-
 
 When the user wants to show the information non-visible (before) in the "Role Class Library"-Tab.
 
+## 4.1.5 <NF15> Portable
+
+The programm should be runnable without any installation.
+
 
 # 5. Bug fixes
 [/BUG10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/5)
