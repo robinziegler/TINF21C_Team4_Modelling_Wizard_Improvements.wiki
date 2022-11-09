@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | 0.1 | 13.10.2022 | Fabian Kreuzer | created |
 | 0.2 | 16.10.2022 | Nils Hoffmann | Added points 1-3 |
-| 0.3 | 18.10.2022 | Nils Hoffmann | Rework of somechapters |
+| 0.3 | 18.10.2022 | Nils Hoffmann | Rework of some chapters |
 | 1.0 | 20.10.2022 | Fabian Kreuzer | Visual updates |
 
 # Table of Contents
