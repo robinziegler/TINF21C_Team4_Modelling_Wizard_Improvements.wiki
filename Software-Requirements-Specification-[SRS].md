@@ -107,7 +107,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 ![image](https://user-images.githubusercontent.com/96415701/197353075-f03e7909-998b-46f7-bef8-4d43d56217fe.png)
 
 
-# 3. Features
+# 3. Functional Features
 
 
 ## 3.1.1 <LF11> Import
@@ -122,7 +122,22 @@ The system shall be able to detect wrongly formatted imported files and throw an
 
 The system shall be able to handle errors (unexpected shut down, wrongly formatted files, ...) and throw an error to the user. If an error appears to be in a specific part of the program, the cursor should be pointed to that exact location. 
 
-## 3.1.4 <LF14> GUI
+## 3.1.4 <LF14> Edit device
+
+When the attributes of a loaded device are displayed to the user, the user should be able to edit every attribute he wants to change.
+
+## 3.1.5 <LF15> Create device
+
+When the application is started, the user should be able to create a new and empty device model.
+
+## 3.1.6 <LF16> Export device
+
+When the user has edited a device, he should be able to save the device to a file.
+
+
+# 4. Non functional Features
+
+## 4.1.1 <NF11> GUI
 
 The system should display a graphical user interface after startup of the standalone application. The user will interact with this GUI for every other functionality of the application. For this, the application must be converted from a plugin to a full application on its own.
 
@@ -133,31 +148,18 @@ GUI in advanced mode:
 ![image](https://user-images.githubusercontent.com/96415701/198368274-31b90d77-8c9d-4c3b-a896-dc7238a1e8a6.png)
 
 
-## 3.1.5 <LF15> Display device in a readable way
+## 4.1.2 <NF12> Display device in a readable way
 
 When a device is loaded or created the attributes of the element should be displayed directly and easily readable for the user.
 
-## 3.1.6 <LF16> Edit device
 
-When the attributes of a loaded device are displayed to the user, the user should be able to edit every attribute he wants to change.
-
-## 3.1.7 <LF17> Create device
-
-When the application is started, the user should be able to create a new and empty device model.
-
-## 3.1.8 <LF18> Export device
-
-When the user has edited a device, he should be able to save the device to a file.
-
-## 3.1.9 <LF19> Easy Mode
+## 4.1.3 <NF13> Easy Mode
 
 When the user wants to hide the information visible in the "Role Class Library"-Tab.
 
-## 3.2.0 <LF20> Advanced Mode
+## 4.1.4 <NF14> Advanced Mode
 
 When the user wants to show the information non-visible (before) in the "Role Class Library"-Tab.
-
-# 4. Product data
 
 
 # 5. Bug fixes
