@@ -235,16 +235,16 @@ _Exception handling is necessary to prevent errors caused by the user while usin
 
 # Figures
 
-[Figure 1 – MVC Architecture 8](#_Toc102130525)
+[Figure 1 – MVC Architecture](#_Toc102130525)
 
-[Figure 2 - Logic of the plugin 9](#_Toc102130526)
+[Figure 2 - Logic of the plugin](#_Toc102130526)
 
-[Figure 3 - Programme Concept 10](#_Toc102130527)
+[Figure 3 - Programme Concept](#_Toc102130527)
 
-[Figure 4 - Class design from the main application 10](#_Toc102130528)
+[Figure 4 - Class design from the main application](#_Toc102130528)
 
-[Figure 5 - Class design from the Modelling Wizard 11](#_Toc102130529)
+[Figure 5 - Class design from the Modelling Wizard](#_Toc102130529)
 
-[Figure 6 - MVC pattern 11](/C:/Users/Lukas_Ernst/Downloads/TINF18C_SAS_Team_3_v1.0.docx#_Toc102130531)
+[Figure 6 - MVC pattern](#_Toc102130529)
 
 #
