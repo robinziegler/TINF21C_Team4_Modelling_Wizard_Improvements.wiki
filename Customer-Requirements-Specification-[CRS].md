@@ -97,8 +97,7 @@ All Business Processes are included in the old [wiki](https://github.com/H4CK3R-
 |Precondition|The user needs an attachment. The program needs to be opened on the user’s system.|
 |Postcondition on success|The attachment is attached to the device.|
 |Contributed user|Every end-user of the application.|
-|Triggering event|When the user opens the application and uses the ‘Add Attachment’ button to add an attachment.
-              |
+|Triggering event|When the user opens the application and uses the ‘Add Attachment’ button to add an attachment.|
 
 ## 3.3 Features
 In this chapter, the definable features are described and illustrated with figures.
@@ -129,31 +128,31 @@ When the application is started, the user should be able to create a new and emp
 When the user has edited a device, he should be able to save the device to a file.
 
 # 4.Product Data
-## 4.1
+## 4.1 /LD10/Bugfix
+All known bugs should be fixed.
 
-# 5. Prototypes of the UI 
-## 5.1 Prototype of the UI in easy mode
+## 4.2 /LD20/UIImprovments
+The UI should be simpler in easy mode. More options should just be included in advanced mode.
+
+# 5. Other Product Characteristics
+## 5.1 /NF10/ProtableMode
+The software can run portable without any installation.
+
+## 5.2 /NF20/GUI
+The system shall display a graphical user interface (GUI) to the user. This GUI has to display every function the application provides to the user. The user should be able to switch between the easy and advanced mode. It will be the only way to interact with the application.
+
+## 5.3 /NF30/SystemEnviromnet
+The application shall be used on Windows 10 or above. The limitations of the environment are identical to the limitations of the .NET Framework.
+
+# 6. Prototypes of the UI 
+## 6.1 Prototype of the UI in easy mode
 ![AdvancedMode](https://user-images.githubusercontent.com/96117277/198146532-2bb52457-4921-46b4-a2c4-445847c0cce6.jpg)
 
-## 5.2 Prototype of the UI in advanced mode
+## 6.2 Prototype of the UI in advanced mode
 ![EasyMode](https://user-images.githubusercontent.com/96117277/198146355-a11f031b-2e51-4344-92b0-937a2492c4de.jpg)
 
-# 6. References
+# 7. References
 [1][GitHub Repository from TINF20C](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices)
 
-# 7. Glossary
-AML Automation Markup Language is an open standard data format for storing and exchanging plant planning data
-
-AML DD AML Device Description
-
-AMLX AML Package
-
-CAEX Computer-Aided Engineering Exchange
-
-CLI Command Line Interface
-
-GUI Graphical User Interface
-
-IODD Input/Output Device Description
 
 
