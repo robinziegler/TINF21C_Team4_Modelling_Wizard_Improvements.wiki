@@ -191,7 +191,6 @@ When the user wants to show the information non-visible (before) in the "Role Cl
 
 |AML|Automation Markup Language is an open standard data format for storing and exchanging plant planning data|
 | -- |     -- |
-|AML DD|AML Device Description|
 |AMLX|AML Package|
 |CAEX|Computer-Aided Engineering Exchange|
 |EDZ|EPLAN Electric P8 Data Archive Zipped File|
