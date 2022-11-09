@@ -167,9 +167,9 @@ The programm should be runnable without any installation.
 
 
 # 5. Bug fixes
-[/BUG10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/5)
+[/BUG10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/12)
 
-[/BUG20/OpenSavedFiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/12)
+[/BUG20/OpenSavedFiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/5)
 
 [/BUG30/DeleteWithoutConfirmation](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/27)
 
