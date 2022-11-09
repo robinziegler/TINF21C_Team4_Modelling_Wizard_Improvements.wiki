@@ -1,28 +1,3 @@
-![](RackMultipart20221109-1-w1gm7l_html_a0c31b7bc1d335a2.jpg)
-
-# **System Architecture
- Specification**
-
-(TINF21C, SWE)
-
-**Project:** Modelling Wizard Improvements
-
-**Customer:** Markus Rentschler
-
-Christian Holder
-
-**Team:** Project Manager – Robin Ziegler ([inf21100@lehre.dhbw-stuttgart.de](mailto:inf21100@lehre.dhbw-stuttgart.de))
-
-Developer – Nils Hoffmann ([inf21194@lehre.dhbw-stuttgart.de](mailto:inf21194@lehre.dhbw-stuttgart.de))
-
-Test Manager – Michael Grote ([inf21111@lehre.dhbw-stuttgart.de](mailto:inf21111@lehre.dhbw-stuttgart.de))
-
-System Architect – Fabian Kreuzer ([inf21106@lehre.dhbw-stuttgart.de](mailto:inf21106@lehre.dhbw-stuttgart.de))
-
-Tech. Documentation – Dana Frey ([inf21099@lehre.dhbw-stuttgart.de](mailto:inf21099@lehre.dhbw-stuttgart.de))
-
-Product Manager – Maximilian Trumpp ([inf21123@lehre.dhbw-stuttgart.de](mailto:inf21123@lehre.dhbw-stuttgart.de))
-
 **Change History**
 
 | **Version** | **Date** | **Author** | **Comment** |
