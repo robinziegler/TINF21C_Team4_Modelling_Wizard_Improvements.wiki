@@ -9,57 +9,57 @@
 
 # Table of Contents
 
-[Introduction 1](#_Toc118632772)
+[Introduction](#_Toc118632772)
 
-[Glossar 1](#_Toc118632773)
+[Glossar](#_Toc118632773)
 
-[System Overview 1](#_Toc118632774)
+[System Overview](#_Toc118632774)
 
-[System Environment 2](#_Toc118632775)
+[System Environment](#_Toc118632775)
 
-[Software Environment 2](#_Toc118632776)
+[Software Environment](#_Toc118632776)
 
-[Quality Goals 2](#_Toc118632777)
+[Quality Goals](#_Toc118632777)
 
-[Runtime Quality Attributs 2](#_Toc118632778)
+[Runtime Quality Attributs](#_Toc118632778)
 
-[Non-Runtime quality attributes 3](#_Toc118632779)
+[Non-Runtime quality attributes](#_Toc118632779)
 
-[Quality Concept 3](#_Toc118632780)
+[Quality Concept](#_Toc118632780)
 
-[Usability Concept 3](#_Toc118632781)
+[Usability Concept](#_Toc118632781)
 
-[Code Quality 4](#_Toc118632782)
+[Code Quality](#_Toc118632782)
 
-[Architectural Concept 5](#_Toc118632783)
+[Architectural Concept](#_Toc118632783)
 
-[Architectural Model 5](#_Toc118632784)
+[Architectural Model](#_Toc118632784)
 
-[Component Diagram 6](#_Toc118632785)
+[Component Diagram](#_Toc118632785)
 
-[System design 7](#_Toc118632786)
+[System design](#_Toc118632786)
 
-[Subsystem specification 10](#_Toc118632787)
+[Subsystem specification](#_Toc118632787)
 
-[\<MOD.001\>: Graphical User Interface (GUI) 10](#_Toc118632788)
+[\<MOD.001\>: Graphical User Interface (GUI)](#_Toc118632788)
 
-[\<MOD.002\>: Controller 10](#_Toc118632789)
+[\<MOD.002\>: Controller](#_Toc118632789)
 
-[\<MOD.003\>: Runtime 10](#_Toc118632790)
+[\<MOD.003\>: Runtime](#_Toc118632790)
 
-[Technical Concepts 12](#_Toc118632791)
+[Technical Concepts](#_Toc118632791)
 
-[Persistence 12](#_Toc118632792)
+[Persistence](#_Toc118632792)
 
-[Communication with other IT-Systems 12](#_Toc118632793)
+[Communication with other IT-Systems](#_Toc118632793)
 
-[Deployment 12](#_Toc118632794)
+[Deployment](#_Toc118632794)
 
-[Data validation 12](#_Toc118632795)
+[Data validation](#_Toc118632795)
 
-[Exception handling 12](#_Toc118632796)
+[Exception handling](#_Toc118632796)
 
-[Figures 13](#_Toc118632797)
+[Figures](#_Toc118632797)
 
 # Introduction
 
