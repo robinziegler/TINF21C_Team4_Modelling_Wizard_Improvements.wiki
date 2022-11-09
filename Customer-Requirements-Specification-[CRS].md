@@ -1,6 +1,3 @@
-# Table of contents
-
-
 # Changelog
 |Version|Date|Author|Comment|
 |--|--|--|--|
