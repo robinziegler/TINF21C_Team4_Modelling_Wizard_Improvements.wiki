@@ -133,6 +133,8 @@ Almost all the logic is contained in the controller, which thus forms the centre
 ## Component Diagram
 
 ![](RackMultipart20221109-1-w1gm7l_html_d3fdad1c6dce7d39.png)The controller is the main control unit from the plugin. It is responsible for communicating with the user interface and the external systems, which were added for conversions. This interface is the heart of the entire application and is responsible for all the functionalities, but also for the integration of additional functions like saving or loading AMLX packages from the AutomationML Engine. Thus, the concept builds on that of the plugin, making it easier to adapt functions and ideas. These ideas are mostly working poorly or not working at all. The work to do is to test these functions and fix the problems.
+![image](https://user-images.githubusercontent.com/96117483/200803072-0ece43b9-e94e-4856-9001-7b4c704e09ca.png)
+
 
 _Figure 2 - Logic of the plugin_
 
@@ -142,13 +144,13 @@ In the figure above, you can see the new architecture design that depicts the st
 
 The program is designed as a stand-alone application with input from the Modelling wizard. The "Program" class receives information from the Modelling wizard plugin and sends it to the GUI called "Form1" which displays the information for the user to interact with.
 
-![Picture 4](RackMultipart20221109-1-w1gm7l_html_28a50e95b63e1a18.gif)
+![image](https://user-images.githubusercontent.com/96117483/200803129-0c4ed13f-1ac4-4dc4-a165-5addf3834560.png)
 
 _Figure 3 - Class design from the main application_
 
 The "Program" field in the diagram is only loading the Modelling wizard plugin and puts the information in "Form1". This function then displays the "ModellingWizard", i.e. the plugin.
 
-![Picture 5](RackMultipart20221109-1-w1gm7l_html_f450e037b1fae0b4.gif)
+![image](https://user-images.githubusercontent.com/96117483/200803171-33863c4c-9f6f-466c-a824-99a568ab0683.png)
 
 _Figure 4 - Class design from the Modelling Wizard_
 
@@ -156,7 +158,7 @@ _Figure 4 - Class design from the Modelling Wizard_
 
 Still the MVC pattern is a small part of the whole system design (cf. Figure 6). The GUI backend and errorhandeling for user Input is handeld by a separate Controller DeviceDesc, DataMW generates an Data Object witch is displayed in the GUI.
 
-![Shape1](RackMultipart20221109-1-w1gm7l_html_36d781a515507a2.gif)
+![image](https://user-images.githubusercontent.com/96117483/200803233-0fe5bb02-4dec-4f5f-85e4-ff8891da2192.png)
 
 _Figure 5 - MVC pattern_
 
