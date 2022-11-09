@@ -9,9 +9,9 @@
 
 # Table of Contents
 
-[Introduction](#_Toc118632772)
+[Introduction](#[_Toc118632772](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/System-Architecture--Specification-%5BSAS%5D#introduction))
 
-[Glossar](#_Toc118632773)
+[Glossar](#[_Toc118632773](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/System-Architecture--Specification-%5BSAS%5D#glossar))
 
 [System Overview](#_Toc118632774)
 
