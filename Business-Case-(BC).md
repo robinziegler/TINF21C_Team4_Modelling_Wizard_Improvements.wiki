@@ -51,8 +51,8 @@ For this project a work pensum of 150h per person is proposed, which will be bro
 |Presentation|20|10|10|10|20|10|
 |_Total_|_150_|_150_|_150_|_150_|_150_|_150_|
 
-* Project Manager
-** Product Manager
+\* Project Manager
+\** Product Manager
 
 
 # 5. Costs
