@@ -50,3 +50,33 @@ For this project a work pensum of 150h per person is proposed, which will be bro
 |GitHub|10|0|0|20|0|0|
 |Presentation|20|10|10|10|20|10|
 |_Total_|_150_|_150_|_150_|_150_|_150_|_150_|
+
+* Project Manager
+** Product Manager
+
+
+# 5. Costs
+
+The costs can be structured into the following sections:
+**Analysis:** Get the status of the project and look for improvement ideas.
+**Design:** Conceptualizing of an improved GUI, in form of concept and prototype.
+**Programming:** Implementation of prototype and changes to the project.	
+**Testing:** Programming or creation of tests to prove implemented functions work.
+**Project management:** Creation of concept, planning upcoming meetings and making sure communication between members does not break down.
+**Documentation:** Includes documentation of meetings and artifacts.
+
+|Position|Salary €/h|Cost total in €|
+| -- | -- | -- |
+|Project manager|44|6600|
+|Product manager|55|8250|
+|System architect|44|6600|
+|Developer|31|4650|
+|Tech. Documentation|25|3750|
+|Test Manager|31|4650|
+
+The total cost for the team comes to **34.500€** in salary, to that a buffer of +10% can be recommended. Bringing the total to **37.950€** in salary costs. For a real-world project, you would also have to include things like licenses.
+
+
+# 6. Offer
+
+To get an acceptable return on investment for the project a profit margin of 30% was decided. Bringing the total offer to **49.335€**.
