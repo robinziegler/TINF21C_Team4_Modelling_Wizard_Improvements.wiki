@@ -20,6 +20,5 @@ This project aims to improve the existing GUI for better user experience as well
 |Value|Comment|
 | -- | -- |
 |Efficiency enhancement|With an improved GUI users can more easily accomplish tasks, as well as have a better experience while using the product, increasing workflow and reducing time needed for completing basic and complex tasks.|
-|Better quality|Through the enhancements made in the project the product will have an improved quality, fixed bugs will improve workflow, improved GUI enhances user experience.
-The program will be more accessible to users no matter the experience.
-|
+|Better quality|Through the enhancements made in the project the product will have an improved quality, fixed bugs will improve workflow, improved GUI enhances user experience. The program will be more accessible to users no matter the experience.|
+
