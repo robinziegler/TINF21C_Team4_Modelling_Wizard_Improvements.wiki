@@ -89,3 +89,38 @@ The current implementation has minor bugs and still needs a more detailed bug an
 |**Fabian Kreuzer**<br/> _Position:_ System Architect<br/> _GitHub-Name:_<br/> [Fabiankreuzer](https://github.com/Fabiankreuzer)|Documentation,<br/>Development|System Architecture Specification,<br/>Implementation of the new GUI|
 |**Dana Frey**<br/> _Position:_ Tech.Documentation<br/> _GitHub-Name:_<br/> [DanaFrey](https://github.com/DanaFrey)|Documentation|System Architecture Specification|
 |**Nils Hoffmann**<br/> _Position:_ Developer<br/> _GitHub-Name:_<br/> [HoffmannNils](https://github.com/HoffmannNils)|Documentation,<br/>Development|System Architecture Specification,<br/>Implementation of the new GUI|
+
+
+# 7. GANTT-Chart
+
+First part of the project:
+
+![image](https://user-images.githubusercontent.com/96415701/227967359-cd461d8d-f676-4ce9-bf63-5c28da48a956.png)
+
+Second part of the project:
+
+![image](https://user-images.githubusercontent.com/96415701/227967453-a3c3a9d6-f5b6-447c-b553-eb98946f99ce.png)
+
+
+# 8. Risks
+
+* **Financial Risk:** 
+Due to delays in development or unforeseen bugs, the development effort could increase. The higher development effort would increase personal costs.
+-> **Actions:**
+By distributing development tasks among different team members, some processes can be performed more efficiently.
+* **Planning Risk:** 
+Time schedules might have been planned too tightly.
+-> **Actions:**
+For unexpected development efforts, a team member should act as a floater. In addition, certain buffers should be built into the schedules. 
+* **Technical Risk:** 
+Since development has already been started by a previous team, our team needs to get familiar with the existing code first. The programming language C# is only known to a limited extent in our team.
+-> **Actions:**
+A good familiarization with the existing project and the used programming language is necessary. In this context it is useful to get used to the existing documentation. 
+* **Legal Risk:** 
+Due to the use of software from other developers, attention to possible legal conditions is necessary.
+-> **Actions:**
+When using components from other developers, attention must be paid to possible licenses and plagiarism must be avoided as much as possible. 
+* **Personal Risk:** 
+Significant problems could arise due to possible staff absences. The spontaneous loss of a team member would compromise the scheduled completion. 
+-> **Actions:**
+By distributing development among multiple team members, the impact of a team member leaving can be better hedged. 
