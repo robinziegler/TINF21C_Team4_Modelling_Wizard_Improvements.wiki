@@ -77,3 +77,15 @@ The current implementation has minor bugs and still needs a more detailed bug an
 |4.1|System Test Plan|20.03.2023|Michael Grote|
 |4.2|System Test Report|14.05.2023|Michael Grote|
 |4.3|Unittests|10.04.2023|Michael Grote|
+
+
+# 6. Lists of Tasks and responsible person
+
+|Person|Category|Tasks|
+| -- | -- | -- |
+|**Robin Ziegler**<br/> _Position:_ Project Leader<br/> _GitHub-Name:_<br/> [robinziegler](https://github.com/robinziegler)|Documentation, <br/>Organization|Business Case,<br/>Organization of GitHub,<br/>Contact person to the customer|
+|**Maximilian Trumpp**<br/> _Position:_ Product Manager<br/> _GitHub-Name:_<br/> [maximiliantrumpp](https://github.com/maximiliantrumpp)|Documentatiion|Customer Requirements Specification<br/>Contact person to the customer|
+|**Michael Grote**<br/> _Position:_ Test Manager<br/> _GitHub-Name:_<br/> [michi3214](https://github.com/michi3214)|Documentation,<br/>Development|Project Manual,<br/>Unittests|
+|**Fabian Kreuzer**<br/> _Position:_ System Architect<br/> _GitHub-Name:_<br/> [Fabiankreuzer](https://github.com/Fabiankreuzer)|Documentation,<br/>Development|System Architecture Specification,<br/>Implementation of the new GUI|
+|**Dana Frey**<br/> _Position:_ Tech.Documentation<br/> _GitHub-Name:_<br/> [DanaFrey](https://github.com/DanaFrey)|Documentation|System Architecture Specification|
+|**Nils Hoffmann**<br/> _Position:_ Developer<br/> _GitHub-Name:_<br/> [HoffmannNils](https://github.com/HoffmannNils)|Documentation,<br/>Development|System Architecture Specification,<br/>Implementation of the new GUI|
