@@ -18,3 +18,62 @@ The aim of the project is to analyze the usability of the existing Windows stand
 |Main tasks: Documentation, Analysis, Design, Development, Create tasks|Milestones: Analysis phase, Design phase, Coding, Test phase, Presentation|
 |Project start event: Introductory lecture with project assignment|Project start date: 09.September 2022| 
 |Project end event: Presentation of the Results|Project end date: 14.May 2023|
+
+
+# 2. Project Context
+
+## Initial situation and problem description
+
+The current implementation has minor bugs and still needs a more detailed bug analysis. In addition, the user interface has several buttons with similar functions. This reduces the user friendliness. Also, some menus should be changed from the “Easy Mode” to the “Advanced Mode” to simplify the usage in the Easy Mode. 
+
+## Temporal Project Context
+
+|pre-project phase|post-project phase|
+| -- | -- |
+|The current implementation has minor bugs and still needs a more detailed bug analysis. In addition, the user interface has several buttons with similar functions. This reduces the user friendliness. Also, some menus should be changed from the “Easy Mode” to the “Advanced Mode” to simplify the usage in the Easy Mode. |The existing GUI should be redesigned. The existing code should be refactored. New tests should be implemented for the software.|
+
+## Stakeholder Analysis
+
+|Stakeholder|Potential/Chance|Conflict/Risks|Actions|
+| -- | -- | -- | -- |
+|Customer|Satisfaction with the new implementation.|Requests for changes during the project.|Regular communication between supplier and client.|
+|Supplier|Development of a solution that meets the requirements.|Misjudgment of effort, time pressure, miscommunication|Fixed intermediate dates, regular meetings, uniform code standards|
+|User|Benefit of the application, increase in efficiency, intuitive usability|Lack of understanding of the application, incorrect operations|Creation of a usability concept and testing of catching errors|
+
+
+# 3. Project Organization
+
+|Position|Description|Name|
+| -- | -- | -- |
+|Customer|Defines the project framework; Sets out the customer requirements|Rentschler, Markus / Holder, Christian|
+|Project leader|Control of the distribution of tasks; Coordination of the members; Allocation of resources|Robin Ziegler|
+|Project team|Product Manger; Test Manager; System Architect; Tech. Documentation; Developer|Maximilian Trumpp; Michael Grote; Fabian Kreuzer; Dana Frey; Nils Hoffmann|
+
+
+# 4. Work Breakdown Structure (PSP)
+
+![image](https://user-images.githubusercontent.com/96415701/227947174-44ac2bc5-0537-4b0c-97e1-ca8705e4e066.png)
+
+
+# 5. Milestones
+
+|WP-Code|Milestone Name|Plan Date|Responsible Person|
+| -- | -- | -- | -- |
+|1.0|Analyze|||
+|1.1|Project Manual|06.10.2022|Michael Grote|
+|1.1.1|Work breakdown structure|06.10.2022|Michael Grote|
+|1.1.2|GANTT|06.10.2022|Michael Grote|
+|1.2|Business Case|10.10.2022|Robin Ziegler|
+|1.3|Customer Requirements Specification|06.10.2022|Maximilian Trumpp|
+|2.0|Design|||
+|2.1|Software Requirement Specification|20.10.2022|Dana Frey|
+|2.2|System Architecture Specification|20.10.2022|Fabian Kreuzer, Nils Hoffmann|
+|2.3|Usability-Concept|11.12.2022|Fabian Kreuzer|
+|3.0|Coding|||
+|3.1|GUI-Prototype|30.09.2023|Maximilian Trumpp|
+|3.2|Implementation of 3.1|30.03.2023|Fabian Kreuzer|
+|3.3|Bug Fixes|30.04.2023|Fabian Kreuzer|
+|4.0|Tests|||
+|4.1|System Test Plan|20.03.2023|Michael Grote|
+|4.2|System Test Report|14.05.2023|Michael Grote|
+|4.3|Unittests|10.04.2023|Michael Grote|
