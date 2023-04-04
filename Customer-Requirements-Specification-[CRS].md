@@ -5,6 +5,7 @@
 |V0.2|23.09.2022|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Edited Use Cases|
 |V0.3|30.09.2022|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Edited Features|
 |V1.0|06.10.2022|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Added Prototype|
+|V1.1|04.04.2023|[Michael Grote](https://github.com/michi3214)|Edited missing numbers of Features|
 
 # 1. Goal
 The Goal is to revise the whole application. The focus should be on the revision of the UI and on the improve of the usability of the application. To improve the usability of the app, more parts of the easy mode should be moved to the advanced mode. Future more some functions, which are available over two menu points, with different options, should be bundled into one menu point. The normal user just wants to create or import an existing device and change single values and not wants to create a complex device. For a better usability its necessary to refractor the hole code, with the refactoring of the code the existing bugs needs to be fixed. In the case of an error the customers wished to be better informed and if possible, to directly jump with the cursor into the field, where the error was triggered.
@@ -99,29 +100,28 @@ All Business Processes are included in the old [wiki](https://github.com/H4CK3R-
 ## 3.3 Features
 In this chapter, the definable features are described and illustrated with figures.
 
-### 3.3.1 /LF/Import
+### 3.3.1 /LF10/Import
 The application should be able to import a file by the absolute path to the file
 
-### 3.3.2 /LF/FileValidation
+### 3.3.2 /LF20/FileValidation
 The system shall be able to detect wrongly formatted imported files and throw an error to the user.
 
-## 3.3.3 /LF30/ErrorHandling
+### 3.3.3 /LF30/ErrorHandling
 The system shall be able to handle errors (unexpected shut down, wrongly formatted files, ...) and throw an error to the user.
 
-## 3.3.4 /LF40/GUI
-
+### 3.3.4 /LF40/GUI
 The system should display a graphical user interface after startup of the standalone application. The user will interact with this GUI for every other functionality of the application. For this, the application has to be converted from a plugin to a full application on its own.
 
-## 3.3.5 /LF50/ Display device in a readable way
+### 3.3.5 /LF50/ Display device in a readable way
 When a device is loaded or created the attributes of the element should be displayed directly and easily readable for the user.
 
-## 3.3.6 /LF60/ Edit device
+### 3.3.6 /LF60/ Edit device
 When the attributes of a loaded device are displayed to the user, the user should be able to edit every attribute he wants to change.
 
-## 3.3.7 /LF70/ Create device
+### 3.3.7 /LF70/ Create device
 When the application is started, the user should be able to create a new and empty device model.
 
-## 3.3.8 /LF80/ Export device
+### 3.3.8 /LF80/ Export device
 When the user has edited a device, he should be able to save the device to a file.
 
 # 4.Product Data
