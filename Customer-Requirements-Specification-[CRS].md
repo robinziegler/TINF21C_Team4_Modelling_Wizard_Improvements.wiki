@@ -103,10 +103,10 @@ In this chapter, the definable features are described and illustrated with figur
 ### 3.3.1 /LF10/Import
 The application should be able to import a file by the absolute path to the file
 
-### 3.3.2 /LF20/FileValidation
+### 3.3.2 /LF20/File Validation
 The system shall be able to detect wrongly formatted imported files and throw an error to the user.
 
-### 3.3.3 /LF30/ErrorHandling
+### 3.3.3 /LF30/Error Handling
 The system shall be able to handle errors (unexpected shut down, wrongly formatted files, ...) and throw an error to the user.
 
 ### 3.3.4 /LF40/GUI
