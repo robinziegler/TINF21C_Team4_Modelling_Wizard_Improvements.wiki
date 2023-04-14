@@ -76,6 +76,7 @@ The “Load Library” option fits better in “Libraries” menu than in the �
 _Picture 2: Navigation bar „File“ menu_
 
 ![image](https://user-images.githubusercontent.com/96117790/231972142-187dc254-3004-4c6d-8132-29e1ab34578e.png)
+
 _Picture 3 Navigation bar „Libraries“ menu_
 
 ## 3.2 Options Menu
