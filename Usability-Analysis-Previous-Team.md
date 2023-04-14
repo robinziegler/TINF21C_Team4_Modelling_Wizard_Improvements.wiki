@@ -31,30 +31,31 @@ The standard is divided into 17 sections, of which Section 110- Principles of Di
 
 The following is a summary of these principles:
 
-**Task appropriateness** 
+## Task appropriateness
 A system should support the user in completing his task by basing the functionalities on the characteristic properties of the task rather than on the technology used to complete it. Unnecessary commands, for example, should be hidden and related commands should be grouped together. [3]
 
-**Self-descriptiveness**
+## Self-descriptiveness
 In a dialog, it should be obvious to the user at all times where he is, what actions can be taken and how they will be executed. The user should also be informed about changes in the state and expected inputs. For example, it makes sense to provide the required input format or to display meaningful error messages instead of simple error codes. [3]
 
-**Conformity to expectations**
+## Conformity to expectations
 A dialog should conform to all foreseeable user concerns and generally accepted conventions from the context of use. This includes common keyboard shortcuts for e.g. copy and paste, as well as the use of commonly known abbreviations. [3]
 
-**Controllability**
+## Controllability
 The user should be able to start the program sequence, as well as to influence direction and speed, until the desired goal is reached. Important functions for this are the saving of incomplete processing steps, the possibility of undoing certain steps and the call of old states. [3]
 
-**Individualizability**
+## Individualizability
 A system is individualizable when users can change the presentation of information to suit their individual abilities and needs, e.g. by using a zoom function. [3]
 
-**Conduciveness to learning**
+## Conduciveness to learning
 A dialog should support and guide the user in learning how to use the interactive system. For example, there should be a short explanation for each working step. [3]
 
-**Error tolerance**
+## Error tolerance
 The intended work result should be achieved with either no or minimal correction effort on the part of the user, despite recognizably flawed input. Error tolerance can be achieved by the following means: Error detection and prevention (damage control) e.g., by suggesting corrected input or pointing out any problems; error correction, or error management, to deal with errors that do occur. [3]
 
 # 3. Navigation Bar
 
 ![image](https://user-images.githubusercontent.com/96117790/231970832-7c88617f-8ea7-47ac-8a8c-25ef05d5b513.png)
+
 _Picture 1: Navigation bar overview_
 
 ## 3.1 File Menu
@@ -71,6 +72,7 @@ The “Load Library” option fits better in “Libraries” menu than in the �
 **Solution**: Move to the “Libraries” menu.
 
 ![image](https://user-images.githubusercontent.com/96117790/231972053-a9dd5a8d-d78e-437a-9cfd-176e26c965b2.png)
+
 _Picture 2: Navigation bar „File“ menu_
 
 ![image](https://user-images.githubusercontent.com/96117790/231972142-187dc254-3004-4c6d-8132-29e1ab34578e.png)
@@ -82,6 +84,7 @@ There is no indicator, which mode/file is currently active. The self- descriptiv
 **Solution**: Display of all possible modes, the currently active ones grayed out including an indicator (dot, checkmark or "active" written out in the line).
 
 ![image](https://user-images.githubusercontent.com/96117790/231972388-53f0003e-efc5-43ac-8ac1-e49bf6dde128.png)
+
 _Picture 4: Navigation bar „Options“ menu_
 
 ## 3.3 Help menu
@@ -96,7 +99,9 @@ Unnecessary function in navigation bar; confusing for user.
 # 4. Generic Data
 
 ![image](https://user-images.githubusercontent.com/96117790/231972648-8e11112d-8170-48e2-9fd1-5db790674db2.png)
+
 _Picture 5: Generic Data tab overview_
 
 ![image](https://user-images.githubusercontent.com/96117790/231972752-e01f909a-bb4b-4004-8e00-e8a17b58d5a9.png)
+
 _Picture 6: Generic Data „Add Role Class Library“ button clicked -> Library selection menu_
