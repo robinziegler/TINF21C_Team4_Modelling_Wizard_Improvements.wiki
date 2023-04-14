@@ -71,7 +71,7 @@ All Business Processes are included in the old [wiki](https://github.com/H4CK3R-
 |Contributed user|Every end-user of the application.|
 |Triggering event|When the user uses the ‘save' button.|
 
-### 3.2.6 <UC.007> Load interfaces from library
+### 3.2.6 <UC.007> Load library
 |Use Caces Objective|The user wants to import an existing library.|
 |--|--|
 |System Boundary|The application itself.|
