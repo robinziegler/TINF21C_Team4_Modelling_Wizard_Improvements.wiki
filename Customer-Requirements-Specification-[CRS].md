@@ -23,7 +23,7 @@ An IODD (IO Device Description) file describes the sensor and actuator of a plan
 
 # 3. Product Usage
 ## 3.1 Business Process
-All Business Processes are included in the old [wiki](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/blob/04980943011ff843bdf6ded0b3f02ac33294d35e/PROJECT/CRS/TINF20C_CRS_ModellingDevices_Team_1_0v1-2.pdf) of the application. Due to the requirement to fix the bugs and improve usability, now new business processes have emerged.
+All Business Processes are included in the old [wiki](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/blob/04980943011ff843bdf6ded0b3f02ac33294d35e/PROJECT/CRS/TINF20C_CRS_ModellingDevices_Team_1_0v1-2.pdf) of the application. Due to the requirement to fix the bugs and improve usability, no new business processes have emerged.
 
 ## 3.2 Use Cases
 ### 3.2.1 <UC.001> Create device
