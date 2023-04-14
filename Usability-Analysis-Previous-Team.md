@@ -11,30 +11,44 @@
 # 1. Introduction
 
 The new usability concept is based on the already performed GUI (Graphical User Interface) analysis. It can be viewed with the following link:
+
 https://github.com/users/robinziegler/projects/1?pane=issue&itemId=13232065
+
 In the solution described below, the problems found there are fixed, thus ensuring better usability as well as user experience.
+
 The solution must comply with the applicable guidelines. In this project, we base ourselves on the DIN EN ISO 9241 Guidelines with a special focus on part 110 - "Principles of dialog design". In the following, we will take a closer look at this guideline.
+
 Another important guideline for ensuring usability is the regulation for creating barrier-free information technology. We do not consider the implementation of this to be relevant in the context of the project with regard to the user profile. The purpose of the ordinance is to enable and ensure a comprehensive and fundamentally unrestricted barrier-free design of modern information and communication technology. The implementation is carried out, among other things, with the help of videos with sign language [1]. This is not necessary in the project because, for example, no acoustic signals are sent.
+
 In the individual chapters, the known issues from the analysis are mentioned with the targeted solutions. In order to visualize the new concept, additional design sketches are included, on the basis of which a prototype of the GUI can be made afterwards.
 
 
 # 2. Guideline DIN EN ISO 9241-110
 
-In the following, we will take a closer look at the DIN EN ISO 9241 standard. It "describes quality guidelines for ensuring the ergonomics of interactive systems." [2] 
+In the following, we will take a closer look at the DIN EN ISO 9241 standard. It "describes quality guidelines for ensuring the ergonomics of interactive systems." [2]
+ 
 The standard is divided into 17 sections, of which Section 110- Principles of Dialog Design is particularly authoritative.
+
 The following is a summary of these principles:
+
 **Task appropriateness** 
 A system should support the user in completing his task by basing the functionalities on the characteristic properties of the task rather than on the technology used to complete it. Unnecessary commands, for example, should be hidden and related commands should be grouped together. [3]
+
 **Self-descriptiveness**
 In a dialog, it should be obvious to the user at all times where he is, what actions can be taken and how they will be executed. The user should also be informed about changes in the state and expected inputs. For example, it makes sense to provide the required input format or to display meaningful error messages instead of simple error codes. [3]
+
 **Conformity to expectations**
 A dialog should conform to all foreseeable user concerns and generally accepted conventions from the context of use. This includes common keyboard shortcuts for e.g. copy and paste, as well as the use of commonly known abbreviations. [3]
+
 **Controllability**
 The user should be able to start the program sequence, as well as to influence direction and speed, until the desired goal is reached. Important functions for this are the saving of incomplete processing steps, the possibility of undoing certain steps and the call of old states. [3]
+
 **Individualizability**
 A system is individualizable when users can change the presentation of information to suit their individual abilities and needs, e.g. by using a zoom function. [3]
+
 **Conduciveness to learning**
 A dialog should support and guide the user in learning how to use the interactive system. For example, there should be a short explanation for each working step. [3]
+
 **Error tolerance**
 The intended work result should be achieved with either no or minimal correction effort on the part of the user, despite recognizably flawed input. Error tolerance can be achieved by the following means: Error detection and prevention (damage control) e.g., by suggesting corrected input or pointing out any problems; error correction, or error management, to deal with errors that do occur. [3]
 
