@@ -2,11 +2,12 @@
 
 |Version|Date|Author|Comment|
 | -- | -- | -- | -- |
-|0.1|26.09.2022|[Sophie Kirschner](https://github.com/sophiekirschner)|Initial setup|
-|0.2|27.09.2022|[Sophie Kirschner](https://github.com/sophiekirschner)|Revision|
-|0.3|28.09.2022|[Sophie Kirschner](https://github.com/sophiekirschner)|Sketch integration|
-|0.4|05.10.2022|[Sophie Kirschner](https://github.com/sophiekirschner)|Improvements|
-|0.5|10.10.2022|[Sophie Kirschner](https://github.com/sophiekirschner)|Improvements|
+|0.1|18.03.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Initial setup|
+|0.2|19.03.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Revision|
+|0.3|21.03.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Sketch integration|
+|0.4|30.03.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Improvements|
+|0.5|03.04.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Improvements|
+|0.6|20.04.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Add new Elements|
 
 # 1. Introduction
 
@@ -109,12 +110,44 @@ Unnecessary function in navigation bar; confusing for user.
 
 **Solution**: Remove the function (please see at picture 1: Navigation bar overview).
 
-# 4. Generic Data
+# 4. Starting View
+## 4.1 Add Start Dialog
+
+Add a dialog that is called when the Modelling Wizard is started. In this dialog, the user selects whether to open an existing project or to create a new one.
+
+![image](https://user-images.githubusercontent.com/96117790/233692859-4913ba6c-77d4-463b-a904-0d5e4647915b.png)
+
+_Picture 5: Start Dialog_
+
+## 4.2 Add Presentation of Filename
+
+To ensure "self-descriptiveness", the user should always be able to see which file is currently opened. For this purpose, the file name is displayed at the top of the application.
+
+## 4.3 Add New File Dialog
+
+If the user creates a new file, it is necessary that both "Device Name" as well as "Manufacturer" are entered. To minimize errors, both entries are queried directly during creation. The file name is then generated from these two entries.
+
+![image](https://user-images.githubusercontent.com/96117790/233693120-7f599ef8-02d4-4e27-a98c-565b6f273690.png)
+
+_Picture 6: New File Dialog_
+
+![image](https://user-images.githubusercontent.com/96117790/233693141-82110a6f-76af-44ea-8296-154a95973326.png)
+
+_Picture 7: New File Dialog filled_
+
+
+# 5.1 Generic Data
 
 ![image](https://user-images.githubusercontent.com/96117790/231972648-8e11112d-8170-48e2-9fd1-5db790674db2.png)
 
-_Picture 5: Generic Data tab overview_
+_Picture 8: Generic Data tab overview_
 
 ![image](https://user-images.githubusercontent.com/96117790/231972752-e01f909a-bb4b-4004-8e00-e8a17b58d5a9.png)
 
-_Picture 6: Generic Data „Add Role Class Library“ button clicked -> Library selection menu_
+_Picture 9: Generic Data „Add Role Class Library“ button clicked -> Library selection menu_
+
+## 5.1 Issue 1: Button to expand "Attributes" sheet
+
+User has to click on additional button to expand prefilled “Attributes” sheet.
+
+**Solution**: Remove the separate button. On clicking the table row, directly open the prefilled “Attributes” sheet.
