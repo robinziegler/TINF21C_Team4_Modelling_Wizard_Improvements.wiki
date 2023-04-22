@@ -5,6 +5,7 @@
 > * ModellingWizard_X.X.X.X_x64.msix for 64bit systems
 > * ModellingWizard_X.X.X.X_x84.msix for 32bit systems
 > * ModellingWizard_X.X.X.X_arm.msix for arm systems
+
 ⚠️⚠️⚠️ Please check if you have installed the correct certificate⚠️⚠️⚠️
 
 # Add certificate for the Modelling Wizard
