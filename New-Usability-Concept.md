@@ -136,7 +136,7 @@ _Picture 6: New File Dialog_
 _Picture 7: New File Dialog filled_
 
 
-# 5.1 Generic Data
+# 5. Generic Data
 
 ![image](https://user-images.githubusercontent.com/96117790/231972648-8e11112d-8170-48e2-9fd1-5db790674db2.png)
 
@@ -151,3 +151,161 @@ _Picture 9: Generic Data „Add Role Class Library“ button clicked -> Library 
 User has to click on additional button to expand prefilled “Attributes” sheet.
 
 **Solution**: Remove the separate button. On clicking the table row, directly open the prefilled “Attributes” sheet.
+
+## 5.2 Issue 2: "Role Class Library"
+
+Display of “Role Class Library” unnecessary for basic usage.
+
+**Solution**: Implement the menu as a pop-up dialog which opens when clicking “add Role Class Library” button.
+
+## 5.3 Issue 3: “Interface Class Library”
+
+Display of “Interface Class Library” unnecessary for “General Data” tab, because it provides no purpose at this position.
+
+**Solution**: Remove the menu.
+
+## 5.4 Issue 4: Usage of libraries
+
+No explanation on the usage of libraries for unexperienced users.
+
+**Solution**: Remove the drag-and-drop system and replace it with a combination of checkboxes and an “Add” button, enabling the selection of multiple libraries at once.
+
+## 5.5 Issue 5: first column in “Generic Information” table
+
+No real purpose of first column in “Generic Information” table.
+
+**Solution**: Remove the column.
+
+## 5.6 Issue 6: selected table entry below the table
+
+Display of selected table entry below the table unnecessary.
+
+**Solution**: Remove it.
+
+## 5.7 Issue 7: “Attributes” sheet in advanced mode
+
+“DataType” unrestricted editing through the user can cause problems.
+
+**Solution**: Dropdown selection menu to limit the User-Input.
+
+## 5.8 Additional changes:
+
+* Move the delete button of the added libraries to the individual table rows
+* Rename the attribute “Product Code” to “Device Name”
+
+# 6. Interfaces
+
+Because the “Interfaces” tab is quite similar to the “Generic Data” tab, please see the previous sketch.
+
+## 6.1 Issue 1: additional button to expand “Attributes” sheet
+
+User has to click on additional button to expand prefilled “Attributes” sheet.
+
+**Solution**: Remove the separate button; on clicking the table row, directly open the prefilled “Attributes” sheet.
+
+## 6.2 Issue 2: “Interface Class Library”
+
+Display of “Interface Class Library” unnecessary for basic usage.
+
+**Solution**: Implement the menu as a pop-up dialog which opens when clicking “add Role Class Library” button.
+
+## 6.3 Issue 3: “Role Class Library”
+
+Display of “Role Class Library” unnecessary for “Interfaces” tab, because it provides no purpose at this position.
+
+**Solution**: Remove the menu.
+
+## 6.4 Issue 4: usage of libraries
+
+No explanation on the usage of libraries for unexperienced users.
+
+**Solution**: Remove the drag-and-drop system and replace it with a combination of checkboxes and an “Add” button, enabling the selection of multiple libraries at once.
+
+## 6.5 Issue 5: first column in “Interfaces” table
+
+No real purpose of first column in “Interfaces” table.
+
+**Solution**: Remove the column.
+
+## 6.6 Issue 6: selected table entry below the table
+
+Display of selected table entry below the table unnecessary. 
+
+**Solution**: Remove it.
+
+## 6.7 Issue 7: “Attributes” sheet in advanced mode
+
+“DataType” unrestricted editing through the user can cause problems.
+
+**Solution**: Dropdown selection menu to limit the User-Input.
+
+## 6.8 Additional changes:
+
+* Move the delete button of the added libraries to the individual table rows
+
+# 7. Attachments
+
+![image](https://user-images.githubusercontent.com/96117790/234874005-cc329df8-4434-42b5-ba34-0f1a13b069ad.png)
+_Picture 10: Attachments tab overview_
+
+![image](https://user-images.githubusercontent.com/96117790/234874185-9af53d1a-e531-41c8-8302-297c41a3841e.png)
+_Picture 11: Attachments „Add Attachment” button clicked -> Attachment Selection menu_
+
+## 7.1 Issue 1: “Role Class Library” and “Interface Class Library”
+
+Display of “Role Class Library” and “Interface Class Library” unnecessary for “Attachments” tab, because it provides no purpose at this position.
+
+**Solution**: Remove the menus.
+
+## 7.2 Issue 2: form for adding attachments
+
+The form for adding attachments is not user-friendly. To activate the form, the add button must be pressed, which is not communicated.
+
+**Solution**: Only show the input form when the “add“ button is pressed. After successfully adding an attachment, hide the form again.
+
+## 7.3 Issue 3: first column in table
+
+No real purpose of first column in table.
+
+**Solution**: Remove the column.
+
+## 7.4 Additional changes:
+
+* Move the delete button of the added libraries to the individual table rows
+
+# 8. General Issues
+
+## 8.1 Issue 1: dark mode and individual sizing
+
+No dark mode and individual sizing option (no customizability).
+
+**Solution**: Optional dark mode and sizing function in navigation bar.
+
+## 8.2 Issue 2: color theme
+
+Unattractive color theme and no clear marking of which tab you are in (Generic Data, Interfaces or Attachments).
+
+**Solution**: Colored mark of currently used tab.
+
+## 8.3 Issue 3: old look and feel
+
+Generally old look and feel.
+
+**Solution**: Usage of WinUI3 for designing the new GUI.
+
+## 8.4 Additional changes:
+
+* Show an information tag when hovering over different areas with the cursor to ease the usage.
+
+# 9. Sources
+
+[1] [https://www.gesetze-im-internet.de/bitv_2_0/BJNR184300011.html](https://www.gesetze-im-internet.de/bitv_2_0/BJNR184300011.html)
+(Last opened 27.04.2023, 15:23) 
+
+[2] [https://www.handbuch-usability.de/grundlagen/normen-und-standards/iso-9241/](https://www.handbuch-usability.de/grundlagen/normen-und-standards/iso-9241/)
+(Last opened 27.04.2023, 15:35) 
+
+[3] Sarodnick, F./Brau, H.: Methoden der Usability Evaluation, Wissenschaftliche Grundlagen und praktische Anwendung, 2. Auflage, Bern 2011
+
+
+
