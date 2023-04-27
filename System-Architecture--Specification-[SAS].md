@@ -41,70 +41,11 @@ The standalone application can only be accessed via Windows, as this operating s
 
 ## Software Environment
 
-For the standalone application to work, you need at least version 4.5 of the .Net framework, as C# was used developing it. This version of the framework is available from the "Windows Vista" operating system variant onwards. The application can be started either by using the finished .exe application or running the source code in Microsoft Visual Studio.
+For the standalone application to work, you need at least version 4.5 of the .Net framework, as C# was used developing it. This version of the framework is available from the "Windows Vista" operating system variant onwards. The application can be started either by first instaling, via the current published installer and then starting the finished .exe application or running the source code in Microsoft Visual Studio. 
 
-## Quality Goals
+## Modifiability
 
-In order to achieve the quality goals, different criteria are considered.
-
-### Runtime Quality Attributs
-
-These can be observed at execution time of the system.
-
-#### Usability
-
-Usability is one important aspect of this project. The application should be easy and intuitive to use. The user should get to the point where he wants to be in the easiest way possible to allow fast and result-orientated working with the application. This includes grouping and fusing similar areas together like for example the "Import" and "Load" options. At this moment there are some areas in the user interface that are unnecessary and confusing to basic users and are counteracting against the intuitiveness.
-
-#### Functionality
-
-The application should enable any user to utilize it with every function that it offers. Bugs and errors are preventing this and stop the user from efficient working. Furthermore when an error appears the user should get closer information on the problem in order to perform steps to solve the issue and use the intended function. Also it is planned to implement further functions to improve the functionality even more.
-
-#### Availability
-
-The programme and its code will be available on GitHub on a public repository. This means that anyone can access the programme at any time.
-
-#### Interoperability
-
-This is important because it must be ensured that users are not firmly bound to this standard or programme. After all, the main users will come from the industry and therefore place a lot of value on a uniform standard. This includes being able to export and import common datatypes.
-
-### Non-Runtime quality attributes
-
-These cannnot be observed at execution time of the system.
-
-#### Modifiability
-
-Since the programme is open source and publicly viewable, it can be extended by anyone. This is important if any use cases or issues arise in the future.
-
-#### Portability and reusability
-
-To ensure portability and reusability it is necessary to create libraries and documentation files. These can help future Users to understand and enhance the application.
-
-# Quality Concept
-
-This part of the software architecture specification explains and breaks down the problems that usually arise during the further development of software. This includes concepts for dealing with these problems and thus improving the quality of the final product.
-
-## Usability Concept
-
-The criteria for good usability are:
-
-**Intuitiveness** : Intuitiveness is a key component of good usability which means that the user understands the application without a long training period. This point is also interesting for companies, as they then do not have to train their employees for so long. This is to be achieved by having important things at the top and not hidden in a drop-down selection. Furthermore, the design and layout must be adopted from other well-known programmes. Also as already earlier said it is important that similar functions and areas are grouped and maybe even fused together to ease the use even more.
-
-**Design** : When designing the application, an appealing layout is important. It should be clearly recognisable which function is hidden behind which visual elements and how the user can navigate through the app.
-
-**Recognition value** : This means that similar functions should be realized with the same sequences. This makes it easier for the user to find his way around the functions and increases user friendliness. For example, when creating models or a wizard that guides you through the creation.
-
-**Colour scheme** : A good colouration can be created by an attractive choice of colours and their coordinated contrasts. At the moment, matte colours are more in vogue and are preferred for designs. Many people find these more pleasant.
-
-Implementation guideline:
-
-After conducting the usability test, guidelines were developed based on which of the GUI improvements will be made. Therefore, the GUI must meet the following guidelines:
-
-- A consistent colour palette should be used, where elements with the same events have the same colours for recognition. Matte and colour-coordinated palettes should be used here.
-- Contrasts, borders as well as roundings should be used to emphasise inputs or interaction fields. Blank areas should be created to give an attractive and uncluttered design. Another advantage is that the user will then find his way around more easily.
-- The design and layout should be self-explanatory and reinforce the previous point to allow intuitive use.
-- For the easy mode unnecessary information should be hidden to create a more clear and simple overview.
-
-Based on the criteria just defined and the guidelines developed, the graphic interface is adapted and optimised. Functionality is very important but should not negatively affect usability. Nevertheless, compromises have to be made in terms of feasibility, as the basic concept of AutomationML should be presupposed.
+Since the programme is open source and publicly viewable, it can be extended by anyone. This is important if any use cases or issues arise in the future. Therfore we tried or best to keep or Naming consistent and not to overcomplicate or code. Also we commented all more Complex Code blocks to Further increse the Modifiability.
 
 ## Code Quality
 
@@ -118,21 +59,21 @@ These lead to the point that the code is indented uniformly to improve readabili
 
 # Architectural Concept
 
-The system architecture is based on the previous Project, made by Students of the DHBW Stuttgart. The Main Goal is to update the GUI and bugfix the Application. Therefore, there will only be slight changes in the Software architecture.
+We used WinUI3 to implement a new and more Modern Style of the projekt. WinUI3 needs a different structure than the old Project so we decidet to totaly overhall the System Architecture. While doing this we also decided to rewrite most of the code and make a more Object orientet approatch than it was seen in the Older Project. 
 
 ## Architectural Model
 
-The application is designed according to a Model-View-Control (MVC) architecture pattern, which could be best described as a cycle. In this architecture the user can only see and interact with the application via the GUI. But the actual processing is not done in the GUI the background processing of the input is done by the controller. The controller then interacts with the model which updates the view (cf. Figure 1).
+The Application is now desinged based on the Views and pages given By WinUI3. We tried or best to seperate the functions of the Ui and scripts so that its easyer to find what is going on. Therfore we decidet to Seperat it in or folder Structure. We now have Views, with all the WinUI3 Pages, Scripts with all or Static functions, the user can trigger via elements in the GUI and finaly we have Objects, whith all the divverent Object models we needed. (bild of file struc To be implemented here) A particurlary improtant object is the Instances Object witch is a Internal Object, it saves the currently loaded file one could say it is the drive of or programm. 
 
 ![image](https://user-images.githubusercontent.com/96117483/200802884-4a770bc7-574e-4739-b92d-018893b469c3.png)
 
 _Figure 1 – MVC Architecture_
 
-Almost all the logic is contained in the controller, which thus forms the centre of the entire system architecture and contains the functionalities. Therefore only one layer is accessible to the user, the GUI.
+Almost all the logic is contained in the Scripts, which thus forms the centre of the entire system architecture and connects or Objects with the GUI seen and accesd by the user.
 
 ## Component Diagram
 
-![](RackMultipart20221109-1-w1gm7l_html_d3fdad1c6dce7d39.png)The controller is the main control unit from the plugin. It is responsible for communicating with the user interface and the external systems, which were added for conversions. This interface is the heart of the entire application and is responsible for all the functionalities, but also for the integration of additional functions like saving or loading AMLX packages from the AutomationML Engine. Thus, the concept builds on that of the plugin, making it easier to adapt functions and ideas. These ideas are mostly working poorly or not working at all. The work to do is to test these functions and fix the problems.
+![](RackMultipart20221109-1-w1gm7l_html_d3fdad1c6dce7d39.png) Because of preveusly named reasons we neded to totaly overhall the code but, we will try to imlement all the previusly implemented funktions. Sincw in the previus project these funktions are mostly working poorly or not working at all, we will give or best to improve them. Based on the time limetations we certanly will not be able provide a finished Prodoct with all the nessesary functions to make it market ready. We will focus to have everything working what is needed to show of or new Usability concept and improfed GUI. Thats why while desining the Arcetecture we concentrated on a understandable and logic System, so that other teams affter us have an easyer time finishing these functionalitys. 
 ![image](https://user-images.githubusercontent.com/96117483/200803072-0ece43b9-e94e-4856-9001-7b4c704e09ca.png)
 
 
