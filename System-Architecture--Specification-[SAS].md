@@ -7,7 +7,7 @@
 | 0.3 | 18.10.2022 | Nils Hoffmann | Rework of some chapters |
 | 1.0 | 20.10.2022 | Fabian Kreuzer | Visual updates |
 | 1.1 | 13.04.2023 | Fabian Kreuzer | New Version Start |
-
+| 1.2 | 20.04.2023 | Fabian Kreuzer | System Design |
 # Introduction
 
 _This project targets the improvement and debugging of an existing standalone application which was based on a plugin for the AutomationML editor. This includes modifications on the existing "Easy/Advanced mode" functionality and the "Import" option. Also, improvements on the general usability and user-friendliness are intended in the events of this project. Furthermore, there are multiple cases where it is planned to fix bugs and errors_
@@ -50,7 +50,7 @@ Since the programme is open source and publicly viewable, it can be extended by 
 
 ## Code Quality
 
-Code quality is one of the most important aspects when it comes to software that is being developed further and may come from different developers. For this reason, we have made it our mission to address and improve the problem of code quality. To maintain a certain standard, we have agreed on certain conventions:
+Code quality is one of the most important aspect when it comes to software that is being developed further and may come from different developers. For this reason, we have made it our mission to address and improve the problem of code quality. To maintain a certain standard, we have agreed on certain conventions:
 
 - Commenting on sections of code that are not clearly understandable in order to explain the implemented idea to others
 - Programming paradigms and programming principles that make the code easy to understand, such as one main function per file and a sensible folder structure.
@@ -60,49 +60,45 @@ These lead to the point that the code is indented uniformly to improve readabili
 
 # Architectural Concept
 
-We used WinUI3 to implement a new and more Modern Style of the projekt. WinUI3 needs a different structure than the old Project so we decidet to totaly overhall the System Architecture. While doing this we also decided to rewrite most of the code and make a more Object orientet approatch than it was seen in the Older Project. 
+We used WinUI3 to implement a new and more Modern Style of the projekt. WinUI3 needs a different structure than the old Project so we decidet to totaly overhall the System Architecture. While doing this we also decided to rewrite most of the code and make a more Object orientet approatch than it was seen in the Older Project. Because of these reasons we neded to totaly overhall the code but, we will try to imlement all the previusly implemented funktions. Sincw in the previus project these funktions are mostly working poorly or not working at all, we will give or best to improve them. Based on the time limetations we certanly will not be able provide a finished Prodoct with all the nessesary functions to make it market ready. We will focus to have everything working what is needed to show of or new Usability concept and improfed GUI. Thats why while desining the Arcetecture we concentrated on a understandable and logic System, so that other teams affter us have an easyer time finishing these functionalitys. 
 
 ## Architectural Model
 
-The Application is now desinged based on the Views and pages given By WinUI3. We tried or best to seperate the functions of the Ui and scripts so that its easyer to find what is going on. Therfore we decidet to Seperat it in or folder Structure. We now have Views, with all the WinUI3 Pages, Scripts with all or Static functions, the user can trigger via elements in the GUI and finaly we have Objects, whith all the divverent Object models we needed. (bild of file struc To be implemented here) A particurlary improtant object is the Instances Object witch is a Internal Object, it saves the currently loaded file one could say it is the drive of or programm. 
+The Application is now desinged based on the Views and pages given By WinUI3. We tried or best to seperate the functions of the Ui and processes so that its easyer to find what is going on. Therfore we decidet to Seperat it in or folder Structure. We now have Views, with all the WinUI3 Pages, processes with all or Static functions, the user can trigger via elements in the GUI and finaly we have Objects, whith all the divverent Object models we needed. (bild of file struc To be implemented here) A particurlary improtant object is the Instances Object witch is a Internal Object, it saves the currently loaded file one could say it is the drive of or programm. 
 
 ![image](https://user-images.githubusercontent.com/96117483/200802884-4a770bc7-574e-4739-b92d-018893b469c3.png)
 
 _Figure 1 – MVC Architecture_
 
-Almost all the logic is contained in the Scripts, which thus forms the centre of the entire system architecture and connects or Objects with the GUI seen and accesd by the user.
+Almost all the logic is contained in the processes, which thus forms the centre of the entire system architecture and connects or Objects with the GUI seen and accesd by the user.
 
 ## Component Diagram
 
-![](RackMultipart20221109-1-w1gm7l_html_d3fdad1c6dce7d39.png) Because of preveusly named reasons we neded to totaly overhall the code but, we will try to imlement all the previusly implemented funktions. Sincw in the previus project these funktions are mostly working poorly or not working at all, we will give or best to improve them. Based on the time limetations we certanly will not be able provide a finished Prodoct with all the nessesary functions to make it market ready. We will focus to have everything working what is needed to show of or new Usability concept and improfed GUI. Thats why while desining the Arcetecture we concentrated on a understandable and logic System, so that other teams affter us have an easyer time finishing these functionalitys. 
+![](RackMultipart20221109-1-w1gm7l_html_d3fdad1c6dce7d39.png) 
 ![image](https://user-images.githubusercontent.com/96117483/200803072-0ece43b9-e94e-4856-9001-7b4c704e09ca.png)
 
 
 _Figure 2 - Logic of the plugin_
 
-In the figure above, you can see the new architecture design that depicts the structure of the application (cf. Figure 2). As you can see in the illustration, the user only interacts with the graphical user interface. This then passes the input from the user to the controller and the controller displays the information in the GUI. The controller processes the requests with the help of the AutomationML engine, but not all functions were mapped for this because there would be too many. For example, it can be used to save and load models in AML format. To be able to process IODD and GSD model formats, the programme needs converters. These work with two interfaces and return an AutomationML file. However, due to the further development based on the project, the architecture became more and more unstructured and complex. As a result, MVC is no longer used as intended. This was further complicated by the use of a Microsoft Forms application. Thus the former GUI is now mapped on a Windows Forms object.
+In the figure above, you can see the new architecture design that depicts the structure of the application (cf. Figure 2). As you can see in the illustration, the user only interacts with the graphical user interface in this case the different views. The Input is then validated and prosseced by the processes. The different processes then do the work to put the input in our different Objects. These then will again be mapped by the processes on the Views.
 
 # System design
 
-The program is designed as a stand-alone application with input from the Modelling wizard. The "Program" class receives information from the Modelling wizard plugin and sends it to the GUI called "Form1" which displays the information for the user to interact with.
+The program is designed as a stand-alone application with input from the Modelling wizard. The "Program" class receives information from the Modelling wizard plugin and sends it to the GUI which displays the information for the user to interact with.
 
-![image](https://user-images.githubusercontent.com/96117483/200803129-0c4ed13f-1ac4-4dc4-a165-5addf3834560.png)
-
-_Figure 3 - Class design from the main application_
-
-The "Program" field in the diagram is only loading the Modelling wizard plugin and puts the information in "Form1". This function then displays the "ModellingWizard", i.e. the plugin.
-
-![image](https://user-images.githubusercontent.com/96117483/200803171-33863c4c-9f6f-466c-a824-99a568ab0683.png)
-
-_Figure 4 - Class design from the Modelling Wizard_
-
-![](RackMultipart20221109-1-w1gm7l_html_512fb2f2628b2332.png)The current design has not changed to the predecessor project (cf. Figure 5). The concept of the plugin and the code was carried over from the old project.
-
-Still the MVC pattern is a small part of the whole system design (cf. Figure 6). The GUI backend and errorhandeling for user Input is handeld by a separate Controller DeviceDesc, DataMW generates an Data Object witch is displayed in the GUI.
-
-![image](https://user-images.githubusercontent.com/96117483/200803233-0fe5bb02-4dec-4f5f-85e4-ff8891da2192.png)
-
-_Figure 5 - MVC pattern_
+## Views
+The views are our whole GUI and is based on the Newest WPF format WinUI3. Therfore the views is based on different XML pages. In this system we are loading the App.xml page first, this page is only a dummy page to swap to the MainWindow.xml. With this aproatch we could easely load a different MainWindow without the need to also load a whole page with all its objects.
+### Main Window
+In the MainWindow.xml we display almost no data. Its main use is to hold the controll elements and some basic overview. With the control elements you can ether for example Open a file, create a New one or navigate to one of our different sub pages.
+### Sub Pages
+These Pages are the place where the current loaded data from Instances is displayed and can be eddited by the user.
+## Processes
+All the Processes are different Static C# classes. These classes hold different methods and would be caled librarys in a more procedural aproatch.
+### General Functions
+In general Functions ar all our classes with Functions witch serve no higher purpose, like SeartchForGUID.cs. This file holds the seartch for GUI method, its parameter is a string the GUID and the Return value is a Library with this GUID or NULL if no Library is found. Its a recursive seartch for a GUID of a Library its Main use is to find the Library witch is currently selectet, to view its Attrebutes.
+### Library
+The Library Folder currently only holds everything to Load the librarys. For a good overview we decided to make two different Load files. The main Load.cs has a different functions these are manly used to Load all the nessesary data from a byte array it returns all the RollClasses, Interfaces and SystemUnitClasses of the byte array. To achieve this we first of all use the AML.Engin to try and load a CAEXDocument object from the array and then recursifly load all sub Libraries and all Attrebutes with sub attrebutes. The LoadStandardLibrary.cs only hoalds a method to load all the preloaded files witch hoald the basic classes we use to add newLibrarys to our file.
+### New
 
 | **Classname** | _ **S** __**torage**__ **location** _ |
 | --- | --- |
