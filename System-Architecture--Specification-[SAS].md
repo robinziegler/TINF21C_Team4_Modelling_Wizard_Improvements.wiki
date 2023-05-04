@@ -34,7 +34,7 @@ _ **IODD** _ _IO Device Description describes the sensors and other participants
 
 # System Overview
 
-The system is currently a standalone application for Windows 10 or higher. 
+The system is currently a standalone application for Windows 10 or higher. It might be usable on prior Windows versions but it is nether testet nor intended as the support for these versions has already runn out.
 
 ## System Environment
 
@@ -97,8 +97,16 @@ All the Processes are different Static C# classes. These classes hold different 
 ### General Functions
 In general Functions ar all our classes with Functions witch serve no higher purpose, like SeartchForGUID.cs. This file holds the seartch for GUI method, its parameter is a string the GUID and the Return value is a Library with this GUID or NULL if no Library is found. Its a recursive seartch for a GUID of a Library its Main use is to find the Library witch is currently selectet, to view its Attrebutes.
 ### Library
-The Library Folder currently only holds everything to Load the librarys. For a good overview we decided to make two different Load files. The main Load.cs has a different functions these are manly used to Load all the nessesary data from a byte array it returns all the RollClasses, Interfaces and SystemUnitClasses of the byte array. To achieve this we first of all use the AML.Engin to try and load a CAEXDocument object from the array and then recursifly load all sub Libraries and all Attrebutes with sub attrebutes. The LoadStandardLibrary.cs only hoalds a method to load all the preloaded files witch hoald the basic classes we use to add newLibrarys to our file.
+The Library folder currently only holds everything to Load the librarys. For a good overview we decided to make two different Load files. The main Load.cs has a different functions these are manly used to Load all the nessesary data from a byte array it returns all the RollClasses, Interfaces and SystemUnitClasses of the byte array. To achieve this we first of all use the AML.Engin to try and load a CAEXDocument object from the array and then recursifly load all sub Libraries and all Attrebutes with sub attrebutes. The LoadStandardLibrary.cs only hoalds a method to load all the preloaded files witch hoald the basic classes we use to add newLibrarys to our file.
 ### New
+In this folder all the clases are stored we use to create a new document. As the only required Library is the SystemUnitClass we only have the CreateSysClass.cs class. The only used function is a void function called execute witch takes no parameters, it generates a new emty SystemUnitClass in our instances.
+### Open 
+The Open.cs class has the open method witch takes in and returns the same objects as the load file. It is only also used to load .xaml files, it uses the load method of Load.cs to open .aml files. The loaded classes are stored in the different Instances.
+### Save
+Tis function Should use our instances objects to save them ether into the old CAEXDocument object or create a new one. Due to time Limetations this function is currently not implementet.
+## Objects
+
+
 
 | **Classname** | _ **S** __**torage**__ **location** _ |
 | --- | --- |
