@@ -8,13 +8,14 @@
 |0.4|05.10.2022|[Robin Ziegler](https://github.com/robinziegler)|Revision and Grammar|
 |1.0|10.10.2022|[Robin Ziegler](https://github.com/robinziegler)|Preliminary Finish|
 |1.1|08.11.2022|[Robin Ziegler](https://github.com/robinziegler)|Grammar and Articulation|
+|1.2|04.05.2023|[Robin Ziegler](https://github.com/robinziegler)|Addition of missing (new) team member|
 
 
 # 1. Purpose and Scope
 
-The Modelling Wizard was created in several predecessor projects, it started as a plugin for AutomationML but was transformed into a standalone app. With this app you can create devices and interfaces or import supported files to edit existing devices. Created projects can be exported in numerous file formats for further use.
-This project aims to improve the existing GUI for better user experience as well as fixing bugs.
-
+The Modelling Wizard was created in several predecessor projects, it started as a plugin for AutomationML but was transformed into a standalone app.
+The purpose of the app is to create devices and interfaces or import, from supported file formats to further edit, existing devices. These can then later be exported in numerous file formats for further use.
+The scope of the project is to improve the existing GUI and refactor the code.
 
 # 2. Value for the customer
 
@@ -23,10 +24,9 @@ This project aims to improve the existing GUI for better user experience as well
 |Efficiency enhancement|With an improved GUI users can more easily accomplish tasks, as well as have a better experience while using the product, increasing workflow and reducing time needed for completing basic and complex tasks.|
 |Better quality|Through the enhancements made in the project the product will have an improved quality, fixed bugs will improve workflow, improved GUI enhances user experience. The program will be more accessible to users no matter the experience.|
 
-
 # 3. Expected restrictions and risks
 
-It is to be expected that there will be interruptions during the project because the team members have other obligations to fulfill such as other projects form different classes or projects from their employer that can have precedence. Other expected Interruptions may come from sickness or injury, vacation also plays a role but can normally be mitigated ahead of time.
+It is to be expected that there will be interruptions during the project because the team members have other obligations to fulfill such as other projects from different classes or projects from their employer that can have precedence. Other expected Interruptions may come from sickness or injury, vacation also plays a role but can normally be mitigated ahead of time.
 It is expected that the project will be finished on time, but possible remaining bugs or other smaller issues cannot be ruled out. 
 
 
@@ -37,19 +37,19 @@ The first half of the project, until December 2022, is reserved for getting to k
 In the later half the changes will be implemented. The prototype will be revised, and a final version created, in addition tests will be implemented to rule out further bugs. The remaining documentation needs to be created and existing updated to match current progression. The project ends with a working application and a presentation outlining the work process.
 For this project a work pensum of 150h per person is proposed, which will be broken down in the following table.
 
-|Time in hours|Robin Ziegler (PM)*|Nils Hoffmann (Dev)|Fabian Kreuzer (SA)|Dana Frey (TD)|Maximilian Trumpp (PM)**|Michael Grote (TM)|
-| -- | -- | -- | -- | -- | -- | -- |
-|Documentation|20|10|10|50|10|10|
-|Analysis|10|10|20|10|10|10|
-|Design|10|10|20|10|20|10|
-|Code|20|50|50|20|30|40|
-|Test|0|40|20|10|20|50|
-|Meeting|20|20|20|20|20|20|
-|Customer Interaction|10|0|0|0|10|0|
-|Project Managing|30|0|0|0|10|0|
-|GitHub|10|0|0|20|0|0|
-|Presentation|20|10|10|10|20|10|
-|_Total_|_150_|_150_|_150_|_150_|_150_|_150_|
+|Time in hours|Robin Ziegler (PM)*|Nils Hoffmann (Dev)|Fabian Kreuzer (SA)|Dana Frey (TD)|Maximilian Trumpp (PM)**|Michael Grote (TM)|Sophie Kirschner (GD)|
+| -- | -- | -- | -- | -- | -- | -- | -- |
+|Documentation|20|10|10|50|10|10|10|
+|Analysis|10|10|20|10|10|10|10|
+|Design|10|10|20|10|20|10|50|
+|Code|20|50|50|20|30|40|20|
+|Test|0|40|20|10|20|50|0|
+|Meeting|20|20|20|20|20|20|20|
+|Customer Interaction|10|0|0|0|10|0|10|
+|Project Managing|30|0|0|0|10|0|0|
+|GitHub|10|0|0|20|0|0|10|
+|Presentation|20|10|10|10|20|10|20|
+|_Total_|_150_|_150_|_150_|_150_|_150_|_150_|_150_|
 
 \* Project Manager
 \** Product Manager
@@ -58,12 +58,12 @@ For this project a work pensum of 150h per person is proposed, which will be bro
 # 5. Costs
 
 The costs can be structured into the following sections:
-**Analysis:** Get the status of the project and look for improvement ideas.
-**Design:** Conceptualizing of an improved GUI, in form of concept and prototype.
-**Programming:** Implementation of prototype and changes to the project.	
-**Testing:** Programming or creation of tests to prove implemented functions work.
-**Project management:** Creation of concept, planning upcoming meetings and making sure communication between members does not break down.
-**Documentation:** Includes documentation of meetings and artifacts.
++ **Analysis:** Get the status of the project and look for improvement ideas.
++ **Design:** Conceptualizing of an improved GUI, in form of concept and prototype.
++ **Programming:** Implementation of prototype and changes to the project.	
++ **Testing:** Programming or creation of tests to prove implemented functions work.
++ **Project management:** Creation of concept, planning upcoming meetings and making sure communication between members does not break down.
++ **Documentation:** Includes documentation of meetings and artifacts.
 
 |Position|Salary €/h|Cost total in €|
 | -- | -- | -- |
@@ -73,10 +73,11 @@ The costs can be structured into the following sections:
 |Developer|31|4650|
 |Tech. Documentation|25|3750|
 |Test Manager|31|4650|
+|Graphical Designer|25|3750|
 
-The total cost for the team comes to **34.500€** in salary, to that a buffer of +10% can be recommended. Bringing the total to **37.950€** in salary costs. For a real-world project, you would also have to include things like licenses.
+The total cost for the team comes to **38.250€** in salary, to that a buffer of +10% can be recommended. Bringing the total to **42.075€** in salary costs. For a real-world project, you would also have to include things like licenses, overtime pay and other utility bills.
 
 
 # 6. Offer
 
-To get an acceptable return on investment for the project a profit margin of 30% was decided. Bringing the total offer to **49.335€**.
+To get an acceptable return on investment for the project a profit margin of ~30% was decided. Bringing the total offer to **55.000€**.
