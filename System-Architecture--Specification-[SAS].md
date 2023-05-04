@@ -34,7 +34,7 @@ _ **IODD** _ _IO Device Description describes the sensors and other participants
 
 # System Overview
 
-The system is currently a standalone application for windows, with the problem that it is hard to use, and it needs some time to get familiar with the tool. In addition to that some of the functions aren't working properly or aren't necessary for basic Use-cases.
+The system is currently a standalone application for Windows 10 or higher. 
 
 ## System Environment
 
