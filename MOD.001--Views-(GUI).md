@@ -18,9 +18,9 @@ The Modelling Wizard for Devices is a standalone software that can be used to cr
 
 This Module provides the user interface therfore it for follows these requierments:
 
-*LF40: GUI
-*LF50: Display device in a readable way
-*LF60: Edit device
+* LF40: GUI
+* LF50: Display device in a readable way
+* LF60: Edit device
 
 ## Module Context
 
