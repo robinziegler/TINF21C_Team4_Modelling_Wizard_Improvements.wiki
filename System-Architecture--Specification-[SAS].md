@@ -79,52 +79,67 @@ Almost all the logic is contained in the processes, which thus forms the centre 
 The program is designed as a stand-alone application with input from the Modelling wizard. The "Program" class receives information from the Modelling wizard plugin and sends it to the GUI which displays the information for the user to interact with.
 
 ## Views Mod.001
+
 The views are our whole GUI and is based on the Newest WPF format WinUI3. Therfore the views is based on different XML pages. In this system we are loading the App.xml page first, this page is only a dummy page to swap to the MainWindow.xml. With this aproatch we could easely load a different MainWindow without the need to also load a whole page with all its objects.
+
 ### Main Window
+
 In the MainWindow.xml we display almost no data. Its main use is to hold the controll elements and some basic overview. With the control elements you can ether for example Open a file, create a New one or navigate to one of our different sub pages.
+
 ### Sub Pages
+
 These Pages are the place where the current loaded data from Instances is displayed and can be eddited by the user.
+
 ## Processes Mod.002
+
 All the Processes are different Static C# classes. These classes hold different methods and would be caled librarys in a more procedural aproatch.
+
 ### General Functions
+
 In general Functions ar all our classes with Functions witch serve no higher purpose, like SeartchForGUID.cs. This file holds the seartch for GUI method, its parameter is a string the GUID and the Return value is a Library with this GUID or NULL if no Library is found. Its a recursive seartch for a GUID of a Library its Main use is to find the Library witch is currently selectet, to view its Attrebutes.
+
 ### Library
+
 The Library folder currently only holds everything to Load the librarys. For a good overview we decided to make two different Load files. The main Load.cs has a different functions these are manly used to Load all the nessesary data from a byte array it returns all the RollClasses, Interfaces and SystemUnitClasses of the byte array. To achieve this we first of all use the AML.Engin to try and load a CAEXDocument object from the array and then recursifly load all sub Libraries and all Attrebutes with sub attrebutes. The LoadStandardLibrary.cs only hoalds a method to load all the preloaded files witch hoald the basic classes we use to add newLibrarys to our file.
+
 ### New
+
 In this folder all the clases are stored we use to create a new document. As the only required Library is the SystemUnitClass we only have the CreateSysClass.cs class. The only used function is a void function called execute witch takes no parameters, it generates a new emty SystemUnitClass in our instances.
+
 ### Open 
+
 The Open.cs class has the open method witch takes in and returns the same objects as the load file. It is only also used to load .xaml files, it uses the load method of Load.cs to open .aml files. The loaded classes are stored in the different Instances.
+
 ### Save
+
 This function Should use our instances objects to save them ether into the old CAEXDocument object or create a new one. Due to time Limetations this function is currently not implementet.
-## Objects*
+
+## Objects
+
 The Objects are our non static Classes witch hold diverent data models. We also save the current instances in this folder.
+
 ### Attatchments
+
 An atatchment object is our datastructor for an atatchment. It only has the propertys title and base64content. The title is just the atattchment file Name and the base64Content is the file content in base64.
+
 ### Librarys
+
 The Libraris is our base datatype for all the differnt classes we load out of the .aml/.amlx files it has a name as string, GUID as string, SubLibrarys as a List of Librarys and a List of Atrebutes. it also has methods to Remove and find librarys using its name.
+
 ### OwnDataGrid
+
 Is a child of the windows data grid. We use it to build different grids where different Values are bound to the grid depending on if the user is in experd mode our in easy mode.
+
 ### DataforCreatePins
+
 Is used in the converter class used to convert .edz files to .xaml files.
+
 ### Instances
+
 This stores everything what is importent to save the current state of the program like Darkmode as bool, experdmode as bool, config data witch holds all the preloaded librarys and Loaded -Rollclass, -SystemUnitClass and -LoadedInterface eatch as a List of Library Objects.
+
 ### MyTreeNode
 Is used as the holder of the the config data the user seees when cliching on the Add class buttons.
-
-| **Classname** | _ **S** __**torage**__ **location** _ |
-| --- | --- |
-| About | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/About.xaml.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/About.xaml.cs) |
-| AnimationClass | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/AnimationClass.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/AnimationClass.cs) |
-| AutomationMLDataTables | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/AutomationMLDataTables.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/AutomationMLDataTables.cs) |
-| ClassOfListFromReferenceFile | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/ClassOfListsFromReferencefile.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/ClassOfListsFromReferencefile.cs) |
-| DeviceDescription | GUI: [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/DeviceDescription.Designer.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/DeviceDescription.Designer.cs)_Logic:_ [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/DeviceDescription.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/DeviceDescription.cs) |
-| ModellingWizard | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/ModellingWizard.xaml.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/ModellingWizard.xaml.cs) |
-| MWController | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/MWController.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/MWController.cs) |
-| MWData | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/MWData.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/MWData.cs) |
-| MWDevice | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/MWDevice.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/MWDevice.cs) |
-| Resources | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/Resources](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/Resources) |
-| SearchAMLComponentFile | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/SearchAMLComponentFile.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/SearchAMLComponentFile.cs) |
-| SearchAMLLibraryFile | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/SearchAMLLibraryFile.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/SearchAMLLibraryFile.cs) |
 
 # Subsystem specification
 
@@ -139,12 +154,14 @@ All modules have no external data.
 | _ **Interfaces:** _ | _-__--_ |
 | _ **Modul documentation:** _ | [https://github.com/H4CK3R-01/TINF20C\_ModellingWizard\_Devices/wiki/MOD.001:-Graphical-User-Interface-(GUI)](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/wiki/MOD.001:-Views-(GUI)) |
 
-## \<MOD.002\>: Controller
+## \<MOD.002\>: Processes
 
-| _ **\<MOD.002\>** _ | _Processes_|
-| _ **Service:** _ | _Logic distribution is handled by the controller. It is reacting to the events triggered by the GUI and takes care of creating the respective objects. Also the input and output functions are implemented in the controller._ |
-| _ **Storage location:** _ | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/DeviceDescription.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/DeviceDescription.cs) |
-| _ **Modul documentation:** _ | [https://github.com/H4CK3R-01/TINF20C\_ModellingWizard\_Devices/wiki/MOD.002:-Controller](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/wiki/MOD.002:-Controller) |
+| _ **\<MOD.002\>** _ |_Processes_|
+| --- | --- |
+| _ **System requirements covered:** _ | _/LF10/, /LF30/, /LF40/, /LF50/, /LF60/, /LF70/, /LF80/, /LD20/_ |
+| _ **Service:** _ | _Logic distribution is handled by the controller. It is reacting to the events triggered by the GUI and takes care of creating the respective objects. Also the input and output functions are implemented in the controller._|
+| _ **Interfaces:** _ | _-__--_ |
+| _ **Modul documentation:** _ |  [https://github.com/H4CK3R-01/TINF20C\_ModellingWizard\_Devices/wiki/MOD.002:-Controller](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/wiki/MOD.002:-Controller) |
 
 # Technical Concepts
 
