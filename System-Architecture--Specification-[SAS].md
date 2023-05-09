@@ -34,7 +34,7 @@ _ **.NET** _ _The .NET Framework is a software development and runtime environme
 
 _ **IODD** _ _IO Device Description describes the sensors and other participants in an IO-Link network._
 
-**GUID** Globally Unique Identifier a 16 Byte Nummer used as an Unique ID
+**GUID** Globally Unique Identifier a 16 Byte nummer used as an unique Identificator
 
 # System Overview
 
