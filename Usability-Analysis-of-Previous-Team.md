@@ -3,7 +3,7 @@
 |Version|Date|Author|Comment|
 | -- | -- | -- | -- |
 |0.1|16.03.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Initial setup|
-|0.2|04.05.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Improvements|
+|1.0|04.05.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Improvements|
 
 # 1. Introduction
 The analysis was based on the DIN EN ISO 9241 guidelines with a special focus on part 110 – “Grundsätze der Dialoggestaltung”. In this, there are seven principles that play a key role in ensuring usability: Task appropriateness, self-descriptiveness, conformity to expectations, controllability, individualizability, conduciveness to learning, error tolerance.
@@ -33,7 +33,7 @@ _Picture 2: Options Menu_
 
 * Issue: No indicator, which mode/file is currently active (no self-descriptiveness)
 
-## 2.3 Input fields
+## 2.3 Input Fields
 ![image](https://user-images.githubusercontent.com/96117790/236134725-b25876de-d037-4202-95e1-8f8cbf678a16.png)
 
 _Picture 3: Input fields in navigation bar_
