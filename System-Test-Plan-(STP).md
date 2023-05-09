@@ -42,7 +42,7 @@ The following requirements must be verified, as long as they are not classified 
 | --- | --- | --- | --- |
 | LF10: Import | Imports file by absolute path | A | TS-002 |
 | LF20: File validation | Detect wrongly formatted imported files and throw an error to the user | B | TS-002, TS-003 |
-| LF30: Error handling| Handle errors (e.g. wrong user input) | A | T-S003 |
+| LF30: Error handling| Handle errors (e.g. wrong user input) | A | TS-003 |
 | LF40: GUI | Display a GUI and accept user input. | A | TS-001 |
 | LF50: Display device in a readable way | Display the attributes of selected device.| A | TS-001 |
 | LF60: Edit device | Edit the attributes of a device. | A | TS-001 |
