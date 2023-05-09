@@ -7,7 +7,7 @@
 |0.3|21.03.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Sketch integration|
 |0.4|30.03.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Improvements|
 |0.5|03.04.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Improvements|
-|0.6|20.04.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Add new Elements|
+|1.0|20.04.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Add new Elements|
 
 # 1. Introduction
 
