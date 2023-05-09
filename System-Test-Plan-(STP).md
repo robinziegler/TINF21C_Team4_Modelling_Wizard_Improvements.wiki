@@ -1,68 +1,21 @@
-**Change History**
+# Change History
 
-| **Version** | **Date** | **Author** | **Comment** |
+|Version|Date|Author|Comment|
 | --- | --- | --- | --- |
-| 0.1 | 11.03.2023 | Michael Grote | created |
-| 0.2 | 16.03.2023 | Michael Grote | Add features |
-| 0.3 | 04.04.2023 | Michael Grote | Add testcases |
-| 0.4 | 16.04.2023 | Michael Grote | Add testcases |
-| 0.5 | 08.05.2023 | Michael Grote | Add file paths |
-
-# Table of Contents
-
-[1.Scope](#_Toc134539094)
-
-[2.Glossary](#_Toc134539095)
-
-[3.Product Names and Attributes](#_Toc134539096)
-
-[4.Features](#_Toc134539097)
-
-[5.Test Preparation Strategy](#_Toc134539098)
-
-[6.Test Execution Strategy](#_Toc134539099)
-
-[7.Test Equipment](#_Toc134539100)
-
-[8.Test Schedule and Budget](#_Toc134539101)
-
-[9.Test Planning](#_Toc134539102)
-
-[10.References](#_Toc134539103)
-
-[11.Appendix: Testcases](#_Toc134539104)
-
-[\<TS-001\> User interaction with Data](#_Toc134539105)
-
-[\<TC-001-001\> (Create new device)](#_Toc134539106)
-
-[\<TC-001-002\> (Edit attribute of device)](#_Toc134539107)
-
-[\<TC-001-003\> (Add attachment)](#_Toc134539108)
-
-[\<TC-001-004\> (Change the theme)](#_Toc134539109)
-
-[\<TC-001-005\> (Load a new valid library)](#_Toc134539110)
-
-[\<TS-002\> File operations](#_Toc134539111)
-
-[\<TC-002-001\> (Loading of a valid file with validation)](#_Toc134539112)
-
-[\<TC-002-002\> (Export of a valid device in a file with validation)](#_Toc134539113)
-
-[\<TS-003\> Error Handling](#_Toc134539114)
-
-[\<TC-003-001\> (Loading of an invalid file with validation)](#_Toc134539115)
-
-[\<TC-003-002\> (Export of an invalid device in a file with validation)](#_Toc134539116)
+| 0.1 | 11.03.2023 | [Michael Grote](https://github.com/michi3214) | Initial Setup |
+| 0.2 | 16.03.2023 | [Michael Grote](https://github.com/michi3214) | Add features |
+| 0.3 | 04.04.2023 | [Michael Grote](https://github.com/michi3214) | Add testcases |
+| 0.4 | 16.04.2023 | [Michael Grote](https://github.com/michi3214) | Add testcases |
+| 0.5 | 08.05.2023 | [Michael Grote](https://github.com/michi3214) | Add file paths |
+| 1.0 | 09.05.2023 | [Michael Grote](https://github.com/michi3214) | Add reviewer and tester |
 
 
-# Scope
+# 1. Scope
 
-This STP (System Test Plan) specifies the test strategy and test planning. It references test to be performed to verify the accordance of the demanded features given by the SRS (System Requirements Specification) to the implemented features. The document derived from the STP in the STR (System Test Report) where additionally the results are given.
+This STP (System Test Plan) specifies the test strategy and test planning. It refers to the tests that ensure the fulfillment of the requirements from the SRS (System Requirements Specification) in the software. In doing so, the tests check whether the requirements are covered by the implemented functions. 
+The document derived from the STP is the STR (System Test Report), which also lists the results.
 
-1.
-# Glossary
+# 2. Glossary
 
 **TC** Testcase
 
@@ -72,8 +25,8 @@ This STP (System Test Plan) specifies the test strategy and test planning. It re
 
 **GUI** Graphical User Interface
 
-1.
-# Product Names and Attributes
+
+# 3. Product Names and Attributes
 
 The following test objects must be verified:
 
@@ -81,8 +34,7 @@ The following test objects must be verified:
 | --- | --- | --- | --- |
 | 1 | Build v3.0 | Standalone Modelling Wizard | Windows Standalone Application with a GUI |
 
-1.
-# Features
+# 4. Features
 
 The following requirements must be verified, as long as they are not classified as "not to be tested". This table shows the test coverage between functionality and test suite.
 
@@ -90,18 +42,15 @@ The following requirements must be verified, as long as they are not classified 
 | --- | --- | --- | --- |
 | LF10: Import | Imports file by absolute path | A | TS-002 |
 | LF20: File validation | Detect wrongly formatted imported files and throw an error to the user | B | TS-002, TS-003 |
-| LF30: Error handling
- | Handle errors (e.g. wrong user input) | A | T-S003 |
+| LF30: Error handling| Handle errors (e.g. wrong user input) | A | T-S003 |
 | LF40: GUI | Display a GUI and accept user input. | A | TS-001 |
-| LF50: Display device in a readable way | Display the attributes of selected device.
-
- | A | TS-001 |
+| LF50: Display device in a readable way | Display the attributes of selected device.| A | TS-001 |
 | LF60: Edit device | Edit the attributes of a device. | A | TS-001 |
 | LF70: Create device | Create an own device by the imports from the libraries. | A | TS-001 |
 | LF80: Export device | Save created device into file. | A | TS-002 |
 
-1.
-# Test Preparation Strategy
+
+# 5. Test Preparation Strategy
 
 The creation of tests will be application case based. Two main application cases can be identified, the new GUI and file operations.
 
@@ -109,10 +58,12 @@ The GUI is the first main application case. The GUI provides a view of the loade
 
 File operations represent the second main application case. Device files need to be loaded, validated, and saved to ensure full functionality of the application for the user.
 
-1.
-# Test Execution Strategy
+In addition, the handling of incorrect entries by the user must be taken into attention. Therefore, error handling is added as a further point.
 
-Most functions of the application had been changed and should be tested. Because it is not possible to test all cases, we test the main functions. The test is divided into the following phases:
+
+# 6. Test Execution Strategy
+
+Most functions of the application had been changed and should be tested. Because it is not possible to test all cases, we test the main functions. The test is divided into the following phases, based on the preparation strategy:
 
 1. Graphical User Interface
 2. File operations
@@ -122,252 +73,218 @@ Since the user interaction are needed for the application to work, these must be
 
 Then the file operations can be tested. The created devices should be exported, and existing devices should be imported.
 
-Also invalid data should be found and the user should be informed about the error. The tests will use invalid inputs to test this requirements.
+Also, invalid data should be found and the user should be informed about the error. The tests will use invalid inputs to test this requirement.
 
-1.
-# Test Equipment
+
+# 7. Test Equipment
 
 The following equipment must be available for testing:
 
 - A computer with Windows 10 or higher
 - The standalone Device Modelling Wizard software
 
-1.
-# Test Schedule and Budget
+
+# 8. Test Schedule and Budget
 
 The testing of the application begins as soon as the application is completed. This makes it possible to make the necessary corrections quickly.
 
 No budget is needed for the tests, as they are all performed by hand. Only the tester needs to get paid.
 
-1.
-# Test Planning
+# 9. Test Planning
 
 | **Testsuite** | **Test objective** | **Testplan Creator** | **Testplan Reviewer** | **Tester** |
 | --- | --- | --- | --- | --- |
-| TS-001 | User interaction with Data | Michael Grote | Sophie Kirschner | Robin Ziegler |
-| TS-002 | File operations | Michael Grote | Sophie Kirschner | Robin Ziegler |
-| T-S003 | Error Handling | Michael Grote | Sophie Kirschner | Robin Ziegler |
+| TS-001 | User interaction with Data | [Michael Grote](https://github.com/michi3214) | [Sophie Kirschner](https://github.com/sophiekirschner) | [Robin Ziegler](https://github.com/robinziegler) |
+| TS-002 | File operations | [Michael Grote](https://github.com/michi3214) | [Sophie Kirschner](https://github.com/sophiekirschner) | [Robin Ziegler](https://github.com/robinziegler) |
+| T-S003 | Error Handling | [Michael Grote](https://github.com/michi3214) | [Sophie Kirschner](https://github.com/sophiekirschner) | [Robin Ziegler](https://github.com/robinziegler) |
 
-1.
-# References
+# 10. References
 
 The Software Requirements Specification (SRS) can be found in Github. (See [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D))
 
-1.
-# Appendix: Testcases
 
-1.
-## User interaction with Data
+# 11. Appendix: Testcases
 
-  1.
-### (Create new device)
+
+## \<TS-001\> User interaction with Data
+
+### \<TC-001-001\> Create new device
 
 | Testcase-ID: | TC-001-001 |
 | --- | --- |
 | Testcase-Name: | Create new device |
 | Req.-ID: | LF40, LF50, LF60, LF70 |
 | Description | The test case verifies that the application can create a new device. |
-|
- |
- |
-| Test Steps |
+
 | Step | Action | Expected result |
+| --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. |
 | 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device with the name "AutomationComponent". |
-| 3 | Change the mode from "Easy mode" to "Advanced mode". Click "Options" in the menu and "Advanced Mode". | There should be displayed more configurations for the attributes and the label under "Option" should change to "Easy Mode". Also, there should be a new button in "System Class" with the label "Add System Unit Class". |
-| 4 | Click on the "Add System Unit Class"-Button in "System Classes". Expand the tree view and check one device and then click "Add". | A dialog should be opened. After clicking on "Add" the selected devices should be added into "System Unit Class" and the dialog should be closed. |
+| 3 | Click on the "Add System Unit Class"-Button in "System Classes". Expand the tree view and check one device and then click "Add". | A dialog should be opened. After clicking on "Add" the selected devices should be added into "System Unit Class" and the dialog should be closed. |
 
-  1.
-### (Edit attribute of device)
+
+###  \<TC-001-002\> Edit attribute of device
 
 | Testcase-ID: | TC-001-002 |
 | --- | --- |
 | Testcase-Name: | Edit attribute of devices |
 | Req.-ID: | LF40, LF50, LF60 |
 | Description | The test case verifies that the application can create a new device. |
-|
- |
- |
-| Test Steps |
+
 | Step | Action | Expected result |
+| --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. |
 | 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device. |
 | 3 | Open the "AutomationComponent". Open the expander with the name "IdentificationData" Now change the value of Manufacturer in the right grid. Then select another attribute in the grid and change the value of this attribute. | The user input should be accepted and displayed correctly in the grid. |
 
-  1.
-### (Add attachment)
+ 
+###  \<TC-001-003\> Add attachment
 
 | Testcase-ID: | TC-001-003 |
 | --- | --- |
 | Testcase-Name: | Add attachment to device |
 | Req.-ID: | LF40, LF50, LF60 |
 | Description | The test case verifies that the application can add a new attachment to a device. |
-|
- |
- |
-| Test Steps |
+
 | Step | Action | Expected result |
+| --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. |
 | 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device with the name "AutomationComponent". |
 | 3 | Open the "Attachments" in the menu bar. | The Attachments menu item should now be highlighted with a blue line. |
 | 4 | Now press "Add Attachment" and select the file. | The file explorer will be opened. After selecting the file, the file name should be listed in the application. |
-|
- |
- |
- |
-| Test data: TD-002-001 |
+
+Test data:  TD-001-003 
 | Dataset | File | Validation |
+| --- | --- | --- |
 | 1 | 139059\_Festo\_Automatisierung\_Prozessventile\_WhitePaper\_DE142460\_202005\_V01.pdf | valid |
 
-  1.
-### (Change the theme)
+
+### \<TC-001-004\> Change the theme
 
 | Testcase-ID: | TC-001-004 |
 | --- | --- |
 | Testcase-Name: | Change the theme |
 | Req.-ID: | LF40, LF50 |
 | Description | The test case verifies that the application can change the colour theme. |
-|
- |
- |
-| Test Steps |
+
+
 | Step | Action | Expected result |
+| --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. |
 | 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device with the name "AutomationComponent". |
 | 3 | Click on the "Options" in the menu bar and click on "Darkmode" or "Lightmode" depends on your actual theme. | The theme of the application should be changed. |
 | 4 | Open the "System Classes", "Interfaces", "Role Classes" and "Attachments" and compare the design with the expected design pattern. | The colour theme should be used in every menu. In Darkmode the text colour should be white and the background light grey. In lightmode the background should be white and the text colour should be black. |
 
-  1.
-### (Load a new valid library)
+
+### \<TC-001-005\> Load a new valid library
 
 | Testcase-ID: | TC-001-005 |
 | --- | --- |
 | Testcase-Name: | Load a new valid library |
 | Req.-ID: | LF40, LF70 |
 | Description | The test case verifies that the application can load a new aml-library. |
-|
- |
- |
-| Test Steps |
+
 | Step | Action | Expected result |
+| --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. |
-| 2 | Create a new device by clicking "Create new File". |
- |
+| 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device with the name "AutomationComponent". |
 | 3 | Click "Libraries" in the menu bar, then "Add library". | The explorer should be opened. |
 | 4 | Select the library file to import it. | The library should be loaded into the Application and displayed in the list under "Libraries" in the menu bar. |
-|
- |
- |
- |
-| Test data: TD-001-004 |
+
+Test data: TD-001-004 
+
 | Dataset | File | Validation |
+| --- | --- | --- |
 | 1 | valid/IndustrialSensorLibrary\_v1\_0\_0.aml | valid |
 
-1.
-## File operations
 
-  1.
-### (Loading of a valid file with validation)
+## \<TS-002\> File operations
+
+### \<TC-002-001\> Loading of a valid file with validation
 
 | Testcase-ID: | TC-002-001 |
 | --- | --- |
 | Testcase-Name: | Loading of a valid file with validation |
 | Req.-ID: | LF10, LF20, LF50 |
 | Description | The test case verifies that the application can load a valid file. |
-|
- |
- |
-| Test Steps |
+
 | Step | Action | Expected result |
+| --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. |
 | 2 | Select a valid input file for the validation, by selecting "Open File", and then choose the file in explorer. | The validation is executed successfully, and the file is loaded completely and correctly without error message. |
 | 3 | Check that the data has been interpreted correctly Compare the expected data with the data in "System Unit Class" and their "Attributes", also compare the data in "Interfaces" and "Role Classes". | All data should be displayed readable and correctly. |
-|
- |
- |
- |
-| Test data: TD-002-001 |
+
+Test data: TD-002-001
 | Dataset | File | Validation |
+| --- | --- | --- |
 | 1 | valid/MURR.4000-73000-0200000.amlx | valid |
 | 2 | valid/MVK MPNIO DI6 DO6 IOL2 IRT PP-55516.amlx | valid |
 
-  1.
-### (Export of a valid device in a file with validation)
+
+### \<TC-002-002\> Export of a valid device in a file with validation
 
 | Testcase-ID: | TC-002-002 |
 | --- | --- |
 | Testcase-Name: | Export of a valid device in a file with validation |
 | Req.-ID: | LF10, LF20, LF50, LF60, LF80 |
 | Description | The test case verifies that the application can export a valid file. |
-|
- |
- |
-| Test Steps |
+
 | Step | Action | Expected result |
+| --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. |
 | 2 | Select a valid input file for the validation, by selecting "Open File". | The validation is executed successfully, and the conversion is completed correctly without error message. |
 | 3 | Edit some attributes in "System Unit Class", be sure to add some new attributes and change some old ones. | Changes are displayed correctly. In the title bar the text changed from "saved" to "unsaved". |
 | 4 | Click on "File" and select "Save", select location in the file explorer and save file. | Valid file can be saved without errors and filename is generated automatically by manufacturer and product code. |
 | 5 | Open the new file in the Application and check if the changes were applied correctly and the file is still valid. | File opened without error and changes of the attributes are displayed correctly. |
-|
- |
- |
- |
-| Test data: TD-002-002 |
+
+Test data: TD-002-002 
 | Dataset | File | Validation |
+| --- | --- | --- |
 | 1 | valid/MURR.4000-73000-0200000.amlx | valid |
 | 2 | valid/Murrelektronik\_7000-40021-6340500.amlx | valid |
 | 3 | valid/MVK MPNIO DI6 DO6 IOL2 IRT PP-55516.amlx | valid |
 
-1.
-## Error Handling
 
-  1.
-### (Loading of an invalid file with validation)
+## \<TS-003\> Error Handling
+
+
+### \<TC-003-001\> Loading of an invalid file with validation
 
 | Testcase-ID: | TC-003-001 |
 | --- | --- |
 | Testcase-Name: | Loading of an invalid file with validation |
 | Req.-ID: | LF10, LF20, LF30 |
 | Description | The test case verifies that the application can validate a file and find invalid files by opening. |
-|
- |
- |
-| Test Steps |
+
 | Step | Action | Expected result |
+| --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. |
 | 2 | Select an invalid input file for the validation, by selecting "Open File", and then choose the file in explorer. | The validation is executed successfully, and the file is not loaded. The User get a message about the error. |
-|
- |
- |
- |
-| Test data: TD-003-001 |
+
+Test data: TD-003-001
 | Dataset | File | Validation |
+| --- | --- | --- |
 | 1 | invalid/7000-40041-5770150.amlx | invalid |
 | 2 | invalid/7030-12361-1261000.amlx | invalid |
 | 3 | invalid/MURR.8000-88010-3570500.amlx | invalid |
 
-  1.
-### (Export of an invalid device in a file with validation)
+
+### \<TC-003-002\> Export of an invalid device in a file with validation
 
 | Testcase-ID: | TC-003-002 |
 | --- | --- |
 | Testcase-Name: | Export of an invalid device in a file with validation |
 | Req.-ID: | LF10, LF20, LF30, LF60, LF80 |
 | Description | The test case verifies that the application can handle a wrong input from the user and that it informs the user right. |
-|
- |
- |
-| Test Steps |
+
 | Step | Action | Expected result |
+| --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. |
 | 2 | Select a valid input file for the validation, by selecting "Open File" or create a new file by "New file" | The validation is executed successfully, and the conversion is completed correctly without error message. |
 | 3 | Delete the manufacturer of the first element in "System Unit Class" under "IndentificationData". | An orange warning sign appears at the upper right edge of the application. Hovering over the ICON displays the error message. |
 | 4 | Click on "File" and select "Save". | The file cannot be saved, and the application should show a message with the reason. |
-|
- |
- |
- |
-| Test data: TD-003-002 |
+
+Test data: TD-003-002
 | Dataset | File | Validation |
+| --- | --- | --- |
 | 1 | valid/Murrelektronik\_7000-40021-6340500.amlx | valid |
