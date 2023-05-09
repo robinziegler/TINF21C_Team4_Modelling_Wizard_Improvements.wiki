@@ -134,8 +134,10 @@ The system shall display a graphical user interface (GUI) to the user. This GUI 
 The application shall be used on Windows 10 or above. The limitations of the environment are identical to the limitations of the .NET Framework.
 
 # 6. Prototypes of the UI 
-## 6.1 Generic Data
+## 6.1 System Unit Class
 ![AdvancedMode](https://user-images.githubusercontent.com/96117277/198146532-2bb52457-4921-46b4-a2c4-445847c0cce6.jpg)
+
+## 6.2 Role Classes
 
 ## 6.2 Interfaces
 
