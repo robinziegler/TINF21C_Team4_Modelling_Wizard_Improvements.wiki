@@ -110,22 +110,6 @@ Is used in the converter class used to convert .edz files to .xaml files.
 This stores everything what is importent to save the current state of the program like Darkmode as bool, experdmode as bool, config data witch holds all the preloaded librarys and Loaded -Rollclass, -SystemUnitClass and -LoadedInterface eatch as a List of Library Objects.
 ### MyTreeNode
 Is used as the holder of the the config data the user seees when cliching on the Add class buttons.
-
-| **Classname** | _ **S** __**torage**__ **location** _ |
-| --- | --- |
-| About | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/About.xaml.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/About.xaml.cs) |
-| AnimationClass | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/AnimationClass.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/AnimationClass.cs) |
-| AutomationMLDataTables | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/AutomationMLDataTables.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/AutomationMLDataTables.cs) |
-| ClassOfListFromReferenceFile | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/ClassOfListsFromReferencefile.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/ClassOfListsFromReferencefile.cs) |
-| DeviceDescription | GUI: [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/DeviceDescription.Designer.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/DeviceDescription.Designer.cs)_Logic:_ [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/DeviceDescription.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/DeviceDescription.cs) |
-| ModellingWizard | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/ModellingWizard.xaml.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/ModellingWizard.xaml.cs) |
-| MWController | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/MWController.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/MWController.cs) |
-| MWData | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/MWData.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/MWData.cs) |
-| MWDevice | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/MWDevice.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/MWDevice.cs) |
-| Resources | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/Resources](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/Resources) |
-| SearchAMLComponentFile | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/SearchAMLComponentFile.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/SearchAMLComponentFile.cs) |
-| SearchAMLLibraryFile | [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/tree/master/SOURCE/Plugin/SearchAMLLibraryFile.cs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/Plugin/SearchAMLLibraryFile.cs) |
-
 # Subsystem specification
 
 All modules have no external data.
