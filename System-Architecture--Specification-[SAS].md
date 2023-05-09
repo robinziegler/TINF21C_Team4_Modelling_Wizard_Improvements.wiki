@@ -7,7 +7,7 @@
 | 0.3 | 18.10.2022 | Nils Hoffmann | Rework of some chapters |
 | 1.0 | 20.10.2022 | Fabian Kreuzer | Visual updates |
 | 1.1 | 13.04.2023 | Fabian Kreuzer | New Version Start |
-| 1.2 | 14.04.2023 | Fabian Kreuzer | Removed previos points 1-3|
+| 1.2 | 14.04.2023 | Fabian Kreuzer | Removed previos points 1-3/Redundance|
 | 1.3 | 20.04.2023 | Fabian Kreuzer | System Design |
 | 1.4 | 22.04.2023 | Fabian Kreuzer | System Design |
 # Introduction
