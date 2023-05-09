@@ -34,6 +34,8 @@ _ **.NET** _ _The .NET Framework is a software development and runtime environme
 
 _ **IODD** _ _IO Device Description describes the sensors and other participants in an IO-Link network._
 
+**GUID** Globally Unique Identifier a 16 Byte Nummer used as an Unique ID
+
 # System Overview
 
 The system is currently a standalone application for Windows 10 or higher. It might be usable on prior Windows versions but it is nether testet nor intended as the support for these versions has already runn out.
