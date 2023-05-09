@@ -151,7 +151,7 @@ All modules have no external data.
 
 | _ **\<MOD.001\>** _ | _Graphical User Interface_ |
 | --- | --- |
-| _ **System requirements covered:** _ |[/BUG30/DeleteWithoutConfirmation](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/27), [/BUG40/DeletedInterface](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/28), [/ENH/10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/13), [/ENH/30/EasyMode](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/10), [/ENH/40/ErrorHandling](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/9), [/ENH/50/RemoveFileInputs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/8), [/ENH/60/SaveButtons](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/7), [/ENH/70/OpenAndImport](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/6)|
+| _ **System requirements covered:** _ |LF40: GUI, LF50: Display device in a readable way|
 | _ **Service:** _ | _The graphical user interface is taking input from the user and sending it to the controller by calling event functions._ |
 | _ **Interfaces:** _ | _-__--_ |
 | _ **Modul documentation:** _ | [https://github.com/H4CK3R-01/TINF20C\_ModellingWizard\_Devices/wiki/MOD.001:-Graphical-User-Interface-(GUI)](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/wiki/MOD.001:-Views-(GUI)) |
