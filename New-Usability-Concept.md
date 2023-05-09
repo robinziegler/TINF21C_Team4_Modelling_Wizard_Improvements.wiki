@@ -246,9 +246,11 @@ Display of selected table entry below the table unnecessary.
 # 7. Attachments
 
 ![image](https://user-images.githubusercontent.com/96117790/234874005-cc329df8-4434-42b5-ba34-0f1a13b069ad.png)
+
 _Picture 10: Attachments tab overview_
 
 ![image](https://user-images.githubusercontent.com/96117790/234874185-9af53d1a-e531-41c8-8302-297c41a3841e.png)
+
 _Picture 11: Attachments „Add Attachment” button clicked -> Attachment Selection menu_
 
 ## 7.1 Issue 1: “Role Class Library” and “Interface Class Library”
