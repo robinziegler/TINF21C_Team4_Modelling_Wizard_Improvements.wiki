@@ -151,7 +151,7 @@ All modules have no external data.
 
 | _ **\<MOD.001\>** _ | _Graphical User Interface_ |
 | --- | --- |
-| _ **System requirements covered:** _ |LF40: GUI, LF50: Display device in a readable way|
+| _ **System requirements covered:** _ |LF40: GUI, LF50: Display device in a readable way, LF60: Edit device|
 | _ **Service:** _ | _The graphical user interface is taking input from the user and sending it to the controller by calling event functions._ |
 | _ **Interfaces:** _ | _-__--_ |
 | _ **Modul documentation:** _ | [https://github.com/H4CK3R-01/TINF20C\_ModellingWizard\_Devices/wiki/MOD.001:-Graphical-User-Interface-(GUI)](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/wiki/MOD.001:-Views-(GUI)) |
@@ -160,7 +160,7 @@ All modules have no external data.
 
 | _ **\<MOD.002\>** _ |_Processes_|
 | --- | --- |
-| _ **System requirements covered:** _ |[/BUG10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/12), [/BUG20/OpenSavedFiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/5), [/BUG40/DeletedInterface](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/28), [/ENH/20/DeviceName](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/11), [/ENH/30/EasyMode](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/10), [/ENH/40/ErrorHandling](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/9)|
+| _ **System requirements covered:** _ |LF10: Import, LF20: File validation, LF30: Error handling, LF70: Create device, LF80: Export device|
 | _ **Service:** _ | _Logic distribution is handled by the controller. It is reacting to the events triggered by the GUI and takes care of creating the respective objects. Also the input and output functions are implemented in the controller._|
 | _ **Interfaces:** _ | _-__--_ |
 | _ **Modul documentation:** _ |  [https://github.com/H4CK3R-01/TINF20C\_ModellingWizard\_Devices/wiki/MOD.002:-Controller](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/wiki/MOD.002:-Controller) |
