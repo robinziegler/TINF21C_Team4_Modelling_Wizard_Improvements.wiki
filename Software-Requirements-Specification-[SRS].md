@@ -120,6 +120,20 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 ![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/9bf48a19-244e-4056-9e73-2f7ae0ff0a39)
 
 
+## 2.8 <UC.008> Add library to device
+
+|Use Case's Objective:|User wants to add a library to existing device|
+| -- | -- |
+|System Boundary:|The application itself|
+|Precondition:|The user created or loaded a device|
+|Postcondition on success:|The user has successfully added a library to his device|
+|Involved Users:|Every end-user of the application|
+|Triggering Event:|When the user has the need to add a library to his device|
+
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/3c41546d-74db-4e53-b9d1-b27b8fcfadd1)
+
+
+
 # 3. Functional Features
 
 
