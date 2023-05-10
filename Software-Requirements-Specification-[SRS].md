@@ -194,23 +194,123 @@ The system should respond instantly after a user's action.
 
 [/BUG40/DeletedInterface](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/28)
 
+[/BUG50/ListViewForAttributes](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/75)
+
+[/BUG60/SeperateMenuBar](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/72)
+
+[/BUG70/VisualDisplacement](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/71)
+
+[/BUG80/TextColoursRemoved](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/68)
+
+[/BUG90/ThemeChangesDialog](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/66)
+
+[/BUG100/WrongColouring](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/62)
+
+[/BUG110/Semantic](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/60)
+
+[/BUG120/ContentDialogSize](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/52)
+
+[/BUG130/VisualFeedback](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/134)
+
+[/BUG140/CrashWhileEdit](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/130)
+
+[/BUG150/AttributeHighlight](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/115)
+
+[/BUG160/LibraryVisualization](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/114)
+
+[/BUG170/LocalStorage](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/97)
+
+[/BUG180/WrongText](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/82)
+
+[/BUG190/WindowRefactoring](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/132)
+
+[/BUG200/DialogCancel](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/133)
+
+[/BUG210/ChangeFilename](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/135)
+
+[/BUG220/DataGridSize](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/136)
+
+[/BUG230/UpdateStatus](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/137)
+
 
 
 # 6. Enhancements
 
-[/ENH/10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/13)
+[/ENH10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/13)
 
-[/ENH/20/DeviceName](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/11)
+[/ENH20/DeviceName](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/11)
 
-[/ENH/30/EasyMode](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/10)
+[/ENH30/EasyMode](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/10)
 
-[/ENH/40/ErrorHandling](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/9)
+[/ENH40/ErrorHandling](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/9)
 
-[/ENH/50/RemoveFileInputs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/8)
+[/ENH50/RemoveFileInputs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/8)
 
-[/ENH/60/SaveButtons](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/7)
+[/ENH60/SaveButtons](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/7)
 
-[/ENH/70/OpenAndImport](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/6)
+[/ENH70/OpenAndImport](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/6)
+
+[/ENH80/LoadLibraryRepositioning](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/40)
+
+[/ENH90/ModeIndicator](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/41)
+
+[/ENH100/RemoveAbout](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/42)
+
+[/ENH110/AttributesButton](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/43)
+
+[/ENH120/RemoveInterfaceClassLibrary](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/44)
+
+[/ENH130/RemoveColumn](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/45)
+
+[/ENH140/RemoveTableDisplay](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/46)
+
+[/ENH150/EditDataTypes](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/47)
+
+[/ENH160/DeleteOption](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/48)
+
+[/ENH170/RemoveTextfields](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/49)
+
+[/ENH180/InformationTexts](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/50)
+
+[/ENH190/Dialog](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/51)
+
+[/ENH200/AddingInterfaces](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/53)
+
+[/ENH210/AddTable](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/54)
+
+[/ENH220/AMLFiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/57)
+
+[/ENH230/Attachements](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/58)
+
+[/ENH240/DarkLightMode](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/61)
+
+[/ENH250/TitleBar](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/63)
+
+[/ENH260/UpdateTables](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/64)
+
+[/ENH270/ReplaceListView](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/70)
+
+[/ENH280/AboutDialog](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/73)
+
+[/ENH290/Filename](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/76)
+
+[/ENH300/UnsavedChanges](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/77)
+
+[/ENH310/ValueValidation](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/78)
+
+[/ENH320/StartDialog](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/79)
+
+[/ENH330/AddRoleClass](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/85)
+
+[/ENH340/VisualLoading](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/88)
+
+[/ENH350/SaveOptions](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/89)
+
+[/ENH360/AutomaticExpansion](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/112)
+
+[/ENH370/NavBarIcons](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/113)
+
+[/ENH380/BackArrow](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/116)
 
 
 # 7. References
