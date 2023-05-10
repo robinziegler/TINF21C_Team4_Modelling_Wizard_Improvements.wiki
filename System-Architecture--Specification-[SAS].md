@@ -197,12 +197,12 @@ _Exception handling is necessary to prevent errors caused by the user while usin
 
 # Figures
 
-[Figure 1 – Architecture](##architectural-model)
+[Figure 1 – Architecture](#architectural-model)
 
-[Figure 2 - UIs](##-Views-mod.001)
+[Figure 2 - UIs](#-Views-mod.001)
 
-[Figure 3 - Processes](##processes-mod.002)
+[Figure 3 - Processes](#processes-mod.002)
 
-[Figure 4 - Objects](##objects-mod.003)
+[Figure 4 - Objects](#objects-mod.003)
 
 #
