@@ -62,7 +62,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 | -- | -- |
 |System Boundary:|The application itself|
 |Precondition:|The user needs to have the minimal required data for the device or interface to be added.|
-|Postcondition on success:|The user has successfully created an interface|
+|Postcondition on success:|The user has successfully added an interface to his device|
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user wants to add a device interface|
 
@@ -88,11 +88,36 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 | -- | -- |
 |System Boundary:|The application itself|
 |Precondition:|The user created or loaded a device|
-|Postcondition on success:|The user created or loaded at least one device successfully|
+|Postcondition on success:|The user has successfully added an attachment to his device|
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user has the need to edit device data and add attachments such as icons.|
 
 ![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/ef8cb196-fd3a-4ff0-86dd-28c198c83f63)
+
+## 2.6 <UC.006> Add system unit classes to device
+
+|Use Case's Objective:|User wants to add a system unit class to existing device|
+| -- | -- |
+|System Boundary:|The application itself|
+|Precondition:|The user created or loaded a device|
+|Postcondition on success:|The user has successfully added a system unit class to his device|
+|Involved Users:|Every end-user of the application|
+|Triggering Event:|When the user has the need to add a system unit class to his device|
+
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/3e18a50a-bda1-4175-b3fd-0c2e194fc820)
+
+
+## 2.7 <UC.007> Add role class to device
+
+|Use Case's Objective:|User wants to add a role class to existing device|
+| -- | -- |
+|System Boundary:|The application itself|
+|Precondition:|The user created or loaded a device|
+|Postcondition on success:|The user has successfully added a role class to his device|
+|Involved Users:|Every end-user of the application|
+|Triggering Event:|When the user has the need to add a role class to his device|
+
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/9bf48a19-244e-4056-9e73-2f7ae0ff0a39)
 
 
 # 3. Functional Features
