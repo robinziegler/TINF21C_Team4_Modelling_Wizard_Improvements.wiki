@@ -8,14 +8,17 @@
 | 0.4 | 16.04.2023 | [Michael Grote](https://github.com/michi3214) | Add testcases |
 | 0.5 | 08.05.2023 | [Michael Grote](https://github.com/michi3214) | Add file paths |
 | 1.0 | 09.05.2023 | [Michael Grote](https://github.com/michi3214) | Add reviewer and tester |
+| 1.1 | 10.05.2023 | [Michael Grote](https://github.com/michi3214) | Content addition |
 
 
-# 1. Scope
+# 1. Introduction 
+This STP (System Test Plan) specifies the test strategy and test planning for the application "Modelling Wizard".
 
-This STP (System Test Plan) specifies the test strategy and test planning. It refers to the tests that ensure the fulfillment of the requirements from the SRS (System Requirements Specification) in the software. In doing so, the tests check whether the requirements are covered by the implemented functions. 
-The document derived from the STP is the STR (System Test Report), which also lists the results.
+## 1.1 Scope
+It refers to the tests that ensure the fulfillment of the requirements from the [SRS (System Requirements Specification)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D) in the software. In doing so, the tests check whether the requirements are covered by the implemented functions. 
+The document derived from the STP is the [STR (System Test Report)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STR), which also lists the results.
 
-# 2. Glossary
+## 1.2 Glossary
 
 **TC** Testcase
 
@@ -26,7 +29,7 @@ The document derived from the STP is the STR (System Test Report), which also li
 **GUI** Graphical User Interface
 
 
-# 3. Product Names and Attributes
+## 1.3 Product names and attributes
 
 The following test objects must be verified:
 
@@ -105,10 +108,19 @@ The Software Requirements Specification (SRS) can be found in Github. (See [http
 
 # 11. Appendix: Testcases
 
+## 11.1 Naming conventions
 
-## \<TS-001\> User interaction with Data
+Test suite = \<TS-**TS_number**\>
 
-### \<TC-001-001\> Create new device
+Testcase  = \<TC-**TS_number**-**TC_number**\>
+
+Test data = \<TD-**TS_number**-**TC_number**\>
+
+## 11.2 Tests
+
+### \<TS-001\> User interaction with Data
+
+#### \<TC-001-001\> Create new device
 
 | Testcase-ID: | TC-001-001 |
 | --- | --- |
@@ -123,7 +135,7 @@ The Software Requirements Specification (SRS) can be found in Github. (See [http
 | 3 | Click on the "Add System Unit Class"-Button in "System Classes". Expand the tree view and check one device and then click "Add". | A dialog should be opened. After clicking on "Add" the selected devices should be added into "System Unit Class" and the dialog should be closed. |
 
 
-###  \<TC-001-002\> Edit attribute of device
+####  \<TC-001-002\> Edit attribute of device
 
 | Testcase-ID: | TC-001-002 |
 | --- | --- |
@@ -138,7 +150,7 @@ The Software Requirements Specification (SRS) can be found in Github. (See [http
 | 3 | Open the "AutomationComponent". Open the expander with the name "IdentificationData" Now change the value of Manufacturer in the right grid. Then select another attribute in the grid and change the value of this attribute. | The user input should be accepted and displayed correctly in the grid. |
 
  
-###  \<TC-001-003\> Add attachment
+####  \<TC-001-003\> Add attachment
 
 | Testcase-ID: | TC-001-003 |
 | --- | --- |
@@ -159,7 +171,7 @@ Test data:  TD-001-003
 | 1 | 139059\_Festo\_Automatisierung\_Prozessventile\_WhitePaper\_DE142460\_202005\_V01.pdf | valid |
 
 
-### \<TC-001-004\> Change the theme
+#### \<TC-001-004\> Change the theme
 
 | Testcase-ID: | TC-001-004 |
 | --- | --- |
@@ -176,7 +188,7 @@ Test data:  TD-001-003
 | 4 | Open the "System Classes", "Interfaces", "Role Classes" and "Attachments" and compare the design with the expected design pattern. | The colour theme should be used in every menu. In Darkmode the text colour should be white and the background light grey. In lightmode the background should be white and the text colour should be black. |
 
 
-### \<TC-001-005\> Load a new valid library
+#### \<TC-001-005\> Load a new valid library
 
 | Testcase-ID: | TC-001-005 |
 | --- | --- |
@@ -198,9 +210,9 @@ Test data: TD-001-004
 | 1 | valid/IndustrialSensorLibrary\_v1\_0\_0.aml | valid |
 
 
-## \<TS-002\> File operations
+### \<TS-002\> File operations
 
-### \<TC-002-001\> Loading of a valid file with validation
+#### \<TC-002-001\> Loading of a valid file with validation
 
 | Testcase-ID: | TC-002-001 |
 | --- | --- |
@@ -221,7 +233,7 @@ Test data: TD-002-001
 | 2 | valid/MVK MPNIO DI6 DO6 IOL2 IRT PP-55516.amlx | valid |
 
 
-### \<TC-002-002\> Export of a valid device in a file with validation
+#### \<TC-002-002\> Export of a valid device in a file with validation
 
 | Testcase-ID: | TC-002-002 |
 | --- | --- |
@@ -245,10 +257,10 @@ Test data: TD-002-002
 | 3 | valid/MVK MPNIO DI6 DO6 IOL2 IRT PP-55516.amlx | valid |
 
 
-## \<TS-003\> Error Handling
+### \<TS-003\> Error Handling
 
 
-### \<TC-003-001\> Loading of an invalid file with validation
+#### \<TC-003-001\> Loading of an invalid file with validation
 
 | Testcase-ID: | TC-003-001 |
 | --- | --- |
@@ -269,7 +281,7 @@ Test data: TD-003-001
 | 3 | invalid/MURR.8000-88010-3570500.amlx | invalid |
 
 
-### \<TC-003-002\> Export of an invalid device in a file with validation
+#### \<TC-003-002\> Export of an invalid device in a file with validation
 
 | Testcase-ID: | TC-003-002 |
 | --- | --- |
