@@ -155,10 +155,10 @@ First prototype of GUI (in expert mode):
 ![image](https://user-images.githubusercontent.com/96415701/198368274-31b90d77-8c9d-4c3b-a896-dc7238a1e8a6.png)
 
 Final GUI version (in easy mode):
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/af304caa-47b5-4983-9f5f-6ae2cad37cec)
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/55d6560e-66b5-44cb-9f01-a1f7357d31e4)
 
 Final GUI version (in expert mode):
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/0e79db81-8a1d-4ad8-a7c8-2dd2afcf2eb4)
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/6eb49083-359f-474c-8be9-26c54f8424a3)
 
 The graphical user interface should be user friendly. There should not be an overwhelming amount of information, button areas should easily be clickable, there should be no unnecessary buttons, etc..
 
