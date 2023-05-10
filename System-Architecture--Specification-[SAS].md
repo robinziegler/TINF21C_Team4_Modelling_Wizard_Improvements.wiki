@@ -10,6 +10,8 @@
 | 1.2 | 14.04.2023 | Fabian Kreuzer | Removed previos points 1-3/Redundance|
 | 1.3 | 20.04.2023 | Fabian Kreuzer | System Design |
 | 1.4 | 22.04.2023 | Fabian Kreuzer | System Design |
+| 2.0 | 25.04.2023 | Fabian Kreuzer | Finished |
+
 # Introduction
 
 _This project targets the improvement and debugging of an existing stand-alone application which was based on a plugin for the AutomationML editor. This includes modifications on the existing "Easy/Advanced mode" functionality and the "Import" option. Also, improvements on the general usability and user-friendliness are intended in the events of this project. Furthermore, there are multiple cases where it is planned to fix bugs and errors_
