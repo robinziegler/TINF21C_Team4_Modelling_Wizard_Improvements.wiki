@@ -201,8 +201,8 @@ _Exception handling is necessary to prevent errors caused by the user while usin
 
 [Figure 2 - UIs](#-Views-mod.001)
 
-[Figure 3 - Processes](#processes-mod.002)
+[Figure 3 - Processes](#processes-mod002)
 
-[Figure 4 - Objects](#objects-mod.003)
+[Figure 4 - Objects](#objects-mod003)
 
 #
