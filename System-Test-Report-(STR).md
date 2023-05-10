@@ -269,5 +269,5 @@ Test data: TD-003-002
 | 1 | Pass |
 
 # 3. Summary
-Tescases <TC-001-001> to <TC-002-001> and <TC-003-001> were succesfully tested and no problems where found with the App, "Modelling Wizard v1.0.0". <br>
-Testcase <TC-002-002> has shown that there are issues with saving a file. For future versions this has to be made a priority.
+Tescases \<TC-001-001\> to \<TC-002-001\> and \<TC-003-001\> were succesfully tested and no problems where found with the App, "Modelling Wizard v1.0.0". <br>
+Testcase \<TC-002-002\> has shown that there are issues with saving a file. For future versions this has to be made a priority.
