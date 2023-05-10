@@ -70,9 +70,9 @@ We used WinUI3 to implement a new and more Modern Style of the projekt. WinUI3 n
 
 The application is now designed based on the views and pages given by WinUI3. We tried our best to seperate the functions of the UI and processes so that its easier to find what is going on. Therefore we decided to seperate it in our folder structure. We now have views, with all the WinUI3 pages, processes with all our static functions, the user can trigger via elements in the GUI and finally we have objects, with all the different object models we needed. (Build on file structure to be implemented here) a particulary important object is the instances object, which is an internal object. It saves the currently loaded file. One could say it is the drive of our program. With this said you can tell we implemented a MVC patern with the objects as our model, the processes as our Controller and the UI as our View.
 
-![image](https://user-images.githubusercontent.com/96117483/200802884-4a770bc7-574e-4739-b92d-018893b469c3.png)
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117483/2c3e3741-f791-40be-8e7a-2320d390c27f)
 
-_Figure 1 – MVC Architecture_
+_Figure 1 – Architecture_
 
 Almost all the logic is contained in the processes, which thus forms the centre of the entire system architecture and connects our objects with the GUI seen and accessed by the user.
 
@@ -81,6 +81,10 @@ Almost all the logic is contained in the processes, which thus forms the centre 
 The program is designed as a stand-alone application with input from the Modelling Wizard. The "Program" class receives information from the Modelling Wizard's plugin and sends it to the GUI which displays the information for the user to interact with.
 
 ## Views Mod.001
+
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117483/c87cee9a-f3c6-47d2-9a2d-c4b2aa84ef6e)
+
+_Figure 2 – Views
 
 The views are our whole GUI and is based on the newest WPF format WinUI3. Therefore the views are based on different XML pages. In this system we are loading the App.xml page first, this page is only a dummy page to swap to the MainWindow.xml. With this approatch we could easily load a different MainWindow without the need to also load a whole page with all its objects.
 
@@ -95,6 +99,10 @@ These pages are the place where the currently loaded data from instances is disp
 ## Processes Mod.002
 
 All the processes are different static C# classes. These classes hold different methods and would be called libraries in a more procedural approatch.
+
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117483/5f002bbc-a3ca-4253-bbd6-92b95bcf1920)
+
+_Figure 3 – Processes
 
 ### General Functions
 
@@ -116,9 +124,13 @@ The Open.cs class has the open method, which takes in and returns the same objec
 
 This function should use our instances objects to save them either into the old CAEXDocument object or create a new one. Due to time limitations this function is currently not implemented.
 
-## Objects
+## Objects Mod.003
 
 The Objects are our non static classes which hold different data models. We also save the current instances in this folder.
+
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117483/0bef6dad-ae6d-4fb3-89e6-d88a89f193d3)
+
+_Figure 4 – Objects
 
 ### Attachments
 
@@ -185,16 +197,12 @@ _Exception handling is necessary to prevent errors caused by the user while usin
 
 # Figures
 
-[Figure 1 – MVC Architecture](#_Toc102130525)
+[Figure 1 – Architecture](#_Toc102130525)
 
-[Figure 2 - Logic of the plugin](#_Toc102130526)
+[Figure 2 - UIs](#_Toc102130526)
 
-[Figure 3 - Programme Concept](#_Toc102130527)
+[Figure 3 - Processes](#_Toc102130527)
 
-[Figure 4 - Class design from the main application](#_Toc102130528)
-
-[Figure 5 - Class design from the Modelling Wizard](#_Toc102130529)
-
-[Figure 6 - MVC pattern](#_Toc102130529)
+[Figure 4 - Objects](#_Toc102130528)
 
 #
