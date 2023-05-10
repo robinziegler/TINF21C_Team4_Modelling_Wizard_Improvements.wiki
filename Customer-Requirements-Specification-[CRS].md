@@ -4,9 +4,10 @@
 |V0.1|20.09.2022|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Created first version|
 |V0.2|23.09.2022|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Edited Use Cases|
 |V0.3|30.09.2022|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Edited Features|
-|V1.0|06.10.2022|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Added Prototype|
-|V1.1|04.04.2023|[Michael Grote](https://github.com/michi3214)|Edited missing numbers of Features|
-|V1.2|14.04.2023|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Revision|
+|V0.4|06.10.2022|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Added Prototype|
+|V0.5|04.04.2023|[Michael Grote](https://github.com/michi3214)|Edited missing numbers of Features|
+|V0.6|14.04.2023|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Revision|
+|V1.0|11.05.2023|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Update|
 
 # 1. Goal
 The goal of this project is to revise the application. The focus should be on revising the user interface and improving the usability of the application. To improve the usability of the app, more parts of the simple mode should be moved to the advanced mode. The menu of the application should be revised. Menu items with similar functions are to be grouped together for a better overview. According to the requirements, the normal user would like to create or import only an existing device and change individual values and not create a complex device. For a better usability it is necessary to refactor the whole code, with the refactoring of the code the existing bugs have to be fixed. In case of an error, customers wished to be better informed and, if possible, to jump directly with the cursor to the field where the error was triggered.
@@ -36,6 +37,9 @@ The project should not receive any new use cases, as this project is only about 
 |Contributed user|Every end-user of the application.|
 |Triggering event|When the user opens the application and uses the 'new device' button.|
 
+![UC 001](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/105721f0-3f07-4ee5-8b9f-d48a4f7796a0)
+
+
 ### 3.2.2 <UC.002> Save device
 |Use Cases Objective|The user wants to save a currently opened device, by using the "Save" button. 
 |System Boundary|The application itself.|
@@ -43,6 +47,9 @@ The project should not receive any new use cases, as this project is only about 
 |Postcondition on success|The data from the program is saved correctly.|
 |Contributed user|Every end-user of the application.|
 |Triggering event|When the user clicks the "Save" button.|
+
+![UC 002](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/a41a8076-4b03-46fd-9afa-ecd6f75192bc)
+
 
 ### 3.2.3 <UC.003> Add interface from existing library
 |Use Cases Objective|User wants to add an existing interface from the loaded library.|
@@ -53,6 +60,9 @@ The project should not receive any new use cases, as this project is only about 
 |Contributed user|Every end-user of the application.|
 |Triggering event|When the user clicks on the "Add Interface" button.|
 
+![UC 003](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/bf72b6c2-c84f-4c24-8d24-45f6f7384beb)
+
+
 ### 3.2.4 <UC.004> View and edit device data 
 |Use Cases Objective|When a device is either opened or created, the user should see all device data. The user should also be able to edit them.|
 |--|--|
@@ -61,6 +71,9 @@ The project should not receive any new use cases, as this project is only about 
 |Postcondition on success|The entered data is displayed completely and correctly. The user has one device opened.|
 |Contributed user|Every end-user of the application.|
 |Triggering event|A device was successfully opened or created from an existing file.|
+
+![UC 004](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/e384c07e-e570-4e45-bcb2-947853a6e523)
+
 
 ### 3.2.5 <UC.005> Add attachments to device
 |Use Cases Objective|The user wants to add an attachment to a device.|
@@ -71,6 +84,9 @@ The project should not receive any new use cases, as this project is only about 
 |Contributed user|Every end-user of the application.|
 |Triggering event|When the user uses the "Add Attachment" button.|
 
+![UC 005](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/46325630-00ad-4154-a061-98658cae392e)
+
+
 ### 3.2.6 <UC.006> Add system units classes to device
 |Use Cases Objective|User wants to add an existing system unit class from the loaded library.|
 |--|--|
@@ -79,6 +95,8 @@ The project should not receive any new use cases, as this project is only about 
 |Postcondition on success|The user has successfully added a system unit class from the loaded library to the loaded device.|
 |Contributed user|Every end-user of the application.|
 |Triggering event|When the user clicks on the "Add System Unit Class" button.|
+
+![UC 006](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/5b8d4a54-b36f-42d9-bf44-31c2fafac3c9)
 
 ### 3.2.7 <UC.007> Add role class to device
 |Use Cases Objective|User wants to add an existing role class from the loaded library.|
@@ -89,6 +107,8 @@ The project should not receive any new use cases, as this project is only about 
 |Contributed user|Every end-user of the application.|
 |Triggering event|When the user clicks on the "Add Role Class" button.|
 
+![UC 007](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/fe6da397-7db3-4a98-b0a2-5ce336b0acb2)
+
 ### 3.2.8 <UC.008> Load individual library
 |Use Cases Objective|User wants to use an individual library file.|
 |--|--|
@@ -97,6 +117,8 @@ The project should not receive any new use cases, as this project is only about 
 |Postcondition on success|The individual library can be used to add classes.|
 |Contributed user|Every end-user of the application.|
 |Triggering event|When the user clicks on the "Add library" button in the menu.|
+
+![UC 008](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/d469c1de-b309-4d4d-a498-84cf1b2302e9)
 
 ## 3.3 Functional Requirements
 In this chapter, the definable features are described and illustrated with figures.
