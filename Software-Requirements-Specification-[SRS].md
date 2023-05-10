@@ -169,7 +169,11 @@ The programm should be runnable without any installation.
 
 ## 4.1.6 <NF16> Performance
 
-The system should respond instantly after a user's action.
+The application should respond instantly after a user's action.
+
+## 4.1.7 <NF17> Compatibility
+
+The application should be executable on every current system such as Windows 10 or higher. Furthermore the application is only executable on the Windows platform.
 
 
 # 5. Bug fixes
