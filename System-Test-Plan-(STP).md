@@ -12,7 +12,7 @@
 
 
 # 1. Introduction 
-The STP (Software Test Plan) is used to validate the "Modeling Wizard" application. The Modeling Wizard is an application that can be used to create a device. The created devices can be exported to an aml-file or an existing device can be imported from a file. The tests should check whether the customer's requirements for the software are fulfilled. The requirements are taken over here from the [SRS (System Requirements Specification)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D). 
+The STP (Software Test Plan) is used to validate the "Modeling Wizard" application. The Modeling Wizard is an application that can be used to create and edit a device. The created devices can be exported to an aml-file or an existing device can be imported from a file. The tests should check whether the customer's requirements for the software are fulfilled. The requirements are taken over here from the [SRS (System Requirements Specification)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D). 
 
 ## 1.1 Scope
 The tests check the fulfillment of the requirements from the [SRS](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D) in the software. The tests check whether the functional and non-functional requirements are covered by the implemented functions. 
