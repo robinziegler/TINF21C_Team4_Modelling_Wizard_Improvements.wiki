@@ -39,7 +39,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user opens the application and uses the 'New' function to create a new device|
 
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/796dd87a-bafc-478c-a112-174817e02c10)
+> ![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/796dd87a-bafc-478c-a112-174817e02c10)
 
 
 ## 2.2 <UC.002> Save device
