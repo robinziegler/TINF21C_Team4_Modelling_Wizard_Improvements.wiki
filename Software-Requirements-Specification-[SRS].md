@@ -66,20 +66,20 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user wants to add a device interface|
 
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/cf023ca4-eb80-4099-a06e-24e07c75e666)
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/8e44d6f0-dc2b-4816-a092-747eee29a7c9)
 
 
-## 2.4 <UC.004> View device data and device interface data
+## 2.4 <UC.004> View device data 
 
 |Use Case's Objective:|After at least one device was successfully created, the device data should be visible and editable on the user interface|
 | -- | -- |
 |System Boundary:|The application itself|
 |Precondition:|The user created or loaded a device|
-|Postcondition on success:|The user created or loaded at least one device successfully|
+|Postcondition on success:|The user created or loaded at least one device successfully and its data is visible on the screen|
 |Involved Users:|Every end-user of the application|
-|Triggering Event:|When the user wants to view device data and device interface data|
+|Triggering Event:|When the user wants to view device data|
 
-![image](https://user-images.githubusercontent.com/96415701/197352942-49c26217-2fa6-4d6a-87df-0d22f67a9482.png)
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/b839c540-e41e-40a9-ac9e-5c0f4a0020e3)
 
 
 ## 2.5 <UC.005> Add attachments to device
@@ -92,7 +92,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user has the need to edit device data and add attachments such as icons.|
 
-![image](https://user-images.githubusercontent.com/96415701/197352995-8e940e53-9ba2-450c-a9a1-2a11771b66f2.png)
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/ef8cb196-fd3a-4ff0-86dd-28c198c83f63)
 
 
 # 3. Functional Features
