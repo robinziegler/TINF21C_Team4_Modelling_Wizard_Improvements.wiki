@@ -38,7 +38,7 @@ _ **IODD** _ _IO Device Description describes the sensors and other participants
 
 # System Overview
 
-The system is currently a standalone application for Windows 10 or higher. It might be usable on prior Windows versions but it is nether testet nor intended as the support for these versions has already runn out.
+The system is currently a standalone application for Windows 10 or higher. It might be usable on prior Windows versions but it is neither tested nor intended as the support for these versions has already run out.
 
 ## System Environment
 
@@ -46,25 +46,25 @@ The standalone application can only be accessed via Windows, as this operating s
 
 ## Software Environment
 
-For the standalone application to work, you need at least version 4.5 of the .Net framework, as C# was used developing it. This version of the framework is available from the "Windows Vista" operating system variant onwards. The application can be started either by first instaling, via the current published installer and then starting the finished .exe application or running the source code in Microsoft Visual Studio. 
+For the standalone application to work, you need at least version 4.5 of the .Net framework, as C# was used developing it. This version of the framework is available from the "Windows Vista" operating system variant onwards. The application can be started either by first installing, via the current published installer and then starting the finished .exe application or running the source code in Microsoft Visual Studio. 
 
 ## Modifiability
 
-Since the programme is open source and publicly viewable, it can be extended by anyone. This is important if any use cases or issues arise in the future. Therfore we tried or best to keep or Naming consistent and not to overcomplicate or code. Also we commented all more Complex Code blocks to Further increse the Modifiability.
+Since the program is open source and publicly viewable, it can be extended by anyone. This is important if any use cases or issues arise in the future. Therefore we tried our best to keep our naming consistent and not to overcomplicate our code. Also we commented more complex code-blocks to further increase the modifiability.
 
 ## Code Quality
 
-Code quality is one of the most important aspect when it comes to software that is being developed further and may come from different developers. For this reason, we have made it our mission to address and improve the problem of code quality. To maintain a certain standard, we have agreed on certain conventions:
+Code quality is one of the most important aspects when it comes to software that is being developed further and may come from different developers. For this reason, we have made it our mission to address and improve the problem of code quality. To maintain a certain standard, we have agreed on certain conventions:
 
 - Commenting on sections of code that are not clearly understandable in order to explain the implemented idea to others
 - Programming paradigms and programming principles that make the code easy to understand, such as one main function per file and a sensible folder structure.
 - In general the source code should be compliant with the common "Clean Code" guidelines
 
-These lead to the point that the code is indented uniformly to improve readability and comprehension. Furthermore, the program is divided into modules that can then be imported and used. Otherwise, you run the risk of having to write duplicate code. In addition, it is our responsibility to write documentation that records which ideas have been implemented and how, so that the existing functions are easier to understand for future developments and can be built upon.
+These lead to the point that the code is intented uniformly to improve readability and comprehension. Furthermore, the program is divided into modules that can then be imported and used. Otherwise, you run the risk of having to write duplicate code. In addition, it is our responsibility to write documentation that records which ideas have been implemented and how, so that the existing functions are easier to understand for future developments and can be built upon.
 
 # Architectural Concept
 
-We used WinUI3 to implement a new and more Modern Style of the projekt. WinUI3 needs a different structure than the old Project so we decidet to totaly overhall the System Architecture. While doing this we also decided to rewrite most of the code and make a more Object orientet approatch than it was seen in the Older Project. Because of these reasons we neded to totaly overhall the code but, we will try to imlement all the previusly implemented funktions. Sincw in the previus project these funktions are mostly working poorly or not working at all, we will give or best to improve them. Based on the time limetations we certanly will not be able provide a finished Prodoct with all the nessesary functions to make it market ready. We will focus to have everything working what is needed to show of or new Usability concept and improfed GUI. Thats why while desining the Arcetecture we concentrated on a understandable and logic System, so that other teams affter us have an easyer time finishing these functionalitys. 
+We used WinUI3 to implement a new and more Modern Style of the projekt. WinUI3 needs a different structure than the old Project so we decided to totally overhall the System Architecture. While doing this we also decided to rewrite most of the code and make a more Object orientet approatch than it was seen in the Older Project. Because of these reasons we neded to totaly overhall the code but, we will try to imlement all the previusly implemented funktions. Sincw in the previus project these funktions are mostly working poorly or not working at all, we will give or best to improve them. Based on the time limetations we certanly will not be able provide a finished Prodoct with all the nessesary functions to make it market ready. We will focus to have everything working what is needed to show of or new Usability concept and improfed GUI. Thats why while desining the Arcetecture we concentrated on a understandable and logic System, so that other teams affter us have an easyer time finishing these functionalitys. 
 
 ## Architectural Model
 
