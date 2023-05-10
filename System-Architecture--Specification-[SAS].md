@@ -110,38 +110,38 @@ In this folder all the classes we use to create a new document are stored. As th
 
 ### Open 
 
-The Open.cs class has the open method witch takes in and returns the same objects as the load file. It is only also used to load .xaml files, it uses the load method of Load.cs to open .aml files. The loaded classes are stored in the different Instances.
+The Open.cs class has the open method, which takes in and returns the same objects as the load file. It is only used to load .xaml files, it uses the load method of Load.cs to open .aml files. The loaded classes are stored in the different instances.
 
 ### Save
 
-This function Should use our instances objects to save them ether into the old CAEXDocument object or create a new one. Due to time Limetations this function is currently not implementet.
+This function should use our instances objects to save them either into the old CAEXDocument object or create a new one. Due to time limitations this function is currently not implemented.
 
 ## Objects
 
-The Objects are our non static Classes witch hold diverent data models. We also save the current instances in this folder.
+The Objects are our non static classes which hold different data models. We also save the current instances in this folder.
 
-### Attachements
+### Attachments
 
-An atatchment object is our datastructor for an atatchment. It only has the propertys title and base64content. The title is just the atattchment file Name and the base64Content is the file content in base64.
+An attachment object is our datastructor for an attachment. It only has the properties title and base64content. The title is just the attachment file name and the base64Content is the file content in base64.
 
-### Librarys
+### Libraries
 
-The Libraris is our base datatype for all the differnt classes we load out of the .aml/.amlx files it has a name as string, GUID as string, SubLibrarys as a List of Librarys and a List of Atrebutes. it also has methods to Remove and find librarys using its name.
+The Libraries are our base datatype for all the different classes we load out of the .aml/.amlx files. It has a name as string, GUID as string, SubLibrarys as a List of Librarys and a List of attributes. It also has methods to remove and find libraries using its name.
 
 ### OwnDataGrid
 
-Is a child of the windows data grid. We use it to build different grids where different Values are bound to the grid depending on if the user is in experd mode our in easy mode.
+OwnDataGrid is a child of the windows data grid. We use it to build different grids, where different values are bound to the grid depending on if the user is in expert mode or in easy mode.
 
 ### DataforCreatePins
 
-Is used in the converter class used to convert .edz files to .xaml files.
+DataforCreatePins is used in the converter class used to convert .edz files to .xaml files.
 
 ### Instances
 
-This stores everything what is importent to save the current state of the program like Darkmode as bool, experdmode as bool, config data witch holds all the preloaded librarys and Loaded -Rollclass, -SystemUnitClass and -LoadedInterface eatch as a List of Library Objects.
+Instances store everything what is important to save the current state of the program, like darkmode as bool, expertmode as bool, config data which holds all the preloaded libraries and loaded -Roleclass, -SystemUnitClass and -LoadedInterface each as a list of library objects.
 
 ### MyTreeNode
-Is used as the holder of the the config data the user seees when cliching on the Add class buttons.
+MyTreeNode is used as the holder of the config data, which the user sees when clicking on the 'Add class'-buttons.
 
 # Subsystem specification
 
@@ -169,15 +169,15 @@ All modules have no external data.
 
 ## Persistence
 
-The Usage of the publicly available "AMLX" package standard allows the system to be persistent. It also makes the created or edited models available via the AutomationML Editor. Having a persistent application is best used for an industrial environment.
+The usage of the publicly available "AMLX" package standard allows the system to be persistent. It also makes the created or edited models available via the AutomationML Editor. Having a persistent application is best used for an industrial environment.
 
 ## Deployment
 
-To develop the application, one has to install a valid version of Visual Studio, the most recent version is "Visual Studio 2022". As for it now to use the application it can be installed via a installer a s shown in our instalation Guid.
+To develop the application, one has to install a valid version of Visual Studio, the most recent version is "Visual Studio 2022". As for it now to use the application it can be installed via an installer as shown in our installation guide.
 
 ## Data validation
 
-All data checks are running in the background, invisible for the user. The controller is checking for missing information and incorrect entries, that must be specified as mandatory information for examplebefore a conversion can take place, the input file needs to be vali-dated to ensure a conversion is possible. The data validation currently checks for the wrong entries while loading a file. It should be able to at least load a file without every mandatory entry, but not save it.
+All data checks are running in the background, invisible for the user. The controller is checking for missing information and incorrect entries, that must be specified as mandatory information for example before a conversion can take place, the input file needs to be validated to ensure a conversion is possible. The data validation currently checks for the wrong entries while loading a file. It should be able to at least load a file without every mandatory entry, but not save it.
 
 ## Exception handling
 
