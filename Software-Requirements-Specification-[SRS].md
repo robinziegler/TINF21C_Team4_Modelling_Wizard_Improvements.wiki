@@ -7,6 +7,7 @@
 |0.3|17.10.2022|[Dana Frey](https://github.com/DanaFrey)|Added 'Features'|
 |0.4|19.10.2022|[Dana Frey](https://github.com/DanaFrey)|reworks|
 |0.5|20.10.2022|[Dana Frey](https://github.com/DanaFrey)|Added 'Enhancements' and did reworks|
+|1.0|10.05.2023|[Dana Frey](https://github.com/DanaFrey)|Updates for the final version|
 
 # 1. Introduction
 
@@ -141,11 +142,25 @@ When the user has edited a device, he should be able to save the device to a fil
 
 The system should display a graphical user interface after startup of the standalone application. The user will interact with this GUI for every other functionality of the application. For this, the application must be converted from a plugin to a full application on its own.
 
-GUI in easy mode:
+Old GUI from the previous Modelling Wizard team (in easy mode):
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/335f61af-303b-414c-aa3f-b67212cee81e)
+
+Old GUI from the previous Modelling Wizard team (in "advanced" mode = expert mode):
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/ee388c6d-c5ea-418e-9631-ed22edb0b592)
+
+First prototype of GUI (in easy mode):
 ![image](https://user-images.githubusercontent.com/96415701/198368049-ee5204db-92a5-42d2-9af4-f271c6bd99a3.png)
 
-GUI in advanced mode:
+First prototype of GUI (in expert mode):
 ![image](https://user-images.githubusercontent.com/96415701/198368274-31b90d77-8c9d-4c3b-a896-dc7238a1e8a6.png)
+
+Final GUI version (in easy mode):
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/af304caa-47b5-4983-9f5f-6ae2cad37cec)
+
+Final GUI version (in expert mode):
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/0e79db81-8a1d-4ad8-a7c8-2dd2afcf2eb4)
+
+The graphical user interface should be user friendly. There should not be an overwhelming amount of information, button areas should easily be clickable, there should be no unnecessary buttons, etc..
 
 
 ## 4.1.2 <NF12> Display device in a readable way
@@ -155,15 +170,19 @@ When a device is loaded or created the attributes of the element should be displ
 
 ## 4.1.3 <NF13> Easy Mode
 
-When the user wants to hide the information visible in the "Role Class Library"-Tab.
+When the user wants to hide additional attribute information visible in the "System Classes"-Tab.
 
-## 4.1.4 <NF14> Advanced Mode
+## 4.1.4 <NF14> Expert Mode
 
-When the user wants to show the information non-visible (before) in the "Role Class Library"-Tab.
+When the user wants to display additional attribute information, which was not visible in the "System Classes"-Tab before.
 
 ## 4.1.5 <NF15> Portable
 
 The programm should be runnable without any installation.
+
+## 4.1.6 <NF16> Performance
+
+The system should respond instantly after a user's action.
 
 
 # 5. Bug fixes
