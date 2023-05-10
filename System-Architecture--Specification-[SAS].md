@@ -12,7 +12,7 @@
 | 1.4 | 22.04.2023 | Fabian Kreuzer | System Design |
 # Introduction
 
-_This project targets the improvement and debugging of an existing standalone application which was based on a plugin for the AutomationML editor. This includes modifications on the existing "Easy/Advanced mode" functionality and the "Import" option. Also, improvements on the general usability and user-friendliness are intended in the events of this project. Furthermore, there are multiple cases where it is planned to fix bugs and errors_
+_This project targets the improvement and debugging of an existing stand-alone application which was based on a plugin for the AutomationML editor. This includes modifications on the existing "Easy/Advanced mode" functionality and the "Import" option. Also, improvements on the general usability and user-friendliness are intended in the events of this project. Furthermore, there are multiple cases where it is planned to fix bugs and errors_
 
 ## Glossar
 
@@ -38,15 +38,15 @@ _ **IODD** _ _IO Device Description describes the sensors and other participants
 
 # System Overview
 
-The system is currently a standalone application for Windows 10 or higher. It might be usable on prior Windows versions but it is neither tested nor intended as the support for these versions has already run out.
+The system is currently a stand-alone application for Windows 10 or higher. It might be usable on prior Windows versions but it is neither tested nor intended as the support for these versions has already run out.
 
 ## System Environment
 
-The standalone application can only be accessed via Windows, as this operating system is used as the platform. The application can be installed and the graphical user interface can be used via this platform.
+The stand-alone application can only be accessed via Windows, as this operating system is used as the platform. The application can be installed and the graphical user interface can be used via this platform.
 
 ## Software Environment
 
-For the standalone application to work, you need at least version 4.5 of the .Net framework, as C# was used developing it. This version of the framework is available from the "Windows Vista" operating system variant onwards. The application can be started either by first installing, via the current published installer and then starting the finished .exe application or running the source code in Microsoft Visual Studio. 
+For the stand-alone application to work, you need at least version 4.5 of the .Net framework, as C# was used developing it. This version of the framework is available from the "Windows Vista" operating system variant onwards. The application can be started either by first installing, via the current published installer and then starting the finished .exe application or running the source code in Microsoft Visual Studio. 
 
 ## Modifiability
 
@@ -74,39 +74,39 @@ The application is now designed based on the views and pages given by WinUI3. We
 
 _Figure 1 – MVC Architecture_
 
-Almost all the logic is contained in the processes, which thus forms the centre of the entire system architecture and connects or Objects with the GUI seen and accesd by the user.
+Almost all the logic is contained in the processes, which thus forms the centre of the entire system architecture and connects our objects with the GUI seen and accessed by the user.
 
 # System design
 
-The program is designed as a stand-alone application with input from the Modelling wizard. The "Program" class receives information from the Modelling wizard plugin and sends it to the GUI which displays the information for the user to interact with.
+The program is designed as a stand-alone application with input from the Modelling Wizard. The "Program" class receives information from the Modelling Wizard's plugin and sends it to the GUI which displays the information for the user to interact with.
 
 ## Views Mod.001
 
-The views are our whole GUI and is based on the Newest WPF format WinUI3. Therfore the views is based on different XML pages. In this system we are loading the App.xml page first, this page is only a dummy page to swap to the MainWindow.xml. With this aproatch we could easely load a different MainWindow without the need to also load a whole page with all its objects.
+The views are our whole GUI and is based on the newest WPF format WinUI3. Therefore the views are based on different XML pages. In this system we are loading the App.xml page first, this page is only a dummy page to swap to the MainWindow.xml. With this approatch we could easily load a different MainWindow without the need to also load a whole page with all its objects.
 
 ### Main Window
 
-In the MainWindow.xml we display almost no data. Its main use is to hold the controll elements and some basic overview. With the control elements you can ether for example Open a file, create a New one or navigate to one of our different sub pages.
+In the MainWindow.xml we display almost no data. Its main use is to hold the control elements and some basic overview. With the control elements you can either for example open a file, create a new file or navigate to a file of our different sub pages.
 
 ### Sub Pages
 
-These Pages are the place where the current loaded data from Instances is displayed and can be eddited by the user.
+These pages are the place where the currently loaded data from instances is displayed and can be edited by the user.
 
 ## Processes Mod.002
 
-All the Processes are different Static C# classes. These classes hold different methods and would be caled librarys in a more procedural aproatch.
+All the processes are different static C# classes. These classes hold different methods and would be called libraries in a more procedural approatch.
 
 ### General Functions
 
-In general Functions ar all our classes with Functions witch serve no higher purpose, like SeartchForGUID.cs. This file holds the seartch for GUI method, its parameter is a string the GUID and the Return value is a Library with this GUID or NULL if no Library is found. Its a recursive seartch for a GUID of a Library its Main use is to find the Library witch is currently selectet, to view its Attrebutes.
+General functions contain all our classes with functions which serve no higher purpose, like SeartchForGUID.cs. This file holds the search for GUI method, its parameter is a string the GUID and the return value is a library with this GUID or NULL if no library is found. It's a recursive search for a GUID of a library its main use is to find the library which is currently selected, to view its attributes.
 
 ### Library
 
-The Library folder currently only holds everything to Load the librarys. For a good overview we decided to make two different Load files. The main Load.cs has a different functions these are manly used to Load all the nessesary data from a byte array it returns all the RollClasses, Interfaces and SystemUnitClasses of the byte array. To achieve this we first of all use the AML.Engin to try and load a CAEXDocument object from the array and then recursifly load all sub Libraries and all Attrebutes with sub attrebutes. The LoadStandardLibrary.cs only hoalds a method to load all the preloaded files witch hoald the basic classes we use to add newLibrarys to our file.
+The library folder currently only holds everything to load the libraries. For a good overview we decided to make two different load files. The main Load.cs has different functions. These are mainly used to load all the necessary data from a byte array. It returns all the RoleClasses, Interfaces and SystemUnitClasses of the byte array. To achieve this we first of all use the AML.Engin to try and load a CAEXDocument object from the array and then recursifly load all sub libraries and all attributes with sub attributes. The LoadStandardLibrary.cs only holds a method to load all the preloaded files which hold the basic classes we use to add new libraries to our file.
 
 ### New
 
-In this folder all the clases are stored we use to create a new document. As the only required Library is the SystemUnitClass we only have the CreateSysClass.cs class. The only used function is a void function called execute witch takes no parameters, it generates a new emty SystemUnitClass in our instances.
+In this folder all the classes we use to create a new document are stored. As the only required library is the SystemUnitClass we only have the CreateSysClass.cs class. The only used function is a void function called execute, which takes no parameters. It generates a new empty SystemUnitClass in our instances.
 
 ### Open 
 
@@ -120,7 +120,7 @@ This function Should use our instances objects to save them ether into the old C
 
 The Objects are our non static Classes witch hold diverent data models. We also save the current instances in this folder.
 
-### Attatchments
+### Attachements
 
 An atatchment object is our datastructor for an atatchment. It only has the propertys title and base64content. The title is just the atattchment file Name and the base64Content is the file content in base64.
 
