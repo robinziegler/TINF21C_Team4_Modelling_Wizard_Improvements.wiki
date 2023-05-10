@@ -199,10 +199,10 @@ _Exception handling is necessary to prevent errors caused by the user while usin
 
 [Figure 1 – Architecture](#_Toc102130525)
 
-[Figure 2 - UIs](#_Toc102130526)
+[Figure 2 - UIs](## Objects Mod.003)
 
 [Figure 3 - Processes](#_Toc102130527)
 
-[Figure 4 - Objects](#_Toc102130528)
+[Figure 4 - Objects](##Objects-Mod.003)
 
 #
