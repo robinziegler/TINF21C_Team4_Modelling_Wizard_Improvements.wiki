@@ -315,6 +315,7 @@ The system should respond instantly after a user's action.
 
 # 7. References
 * [SRS by Repository of TINF20C](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/wiki/1.-Software-Requirements--Specification#UC3 )
+* Software Engineering lessons by Markus Rentschler and Christian Holder
 
 # 8. Glossary
 
