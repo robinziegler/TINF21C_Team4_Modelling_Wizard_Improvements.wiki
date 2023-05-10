@@ -37,7 +37,7 @@ The following test objects must be verified:
 
 | **Ref.-Id.** | **Product Number** | **Product Name** | **Product Description** |
 | --- | --- | --- | --- |
-| 1 | Build v1.0.0 | Standalone Modelling Wizard | Windows Standalone Application with a GUI |
+| 1 | Build v1.0.0 | Modelling Wizard | Windows Standalone Application with a GUI |
 
 # 2. Features
 
