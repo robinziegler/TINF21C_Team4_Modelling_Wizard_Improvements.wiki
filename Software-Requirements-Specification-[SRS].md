@@ -95,19 +95,6 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 ![image](https://user-images.githubusercontent.com/96415701/197352995-8e940e53-9ba2-450c-a9a1-2a11771b66f2.png)
 
 
-## 2.6 <UC.006> Format output as CAEX version 2.15/3.0
-
-|Use Case's Objective:|Make the export to CAEX formats possible for devices|
-| -- | -- |
-|System Boundary:|The application itself|
-|Precondition:|The user created or loaded a device|
-|Postcondition on success:|The user created or loaded at least one device successfully|
-|Involved Users:|Every end-user of the application|
-|Triggering Event:|When the user wants to save a device in the CAEX format|
-
-![image](https://user-images.githubusercontent.com/96415701/197353075-f03e7909-998b-46f7-bef8-4d43d56217fe.png)
-
-
 # 3. Functional Features
 
 
