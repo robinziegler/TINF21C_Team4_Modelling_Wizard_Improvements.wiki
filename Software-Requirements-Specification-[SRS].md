@@ -31,7 +31,7 @@ AutomationML (AML) is the short form of Automation MarkUp Language and is used t
 Our project doesn't include new added Use Cases and focuses more on the improvement of the given project. Therefore, the following Use Cases have been taken over by the previous team to still be able to visualize the current program’s Use Cases.
 
 ## 2.1 <UC.001> Create new device
-|Use Case's Objective:|User wants to create a device by inserting the data manually into the user interface of the application|
+|Use Case's Objective:|User wants to create a device|
 | -- | -- |
 |System Boundary:|The application itself|
 |Precondition:|The user needs to have the minimal required data for the device on hand. The program needs to be installed on the user’s system and opened.|
@@ -44,7 +44,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 
 ## 2.2 <UC.002> Save device
 
-|Use Case's Objective:|User wants to save a device by either using the ‘Save’ or the ‘Save & Close’ function|
+|Use Case's Objective:|User wants to save a device by using the ‘Save’ function|
 | -- | -- |
 |System Boundary:|The application itself|
 |Precondition:|The user created a device|
@@ -56,9 +56,9 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 
 
 
-## 2.3 <UC.003> Create interface or load interface from library
+## 2.3 <UC.003> Create interface from existing library
 
-|Use Case's Objective:|Creating a device interface by adding an interface from one of the existing libraries
+|Use Case's Objective:|User wants to create a device interface by adding an interface from one of the existing libraries
 | -- | -- |
 |System Boundary:|The application itself|
 |Precondition:|The user needs to have the minimal required data for the device or interface to be added.|
