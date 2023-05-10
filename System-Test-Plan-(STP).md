@@ -92,6 +92,7 @@ The following equipment must be available for testing:
 
 - A computer with Windows 10 or higher
 - The standalone Device Modelling Wizard software
+- Testfiles (They can be downloaded on GitHub (see [Testfiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STP/Testfiles))
 
 
 # 6. Test Schedule and Budget
