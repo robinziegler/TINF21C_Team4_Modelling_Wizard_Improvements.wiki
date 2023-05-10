@@ -39,8 +39,6 @@ Open is used when the user clicks on Open, it checks the file endings and then m
 
 New is used when the user creates a new file. It asks the user if he wants to discard unsaved changes if he has any. After that, we flush the LoadedLibrarys and create a new SystemUnitClass as a base.
 
-# Implementation
-
 # Module Tests
 **Req.-ID** | **Test suite** | **Status** 
 -- | -- | -- 
