@@ -211,7 +211,7 @@ Test data: TD-002-002
 | --- | --- |
 | 1 | Fail: Changed file could not be opened again! |
 | 2 | Fail: Changed file could not be opened again! |
-| 2 | Fail: Changed file could not be opened again! |
+| 3 | Fail: Changed file could not be opened again! |
 
 
 ### \<TS-003\> Error Handling
