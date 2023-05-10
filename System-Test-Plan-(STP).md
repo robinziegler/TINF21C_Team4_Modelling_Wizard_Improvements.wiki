@@ -16,7 +16,7 @@ The STP (Software Test Plan) is used to validate the "Modeling Wizard" applicati
 
 ## 1.1 Scope
 The tests check the fulfillment of the requirements from the [SRS](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D) in the software. The tests check whether the functional and non-functional requirements are covered by the implemented functions. 
-The document derived from the STP is the [STR (System Test Report)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STR), which also lists the results.
+The document derived from the STP is the [STR (System Test Report)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/System-Test-Report-(STR)), which also lists the results.
 
 ## 1.2 Glossary
 
