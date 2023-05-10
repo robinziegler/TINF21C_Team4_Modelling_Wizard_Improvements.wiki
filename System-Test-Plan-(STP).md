@@ -39,7 +39,7 @@ The following test objects must be verified:
 | --- | --- | --- | --- |
 | 1 | Build v1.0.0 | Standalone Modelling Wizard | Windows Standalone Application with a GUI |
 
-# 4. Features
+# 2. Features
 
 The following requirements must be verified, as long as they are not classified as "not to be tested". This table shows the test coverage between functionality and test suite.
 
@@ -55,7 +55,7 @@ The following requirements must be verified, as long as they are not classified 
 | LF80: Export device | Save created device into file. | A | TS-002 |
 
 
-# 5. Test Preparation Strategy
+# 3. Test Preparation Strategy
 
 The creation of tests will be use case specific. Two main use cases can be identified, the new graphical user interface and file operations.
 
@@ -65,7 +65,7 @@ Next, the file operations should be tested. Device files must be loaded, validat
 
 Since with each input of user, in addition, external files an error input can take place, the error handling must be tested. In the case of errors, the user should be informed about the error and the cause of the error should be explained as well as possible. To test the error handling, it is necessary that the functionality exists in valid use. Therefore, the error handling tests should be tested last. 
 
-# 6. Test Execution Strategy
+# 4. Test Execution Strategy
 
 Most of the application's functions have been changed and should be tested. Since it is not possible to test all cases, we test the main functions. The test is divided into the following phases based on the preparation strategy:
 
@@ -81,7 +81,7 @@ For testing the file operations, the test files from GitHub are needed (see [tes
 At last the error handling can be tested. Here, erroneous input by the user, as well as erroneous file interactions are tested. Again, the test files stored in GitHub are referenced (see [testfiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STP/Testfiles)). 
 
 
-# 7. Test Equipment
+# 5. Test Equipment
 
 The following equipment must be available for testing:
 
@@ -89,13 +89,13 @@ The following equipment must be available for testing:
 - The standalone Device Modelling Wizard software
 
 
-# 8. Test Schedule and Budget
+# 6. Test Schedule and Budget
 
 The testing of the application begins as soon as the application is completed. This makes it possible to make the necessary corrections quickly.
 
 No budget is needed for the tests, as they are all performed by hand. Only the tester needs to get paid.
 
-# 9. Test Planning
+# 7. Test Planning
 
 | **Testsuite** | **Test objective** | **Testplan Creator** | **Testplan Reviewer** | **Tester** |
 | --- | --- | --- | --- | --- |
@@ -103,14 +103,14 @@ No budget is needed for the tests, as they are all performed by hand. Only the t
 | TS-002 | File operations | [Michael Grote](https://github.com/michi3214) | [Sophie Kirschner](https://github.com/sophiekirschner) | [Robin Ziegler](https://github.com/robinziegler) |
 | TS-003 | Error Handling | [Michael Grote](https://github.com/michi3214) | [Sophie Kirschner](https://github.com/sophiekirschner) | [Robin Ziegler](https://github.com/robinziegler) |
 
-# 10. References
+# 8. References
 
 The Software Requirements Specification (SRS) can be found in Github. (See [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D))
 
 
-# 11. Appendix: Testcases
+# 9. Appendix: Testcases
 
-## 11.1 Naming conventions
+## 9.1 Naming conventions
 
 Test suite = \<TS-**TS_number**\>
 
@@ -118,7 +118,7 @@ Testcase  = \<TC-**TS_number**-**TC_number**\>
 
 Test data = \<TD-**TS_number**-**TC_number**\>
 
-## 11.2 Tests
+## 9.2 Tests
 
 ### \<TS-001\> User interaction with Data
 
