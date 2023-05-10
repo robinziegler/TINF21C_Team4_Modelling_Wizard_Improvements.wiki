@@ -16,11 +16,9 @@ The Modelling Wizard for Devices is a stand-alone software that can be used to c
 
 ## Requirements
 
-* LF10: Import 
-* LF20: File validation
-* LF30: Error handling
-* LF70: Create device
-* LF80: Export device
+* LF40: Display a GUI and accept user input
+* LF50: Display the attributes of selected device
+* LF60: Edit the attributes of a device
 
 ## Module Context
 
