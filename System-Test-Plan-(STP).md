@@ -45,14 +45,19 @@ The following requirements must be verified, as long as they are not classified 
 
 | **Req.-ID** | **Functionality** | **Priority** | **Test suite** |
 | --- | --- | --- | --- |
-| LF10: Import | Imports file by absolute path | A | TS-002 |
-| LF20: File validation | Detect wrongly formatted imported files and throw an error to the user | B | TS-002, TS-003 |
-| LF30: Error handling| Handle errors (e.g. wrong user input) | A | TS-003 |
-| LF40: GUI | Display a GUI and accept user input. | A | TS-001 |
-| LF50: Display device in a readable way | Display the attributes of selected device.| A | TS-001 |
-| LF60: Edit device | Edit the attributes of a device. | A | TS-001 |
-| LF70: Create device | Create an own device by the imports from the libraries. | A | TS-001 |
-| LF80: Export device | Save created device into file. | A | TS-002 |
+| LF11: Import | Imports file by absolute path | A | TS-002 |
+| LF12: File validation | Detect wrongly formatted imported files and throw an error to the user | B | TS-002, TS-003 |
+| LF13: Error handling| Handle errors (e.g. wrong user input) | A | TS-003 |
+| LF14: Edit device | Edit the attributes of a device. | A | TS-001 |
+| LF15: Create device | Create an own device by the imports from the libraries. | A | TS-001 |
+| LF16: Export device | Save created device into file. | A | TS-002 |
+| NF11: GUI | Display a GUI and accept user input. | A | TS-001 |
+| NF12: Display device in a readable way | Display the attributes of selected device.| A | TS-001 |
+| NF13: Easy Mode | Only show a minimal view of attributes information |  | \*not to be tested\* |
+| NF14: Expert Mode | Show more information of an attribute to the user |  |\*not to be tested\* |
+| NF15: Portable | Program can be executed without installation |  | \*not to be tested\* |
+| NF16: Performance | Application should response instantly after user interaction |  | \*not to be tested\* |
+| NF17: Compatibility |The software should be executable on Windows 10 or higher |  | \*not to be tested\* |
 
 
 # 3. Test Preparation Strategy
@@ -76,9 +81,9 @@ Most of the application's functions have been changed and should be tested. Sinc
 Since user interactions are necessary for the application to work, they must be tested first. This includes starting the program and executing the main functions of the application in the GUI. Since the software uses the same functions for the three menus "System Classes", "Interfaces" and "Role Classes", only the tests for the "System Classes" are performed. For a more detailed test of the software it would be possible to extend the tests to the other two menus. 
 
 After the interaction with the user has been tested, the file operations can also be tested. The completion of the GUI testing is necessary because when testing the file operations, functionalities from the GUI are used. 
-For testing the file operations, the test files from GitHub are needed (see [testfiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STP/Testfiles)).
+For testing the file operations, the test files from GitHub are needed (see [Testfiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STP/Testfiles)).
 
-At last the error handling can be tested. Here, erroneous input by the user, as well as erroneous file interactions are tested. Again, the test files stored in GitHub are referenced (see [testfiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STP/Testfiles)). 
+At last the error handling can be tested. Here, erroneous input by the user, as well as erroneous file interactions are tested. Again, the test files stored in GitHub are referenced (see [Testfiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STP/Testfiles)). 
 
 
 # 5. Test Equipment
@@ -127,7 +132,7 @@ Test data = \<TD-**TS_number**-**TC_number**\>
 | Testcase-ID: | TC-001-001 |
 | --- | --- |
 | Testcase-Name: | Create new device |
-| Req.-ID: | LF40, LF50, LF60, LF70 |
+| Req.-ID: | NF11, NF12, LF14, LF15 |
 | Description | The test case verifies that the application can create a new device. |
 
 | Step | Action | Expected result |
@@ -142,7 +147,7 @@ Test data = \<TD-**TS_number**-**TC_number**\>
 | Testcase-ID: | TC-001-002 |
 | --- | --- |
 | Testcase-Name: | Edit attribute of devices |
-| Req.-ID: | LF40, LF50, LF60 |
+| Req.-ID: | NF11, NF12, LF14 |
 | Description | The test case verifies that the application can create a new device. |
 
 | Step | Action | Expected result |
@@ -157,7 +162,7 @@ Test data = \<TD-**TS_number**-**TC_number**\>
 | Testcase-ID: | TC-001-003 |
 | --- | --- |
 | Testcase-Name: | Add attachment to device |
-| Req.-ID: | LF40, LF50, LF60 |
+| Req.-ID: | NF11, NF12, LF14 |
 | Description | The test case verifies that the application can add a new attachment to a device. |
 
 | Step | Action | Expected result |
@@ -178,7 +183,7 @@ Test data:  TD-001-003
 | Testcase-ID: | TC-001-004 |
 | --- | --- |
 | Testcase-Name: | Change the theme |
-| Req.-ID: | LF40, LF50 |
+| Req.-ID: | NF11, NF12 |
 | Description | The test case verifies that the application can change the colour theme. |
 
 
@@ -195,7 +200,7 @@ Test data:  TD-001-003
 | Testcase-ID: | TC-001-005 |
 | --- | --- |
 | Testcase-Name: | Load a new valid library |
-| Req.-ID: | LF40, LF70 |
+| Req.-ID: | NF11, LF15 |
 | Description | The test case verifies that the application can load a new aml-library. |
 
 | Step | Action | Expected result |
@@ -219,7 +224,7 @@ Test data: TD-001-004
 | Testcase-ID: | TC-002-001 |
 | --- | --- |
 | Testcase-Name: | Loading of a valid file with validation |
-| Req.-ID: | LF10, LF20, LF50 |
+| Req.-ID: | LF11, LF12, NF12 |
 | Description | The test case verifies that the application can load a valid file. |
 
 | Step | Action | Expected result |
@@ -240,7 +245,7 @@ Test data: TD-002-001
 | Testcase-ID: | TC-002-002 |
 | --- | --- |
 | Testcase-Name: | Export of a valid device in a file with validation |
-| Req.-ID: | LF10, LF20, LF50, LF60, LF80 |
+| Req.-ID: | LF11, LF12, NF12, LF14, LF16 |
 | Description | The test case verifies that the application can export a valid file. |
 
 | Step | Action | Expected result |
@@ -267,7 +272,7 @@ Test data: TD-002-002
 | Testcase-ID: | TC-003-001 |
 | --- | --- |
 | Testcase-Name: | Loading of an invalid file with validation |
-| Req.-ID: | LF10, LF20, LF30 |
+| Req.-ID: | LF11, LF12, LF13 |
 | Description | The test case verifies that the application can validate a file and find invalid files by opening. |
 
 | Step | Action | Expected result |
@@ -288,7 +293,7 @@ Test data: TD-003-001
 | Testcase-ID: | TC-003-002 |
 | --- | --- |
 | Testcase-Name: | Export of an invalid device in a file with validation |
-| Req.-ID: | LF10, LF20, LF30, LF60, LF80 |
+| Req.-ID: | LF11, LF12, LF13, LF14, LF16 |
 | Description | The test case verifies that the application can handle a wrong input from the user and that it informs the user right. |
 
 | Step | Action | Expected result |
