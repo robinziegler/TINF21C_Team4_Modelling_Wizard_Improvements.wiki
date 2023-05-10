@@ -1,3 +1,4 @@
+**Modelling Wizard**
 * [Home](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki)
 * [Manual](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Manual)
 * [Installation Instructions](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Instruction)
