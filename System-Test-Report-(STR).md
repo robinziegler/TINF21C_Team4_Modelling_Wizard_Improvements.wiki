@@ -147,7 +147,7 @@ Test data:  TD-001-003
 | 3 | Click "Libraries" in the menu bar, then "Add library". | The explorer should be opened. | App opens the explorer. |
 | 4 | Select the library file to import it. | The library should be loaded into the Application and displayed in the list under "Libraries" in the menu bar. | The library is loaded and can be found under the "Libraries" menu item. |
 
-Test data: TD-001-004 
+Test data: TD-001-005 
 
 | Dataset | File | Validation |
 | --- | --- | --- |
