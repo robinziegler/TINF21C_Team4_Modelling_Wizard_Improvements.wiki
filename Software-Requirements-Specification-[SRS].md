@@ -58,15 +58,15 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 
 ## 2.3 <UC.003> Create interface or load interface from library
 
-|Use Case's Objective:|Creating a device interface by inserting the data manually into the user interface. Or to add an interface from one of the existing libraries
+|Use Case's Objective:|Creating a device interface by adding an interface from one of the existing libraries
 | -- | -- |
 |System Boundary:|The application itself|
 |Precondition:|The user needs to have the minimal required data for the device or interface to be added.|
-|Postcondition on success:|The user has submitted the specific data completely and correctly|
-|Involved Users:|The user has submitted the specific data completely and correctly|
-|Triggering Event:|When the user wants to add or create a device interface|
+|Postcondition on success:|The user has successfully created an interface|
+|Involved Users:|Every end-user of the application|
+|Triggering Event:|When the user wants to add a device interface|
 
-![image](https://user-images.githubusercontent.com/96415701/197352429-519841d5-a427-4458-92ab-59d103122484.png)
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/cf023ca4-eb80-4099-a06e-24e07c75e666)
 
 
 ## 2.4 <UC.004> View device data and device interface data
