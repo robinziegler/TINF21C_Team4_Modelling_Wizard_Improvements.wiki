@@ -40,8 +40,6 @@ Instances is where  we save the current state of the program like the currently 
 # Module Tests
 **Req.-ID** | **Test suite** | **Status** 
 -- | -- | -- 
-LF10| TS-002 | success
-LF20| TS-002, TS-003 | success
-LF30| TS-003 | success
-LF70| TS-001 | success
-LF80| TS-002 | fail
+LF40| TS-001 | success
+LF50| TS-001 | success
+LF60| TS-001 | success
