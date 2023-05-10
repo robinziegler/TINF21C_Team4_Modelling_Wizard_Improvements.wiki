@@ -6,11 +6,11 @@
 
 # Scope
 
-This module contains all the classes witch contain objects we use in our Programm
+This module contains all the classes witch contain objects we use in our program.
 
 # Glossary
 
-The Modelling Wizard for Devices is a standalone software that can be used to create or modify devices and interfaces. It can also be used to import CAEX 2.15 and CAEX 3.0 files that will be converted to the AMLX (.aml; .amlx; .xml;) package.
+The Modelling Wizard for Devices is a stand-alone software that can be used to create or modify devices and interfaces. It can also be used to import CAEX 2.15 and CAEX 3.0 files that will be converted to the AMLX (.aml; .amlx; .xml;) package.
 
 # Module Requirements
 
@@ -24,28 +24,28 @@ The Modelling Wizard for Devices is a standalone software that can be used to cr
 
 ## Module Context
 
-This module provides the Modells for the application. It hoalds everything we need to display, and also classes witch can help us adapt some standard C# .Net or WinUI3 objects into our programm.
+This module contains the models for the application. It holds everything we need to display, as well as classes which can help us adapt some standard C# .Net or WinUI3 objects into our program.
 # Analysis
 
-The main use is the Instance Class. This Class hoalds the current state of the program like the enabled options or the currently loaded file Data. It also holds the datamodels used througout the program. these datamodels are used in the GUI and the Processes since the GUI displays the Data and the Processes process it. 
+The main use is the Instance class. This class holds the current state of the program like the enabled options or the currently loaded file data. It also holds the datamodels used throughout the program. These datamodels are used in the GUI and the processes since the GUI displays the data and the processes process it. 
 
 # Design
 
-We desinged this as a library of classes witch eatch hold the coresponding objects.
+We designed this as a library of classes which each hold the corresponding objects.
 
-Library hoalds everything what is needed to Get a RollClass with all subClasses, there subclasses so on so on. It also holds the atrebutes of these Classes. 
+Library holds everything what is needed to get a RoleClass with all subClasses, their subclasses and so on. It also holds the attributes of these classes. 
 
-Attatchments this is an object used to store an atatchment into the instance it has an Name and its contend in base64
+Attachments is an object used to store an attachment into the instance. It has a name and its content is in base64.
 
-Instances in this we save the current state of the programm lke the currently Loaded Roll-/Interface- and SystemUnit-Classes we also save the standard librarys, all is saved as an Library object there. The Attatchments of the current instance are saved as an Attatchment Object.
+Instances is where  we save the current state of the program like the currently loaded Role-/Interface- and SystemUnit-Classes. We also save the standard libraries. All is saved as a library object there. The attachments of the current instance are saved as an attachment object.
 
 # Implementation
 
 # Module Tests
 **Req.-ID** | **Test suite** | **Status** 
 -- | -- | -- 
-LF10| TS-002 | succes
-LF20| TS-002, TS-003 | succes
-LF30| TS-003 | succes
-LF70| TS-001 | succes
+LF10| TS-002 | success
+LF20| TS-002, TS-003 | success
+LF30| TS-003 | success
+LF70| TS-001 | success
 LF80| TS-002 | fail
