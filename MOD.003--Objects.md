@@ -39,8 +39,6 @@ Attachments is an object used to store an attachment into the instance. It has a
 
 Instances is where  we save the current state of the program like the currently loaded Role-/Interface- and SystemUnit-Classes. We also save the standard libraries. All is saved as a library object there. The attachments of the current instance are saved as an attachment object.
 
-# Implementation
-
 # Module Tests
 **Req.-ID** | **Test suite** | **Status** 
 -- | -- | -- 
