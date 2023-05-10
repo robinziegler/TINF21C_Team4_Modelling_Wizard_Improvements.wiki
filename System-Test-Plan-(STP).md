@@ -12,10 +12,10 @@
 
 
 # 1. Introduction 
-This STP (System Test Plan) specifies the test strategy and test planning for the application "Modelling Wizard".
+The STP (Software Test Plan) is used to validate the "Modeling Wizard" application. The Modeling Wizard is an application that can be used to create a device. The created devices can be exported to an aml-file or an existing device can be imported from a file. The tests should check whether the customer's requirements for the software are fulfilled. The requirements are taken over here from the [SRS (System Requirements Specification)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D). 
 
 ## 1.1 Scope
-It refers to the tests that ensure the fulfillment of the requirements from the [SRS (System Requirements Specification)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D) in the software. In doing so, the tests check whether the requirements are covered by the implemented functions. 
+The tests check the fulfillment of the requirements from the [SRS](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D) in the software. The tests check whether the functional and non-functional requirements are covered by the implemented functions. 
 The document derived from the STP is the [STR (System Test Report)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STR), which also lists the results.
 
 ## 1.2 Glossary
@@ -27,6 +27,8 @@ The document derived from the STP is the [STR (System Test Report)](https://gith
 **TD** Test data
 
 **GUI** Graphical User Interface
+
+**Req** Requirement
 
 
 ## 1.3 Product names and attributes
@@ -55,28 +57,28 @@ The following requirements must be verified, as long as they are not classified 
 
 # 5. Test Preparation Strategy
 
-The creation of tests will be application case based. Two main application cases can be identified, the new GUI and file operations.
+The creation of tests will be use case specific. Two main use cases can be identified, the new graphical user interface and file operations.
 
-The GUI is the first main application case. The GUI provides a view of the loaded device with input fields in which the respective device data is displayed. These fields must be checked and features to edit and save device must be validated.
+The graphical user interface is the first main use case. The GUI provides a view of the loaded device with input fields where the respective device data can be displayed and edited by the user. If interaction with the software by the user is not possible, the software would not fulfill its use case. In addition, the other use cases could not be properly tested and validated. For these reasons, this use case should be tested first. 
 
-File operations represent the second main application case. Device files need to be loaded, validated, and saved to ensure full functionality of the application for the user.
+Next, the file operations should be tested. Device files must be loaded, validated and saved to ensure full functionality of the application for the user. Simply recreating them without the ability to export them would not meet all the requirements for the software. However, the user can still interact with the software without these functionalities. 
 
-In addition, the handling of incorrect entries by the user must be taken into attention. Therefore, error handling is added as a further point.
-
+Since with each input of user, in addition, external files an error input can take place, the error handling must be tested. In the case of errors, the user should be informed about the error and the cause of the error should be explained as well as possible. To test the error handling, it is necessary that the functionality exists in valid use. Therefore, the error handling tests should be tested last. 
 
 # 6. Test Execution Strategy
 
-Most functions of the application had been changed and should be tested. Because it is not possible to test all cases, we test the main functions. The test is divided into the following phases, based on the preparation strategy:
+Most of the application's functions have been changed and should be tested. Since it is not possible to test all cases, we test the main functions. The test is divided into the following phases based on the preparation strategy:
 
-1. Graphical User Interface
-2. File operations
-3. Error Handling
+1. graphical user interface
+2. file operations
+3. error handling
 
-Since the user interaction are needed for the application to work, these must be tested first. This includes the start of the program and the execution of the main features of the application in the GUI.
+Since user interactions are necessary for the application to work, they must be tested first. This includes starting the program and executing the main functions of the application in the GUI. Since the software uses the same functions for the three menus "System Classes", "Interfaces" and "Role Classes", only the tests for the "System Classes" are performed. For a more detailed test of the software it would be possible to extend the tests to the other two menus. 
 
-Then the file operations can be tested. The created devices should be exported, and existing devices should be imported.
+After the interaction with the user has been tested, the file operations can also be tested. The completion of the GUI testing is necessary because when testing the file operations, functionalities from the GUI are used. 
+For testing the file operations, the test files from GitHub are needed (see [testfiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STP/Testfiles)).
 
-Also, invalid data should be found and the user should be informed about the error. The tests will use invalid inputs to test this requirement.
+At last the error handling can be tested. Here, erroneous input by the user, as well as erroneous file interactions are tested. Again, the test files stored in GitHub are referenced (see [testfiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STP/Testfiles)). 
 
 
 # 7. Test Equipment
@@ -99,7 +101,7 @@ No budget is needed for the tests, as they are all performed by hand. Only the t
 | --- | --- | --- | --- | --- |
 | TS-001 | User interaction with Data | [Michael Grote](https://github.com/michi3214) | [Sophie Kirschner](https://github.com/sophiekirschner) | [Robin Ziegler](https://github.com/robinziegler) |
 | TS-002 | File operations | [Michael Grote](https://github.com/michi3214) | [Sophie Kirschner](https://github.com/sophiekirschner) | [Robin Ziegler](https://github.com/robinziegler) |
-| T-S003 | Error Handling | [Michael Grote](https://github.com/michi3214) | [Sophie Kirschner](https://github.com/sophiekirschner) | [Robin Ziegler](https://github.com/robinziegler) |
+| TS-003 | Error Handling | [Michael Grote](https://github.com/michi3214) | [Sophie Kirschner](https://github.com/sophiekirschner) | [Robin Ziegler](https://github.com/robinziegler) |
 
 # 10. References
 
