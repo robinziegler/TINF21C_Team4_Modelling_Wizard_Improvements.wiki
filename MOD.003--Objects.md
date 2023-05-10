@@ -3,6 +3,7 @@
 **Version** | **Date** | **Author** | **Comment**
 -- | -- | -- | --
 0.1 | 28.04.2023 | Fabian Kreuzer| Created
+1.0 | 30.04.2023 | Fabian Kreuzer| Finished
 
 # Scope
 
