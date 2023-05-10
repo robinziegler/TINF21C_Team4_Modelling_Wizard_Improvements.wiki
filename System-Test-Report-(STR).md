@@ -11,6 +11,8 @@
 The STR (System Test Report) documents the results of testing the Modelling Wizard. The tests are derived of the [STP](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/System-Test-Plan-(STP)). <br>
 The STR contains the Testcases and their results. 
 
+Testing the Modelling Wizard was done by [Robin Ziegler](https://github.com/robinziegler).
+
 ## 1.1 Scope
 The tests check the fulfillment of the requirements from the [SRS](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D) in the software. The tests check whether the functional and non-functional requirements are covered by the implemented functions. 
 
@@ -39,7 +41,8 @@ The following test objects must be verified:
 ## 1.4 Test Equipement
 The following equipment requirements must be available for testing:
 + Computer with Win10 or higher
-+ The Modelling Wizard Software## 
++ The Modelling Wizard Software
++ Test files, can be found [here](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STP/Testfiles)
 
 
 # 2. Testcases
@@ -67,7 +70,7 @@ Test data = \<TD-**TS_number**-**TC_number**\>
 | Step | Action | Expected result | Acutal result
 | --- | --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. | Application starts without any errors. |
-| 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device with the name "AutomationComponent". | App creates new device, named "AutoamtionComponent". It also loads the standard parameter data. |
+| 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device with the name "AutomationComponent". | App creates new device, named "AutomationComponent". It also loads the standard parameter data. |
 | 3 | Click on the "Add System Unit Class"-Button in "System Classes". Expand the tree view and check one device and then click "Add". | A dialog should be opened. After clicking on "Add" the selected devices should be added into "System Unit Class" and the dialog should be closed. | Dialog for choosing a System Unit Class is opened, selecting one and pressing "Add" appends the selected class to the System Classes. The Dialog closes after selection |
 
 
@@ -82,7 +85,7 @@ Test data = \<TD-**TS_number**-**TC_number**\>
 | Step | Action | Expected result | Actual result |
 | --- | --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. | Application starts without any errors. |
-| 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device. | App creates new device, named "AutoamtionComponent". It also loads the standard parameter data. |
+| 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device. | App creates new device, named "AutomationComponent". It also loads the standard parameter data. |
 | 3 | Open the "AutomationComponent". Open the expander with the name "IdentificationData" Now change the value of Manufacturer in the right grid. Then select another attribute in the grid and change the value of this attribute. | The user input should be accepted and displayed correctly in the grid. | The user input is accepted. Under "Value" the user can see the provided input. |
 
  
@@ -97,9 +100,9 @@ Test data = \<TD-**TS_number**-**TC_number**\>
 | Step | Action | Expected result | Actual result |
 | --- | --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. | Application starts without any errors. |
-| 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device with the name "AutomationComponent". | App creates new device, named "AutoamtionComponent". It also loads the standard parameter data. |
+| 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device with the name "AutomationComponent". | App creates new device, named "AutomationComponent". It also loads the standard parameter data. |
 | 3 | Open the "Attachments" in the menu bar. | The Attachments menu item should now be highlighted with a blue line. | A blue line is visible beneath the "Attachements" menu item.
-| 4 | Now press "Add Attachment" and select the file. | The file explorer will be opened. After selecting the file, the file name should be listed in the application. | The App opens the Explorer, so that the user can select the wanted Attachement. After selecting the Attachment is shown on the left side. |
+| 4 | Now press "Add Attachment" and select the file. | The file explorer will be opened. After selecting the file, the file name should be listed in the application. | The App opens the Explorer, so that the user can select the wanted Attachement. After selecting, the Attachment is shown on the left side. |
 
 Test data:  TD-001-003 
 | Dataset | File | Validation |
@@ -124,7 +127,7 @@ Test data:  TD-001-003
 | Step | Action | Expected result | Acutal Resut | 
 | --- | --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. | Application starts without any errors. |
-| 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device with the name "AutomationComponent". | App creates new device, named "AutoamtionComponent". It also loads the standard parameter data. |
+| 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device with the name "AutomationComponent". | App creates new device, named "AutomationComponent". It also loads the standard parameter data. |
 | 3 | Click on the "Options" in the menu bar and click on "Darkmode" or "Lightmode" depending on your actual theme. | The theme of the application should be changed. | When clicking "Darkmode", "Lightmode" respectively the theme of the Modelling Wizard changes |
 | 4 | Open the "System Classes", "Interfaces", "Role Classes" and "Attachments" and compare the design with the expected design pattern. | The colour theme should be used in every menu. In Darkmode the text colour should be white and the background light grey. In lightmode the background should be white and the text colour should be black. | Theme is in the expected coloration. Theme is consistent in the different menu options. |
 
@@ -140,7 +143,7 @@ Test data:  TD-001-003
 | Step | Action | Expected result | Actual result |
 | --- | --- | --- | --- |
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. | Application starts without any errors. |
-| 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device with the name "AutomationComponent". |  App creates new device, named "AutoamtionComponent". It also loads the standard parameter data. |
+| 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device with the name "AutomationComponent". |  App creates new device, named "AutomationComponent". It also loads the standard parameter data. |
 | 3 | Click "Libraries" in the menu bar, then "Add library". | The explorer should be opened. | App opens the explorer. |
 | 4 | Select the library file to import it. | The library should be loaded into the Application and displayed in the list under "Libraries" in the menu bar. | The library is loaded and can be found under the "Libraries" menu item. |
 
