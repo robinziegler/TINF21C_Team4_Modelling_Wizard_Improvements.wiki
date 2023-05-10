@@ -129,16 +129,16 @@ The informations from the either opened or created device should be displayed in
 ### 3.4.3 /NF13/Easy Mode
 The user wants to be able to view and edit basic information of the attributes.
 
-### 3.4.3 /NF14/Expert Mode
+### 3.4.4 /NF14/Expert Mode
 The user wants to be able to view and edit advanced information of the attributes.
 
-### 3.4.3 /NF15/Portable
+### 3.4.5 /NF15/Portable
 If possible, the application should be able to run as a portable, without an installation. 
 
-### 3.4.3 /NF16/Performance
+### 3.4.6 /NF16/Performance
 The application should respond instantly after a user's action. There should not be long loading times.
 
-### 3.4.3 /NF17/Compatibility
+### 3.4.7 /NF17/Compatibility
 The application should be executable on every current system such as Windows 10 or higher. Furthermore the application is only executable on the Windows platform.
 
 # 4. Prototypes of the UI 
