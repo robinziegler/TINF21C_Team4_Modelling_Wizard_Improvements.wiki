@@ -98,34 +98,34 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 # 3. Functional Features
 
 
-## 3.1.1 <LF11> Import
+## 3.1.1 /LF11/ Import
 
 The application should be able to import a file by the absolute path to the file. This import supports files of the file types AMLX, AML, EDZ, IODD and GSD.
 
-## 3.1.2 <LF12> File validation
+## 3.1.2 /LF12/ File validation
 
 The system shall be able to detect wrongly formatted imported files and throw an error to the user.
 
-## 3.1.3 <LF13> Error handling
+## 3.1.3 /LF13/ Error handling
 
 The system shall be able to handle errors (unexpected shut down, wrongly formatted files, ...) and throw an error to the user. If an error appears to be in a specific part of the program, the cursor should be pointed to that exact location. 
 
-## 3.1.4 <LF14> Edit device
+## 3.1.4 /LF14/ Edit device
 
 When the attributes of a loaded device are displayed to the user, the user should be able to edit every attribute he wants to change.
 
-## 3.1.5 <LF15> Create device
+## 3.1.5 /LF15/ Create device
 
 When the application is started, the user should be able to create a new and empty device model.
 
-## 3.1.6 <LF16> Export device
+## 3.1.6 /LF16/ Export device
 
 When the user has edited a device, he should be able to save the device to a file.
 
 
 # 4. Non functional Features
 
-## 4.1.1 <NF11> GUI
+## 4.1.1 /NF11/ GUI
 
 The system should display a graphical user interface after startup of the standalone application. The user will interact with this GUI for every other functionality of the application. For this, the application must be converted from a plugin to a full application on its own.
 
@@ -150,28 +150,28 @@ Final GUI version (in expert mode):
 The graphical user interface should be user friendly. There should not be an overwhelming amount of information, button areas should easily be clickable, there should be no unnecessary buttons, etc..
 
 
-## 4.1.2 <NF12> Display device in a readable way
+## 4.1.2 /NF12/ Display device in a readable way
 
 When a device is loaded or created the attributes of the element should be displayed directly and easily readable for the user.
 
 
-## 4.1.3 <NF13> Easy Mode
+## 4.1.3 /NF13/ Easy Mode
 
 When the user wants to hide additional attribute information visible in the "System Classes"-Tab.
 
-## 4.1.4 <NF14> Expert Mode
+## 4.1.4 /NF14/ Expert Mode
 
 When the user wants to display additional attribute information, which was not visible in the "System Classes"-Tab before.
 
-## 4.1.5 <NF15> Portable
+## 4.1.5 /NF15/ Portable
 
 The programm should be runnable without any installation.
 
-## 4.1.6 <NF16> Performance
+## 4.1.6 /NF16/ Performance
 
 The application should respond instantly after a user's action.
 
-## 4.1.7 <NF17> Compatibility
+## 4.1.7 /NF17/ Compatibility
 
 The application should be executable on every current system such as Windows 10 or higher. Furthermore the application is only executable on the Windows platform.
 
