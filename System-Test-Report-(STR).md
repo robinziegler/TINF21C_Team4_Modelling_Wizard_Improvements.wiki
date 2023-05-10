@@ -64,7 +64,7 @@ Test data = \<TD-**TS_number**-**TC_number**\>
 | Testcase-ID: | TC-001-001 |
 | --- | --- |
 | Testcase-Name: | Create new device |
-| Req.-ID: | LF40, LF50, LF60, LF70 |
+| Req.-ID: | NF11, NF12, LF14, LF15 |
 | Description | The test case verifies that the application can create a new device. |
 
 | Step | Action | Expected result | Acutal result
@@ -79,7 +79,7 @@ Test data = \<TD-**TS_number**-**TC_number**\>
 | Testcase-ID: | TC-001-002 |
 | --- | --- |
 | Testcase-Name: | Edit attribute of devices |
-| Req.-ID: | LF40, LF50, LF60 |
+| Req.-ID: | NF11, NF12, LF14 |
 | Description | The test case verifies that the application can create a new device. |
 
 | Step | Action | Expected result | Actual result |
@@ -94,7 +94,7 @@ Test data = \<TD-**TS_number**-**TC_number**\>
 | Testcase-ID: | TC-001-003 |
 | --- | --- |
 | Testcase-Name: | Add attachment to device |
-| Req.-ID: | LF40, LF50, LF60 |
+| Req.-ID: | NF11, NF12, LF14 |
 | Description | The test case verifies that the application can add a new attachment to a device. |
 
 | Step | Action | Expected result | Actual result |
@@ -120,7 +120,7 @@ Test data:  TD-001-003
 | Testcase-ID: | TC-001-004 |
 | --- | --- |
 | Testcase-Name: | Change the theme |
-| Req.-ID: | LF40, LF50 |
+| Req.-ID: | NF11, NF12 |
 | Description | The test case verifies that the application can change the colour theme. |
 
 
@@ -137,7 +137,7 @@ Test data:  TD-001-003
 | Testcase-ID: | TC-001-005 |
 | --- | --- |
 | Testcase-Name: | Load a new valid library |
-| Req.-ID: | LF40, LF70 |
+| Req.-ID: | NF11, LF15 |
 | Description | The test case verifies that the application can load a new aml-library. |
 
 | Step | Action | Expected result | Actual result |
@@ -164,7 +164,7 @@ Test data: TD-001-004
 | Testcase-ID: | TC-002-001 |
 | --- | --- |
 | Testcase-Name: | Loading of a valid file with validation |
-| Req.-ID: | LF10, LF20, LF50 |
+| Req.-ID: | LF11, LF12, NF12 |
 | Description | The test case verifies that the application can load a valid file. |
 
 | Step | Action | Expected result | Actual result |
@@ -189,7 +189,7 @@ Test data: TD-002-001
 | Testcase-ID: | TC-002-002 |
 | --- | --- |
 | Testcase-Name: | Export of a valid device in a file with validation |
-| Req.-ID: | LF10, LF20, LF50, LF60, LF80 |
+| Req.-ID: | LF11, LF12, NF12, LF14, LF16 |
 | Description | The test case verifies that the application can export a valid file. |
 
 | Step | Action | Expected result | Actual resulst |
@@ -222,7 +222,7 @@ Test data: TD-002-002
 | Testcase-ID: | TC-003-001 |
 | --- | --- |
 | Testcase-Name: | Loading of an invalid file with validation |
-| Req.-ID: | LF10, LF20, LF30 |
+| Req.-ID: | LF11, LF12, LF13 |
 | Description | The test case verifies that the application can validate a file and find invalid files by opening. |
 
 | Step | Action | Expected result | Actual result |
@@ -249,7 +249,7 @@ Test data: TD-003-001
 | Testcase-ID: | TC-003-002 |
 | --- | --- |
 | Testcase-Name: | Export of an invalid device in a file with validation |
-| Req.-ID: | LF10, LF20, LF30, LF60, LF80 |
+| Req.-ID: | LF11, LF12, LF13, LF14, LF16 |
 | Description | The test case verifies that the application can handle a wrong input from the user and that it informs the user right. |
 
 | Step | Action | Expected result | Actual result |
@@ -267,3 +267,7 @@ Test data: TD-003-002
 | Dataset | Test Result |
 | --- | --- |
 | 1 | Pass |
+
+# 3. Summary
+Tescases <TC-001-001> to <TC-002-001> and <TC-003-001> were succesfully tested and no problems where found with the App, "Modelling Wizard v1.0.0". <br>
+Testcase <TC-002-002> has shown that there are issues with saving a file. For future versions this has to be made a priority.
