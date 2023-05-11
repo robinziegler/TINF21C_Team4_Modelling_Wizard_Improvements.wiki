@@ -9,26 +9,26 @@
 |V0.6|14.04.2023|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Revision|
 |V1.0|11.05.2023|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Final version|
 
-# 1. Goal
+# 1. Introduction
+This document is the basis of the Modelling Wizard project of the TINF21C team. The document contains all requirements of the customer for this project. The other documents use this document as a basis. 
+
+# 2. Goal
 The goal of this project is to revise the application. The focus should be on revising the user interface and improving the usability of the application. To improve the usability of the app, more parts of the simple mode should be moved to the advanced mode. The menu of the application should be revised. Menu items with similar functions are to be grouped together for a better overview. According to the requirements, the normal user would like to create or import only an existing device and change individual values and not create a complex device. For a better usability it is necessary to refactor the whole code, with the refactoring of the code the existing bugs have to be fixed. In case of an error, customers wished to be better informed and, if possible, to jump directly with the cursor to the field where the error was triggered.
 
-# 2. Product Environment
+# 3. Product Environment
 AutomationML (AML) is the short form of Automation MarkUp Language and is used to describe parts of automation plants as objects. These objects can consist of multiple other objects and can be part of a larger assembly of objects. That way AML can be used to describe a single screw or an entire robot with the necessary level of detail. AML makes use of various standards to describe the following plant components:
-1. CAEX (Computer Aided Engineering Exchange) to describe attributes of objects and their relations in a hierarchical structure. This is called a system topology. In this respect, CAEX forms the overarching integration framework of AutomationML.
-2. COLLADA to describe the geometry and 3D Models of an object
-3. COLLADA also integrates motion planning. It describes the connections and relations of
-moveable objects, which is called Kinematics.
-4. PLCopen XML describes the logic. Internal behavior and states if objects, action-sequences
-and I/O connections are implemented via this format.
-An IODD (IO Device Description) file describes the sensor and actuator of a plant or component. It also contains information on identify, parameters, process data, communication and more. It is written in XML-format, same as AML, which ensures a conversion.
+1.	CAEX (Computer Aided Engineering Exchange) to describe attributes of objects and their relations in a hierarchical structure. This is called a system topology. In this respect, CAEX forms the overarching integration framework of AutomationML.
+2.	COLLADA to describe the geometry and 3D Models of an object
+3.	COLLADA also integrates motion planning. It describes the connections and relations of moveable objects, which is called Kinematics.
+4.	PLCopen XML describes the logic. Internal behavior and states if objects, action-sequences and I/O connections are implemented via this format. An IODD (IO Device Description) file describes the sensor and actuator of a plant or component. It also contains information on identify, parameters, process data, communication and more. It is written in XML-format, same as AML, which ensures a conversion.
 
-# 3. Product Usage
-## 3.1 Business Process
+# 4. Product Usage
+## .1 Business Process
 All Business Processes are included in the old [wiki](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/blob/04980943011ff843bdf6ded0b3f02ac33294d35e/PROJECT/CRS/TINF20C_CRS_ModellingDevices_Team_1_0v1-2.pdf) of the application. Due to the requirement to fix the bugs and improve usability, no new business processes have emerged.
 
-## 3.2 Use Cases
+## 4.2 Use Cases
 The project should not receive any new use cases, as this project is only about usability improvements.
-### 3.2.1 <UC.001> Create new device
+### 4.2.1 <UC.001> Create new device
 |Use Cases Objective|User wants to create a device by inserting the data manually into the user interface of the application|
 |--|--|
 |System Boundary|The application itself|
@@ -40,7 +40,7 @@ The project should not receive any new use cases, as this project is only about 
 ![UC 001](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/105721f0-3f07-4ee5-8b9f-d48a4f7796a0)
 
 
-### 3.2.2 <UC.002> Save device
+### 4.2.2 <UC.002> Save device
 |Use Cases Objective|The user wants to save a currently opened device, by using the "Save" button. |
 |System Boundary|The application itself.|
 |Precondition|The user created a new device or has loaded an existing device from a file.|
@@ -51,7 +51,7 @@ The project should not receive any new use cases, as this project is only about 
 ![UC 002](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/a41a8076-4b03-46fd-9afa-ecd6f75192bc)
 
 
-### 3.2.3 <UC.003> Add interface from existing library
+### 4.2.3 <UC.003> Add interface from existing library
 |Use Cases Objective|User wants to add an existing interface from the loaded library.|
 |--|--|
 |System Boundary|The application itself.|
@@ -63,7 +63,7 @@ The project should not receive any new use cases, as this project is only about 
 ![UC 003](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/bf72b6c2-c84f-4c24-8d24-45f6f7384beb)
 
 
-### 3.2.4 <UC.004> View and edit device data 
+### 4.2.4 <UC.004> View and edit device data 
 |Use Cases Objective|When a device is either opened or created, the user should see all device data. The user should also be able to edit them.|
 |--|--|
 |System Boundary|The application itself.|
@@ -75,7 +75,7 @@ The project should not receive any new use cases, as this project is only about 
 ![UC 004](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/e384c07e-e570-4e45-bcb2-947853a6e523)
 
 
-### 3.2.5 <UC.005> Add attachments to device
+### 4.2.5 <UC.005> Add attachments to device
 |Use Cases Objective|The user wants to add an attachment to a device.|
 |--|--|
 |System Boundary|The application itself.|
@@ -87,7 +87,7 @@ The project should not receive any new use cases, as this project is only about 
 ![UC 005](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/46325630-00ad-4154-a061-98658cae392e)
 
 
-### 3.2.6 <UC.006> Add system units classes to device
+### 4.2.6 <UC.006> Add system units classes to device
 |Use Cases Objective|User wants to add an existing system unit class from the loaded library.|
 |--|--|
 |System Boundary|The application itself.|
@@ -98,7 +98,7 @@ The project should not receive any new use cases, as this project is only about 
 
 ![UC 006](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/5b8d4a54-b36f-42d9-bf44-31c2fafac3c9)
 
-### 3.2.7 <UC.007> Add role class to device
+### 4.2.7 <UC.007> Add role class to device
 |Use Cases Objective|User wants to add an existing role class from the loaded library.|
 |--|--|
 |System Boundary|The application itself.|
@@ -109,7 +109,7 @@ The project should not receive any new use cases, as this project is only about 
 
 ![UC 007](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/fe6da397-7db3-4a98-b0a2-5ce336b0acb2)
 
-### 3.2.8 <UC.008> Load individual library
+### 4.2.8 <UC.008> Load individual library
 |Use Cases Objective|User wants to use an individual library file.|
 |--|--|
 |System Boundary|The application itself.|
@@ -120,58 +120,58 @@ The project should not receive any new use cases, as this project is only about 
 
 ![UC 008](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117277/d469c1de-b309-4d4d-a498-84cf1b2302e9)
 
-## 3.3 Functional Requirements
+## 4.3 Functional Requirements
 In this chapter, the definable features are described and illustrated with figures.
 
-### 3.3.1 /LF11/Import
+### 4.3.1 /LF11/Import
 The application should be able to import a file by the absolute path to the file. Supported filetypes should be AMLX, AML, EDZ, IODD and GSD.
 
-### 3.3.2 /LF12/File Validation
+### 4.3.2 /LF12/File Validation
 The system shall be able to detect wrongly formatted imported files and throw an error to the user.
 
-### 3.3.3 /LF13/Error Handling
+### 4.3.3 /LF13/Error Handling
 The system shall be able to handle errors (unexpected shut down, wrongly formatted files, ...) and throw an error to the user.
 
-### 3.3.4 /LF14/Edit device
+### 4.3.4 /LF14/Edit device
 The system should display of a device after either load or open a device. The user should be able to edit displayed informations.
 
-### 3.3.5 /LF15/Create device
+### 4.3.5 /LF15/Create device
 When the user creates a new device, it should not have any values except for the System Unit class.
 
-### 3.3.6 /LF16/ Export device
+### 4.3.6 /LF16/ Export device
 After the end of the editor the user should have the possibility to save the device in a file.
 
-## 3.4 Non-functional Requirements
-### 3.4.1 /NF11/GUI improvements
+## 4.4 Non-functional Requirements
+### 4.4.1 /NF11/GUI improvements
 The application should present an appealing interface. The graphical user interface should have a very good usability for an easy operation.The user should be able to navigate easily and intuitively in the application.
 
-### 3.4.2 /NF12/Display device in a readable way
+### 4.4.2 /NF12/Display device in a readable way
 The informations from the either opened or created device should be displayed in a readable way for the user. In expert mode the user can view more details of the device.
 
-### 3.4.3 /NF13/Easy Mode
+### 4.4.3 /NF13/Easy Mode
 The user wants to be able to view and edit basic information of the attributes.
 
-### 3.4.4 /NF14/Expert Mode
+### 4.4.4 /NF14/Expert Mode
 The user wants to be able to view and edit advanced information of the attributes.
 
-### 3.4.5 /NF15/Portable
+### 4.4.5 /NF15/Portable
 If possible, the application should be able to run as a portable, without an installation. 
 
-### 3.4.6 /NF16/Performance
+### 4.4.6 /NF16/Performance
 The application should respond instantly after a user's action. There should not be long loading times.
 
-### 3.4.7 /NF17/Compatibility
+### 4.4.7 /NF17/Compatibility
 The application should be executable on every current system such as Windows 10 or higher. Furthermore the application is only executable on the Windows platform.
 
-# 4. Prototypes of the UI 
+# 5. Prototypes of the UI 
 The first prototype includes the changes in the existing UI. The final prototype is based on a completely redesigned interface.
-## 4.1 First Prototype
+## 5.1 First Prototype
 ![AdvancedMode](https://user-images.githubusercontent.com/96117277/198146532-2bb52457-4921-46b4-a2c4-445847c0cce6.jpg)
 
-## 4.2 Final Prototype
+## 5.2 Final Prototype
 ![](https://user-images.githubusercontent.com/96415701/237424296-6eb49083-359f-474c-8be9-26c54f8424a3.png)
 
-# 5. References
+# 6. References
 [1][GitHub Repository from TINF20C](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices)
 
 
