@@ -19,6 +19,7 @@ This project is a product of the course "Software Engineering" at Baden-Wuerttem
 - [Maximilian Trumpp](https://github.com/maximiliantrumpp)
 - [Michael Grote](https://github.com/michi3214)
 - [Robin Ziegler](https://github.com/robinziegler)
+- [Sophie Kirschner](https://github.com/sophiekirschner)
 
 ## Previous developement by
 - TINF17C DHBW Stuttgart
