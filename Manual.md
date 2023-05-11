@@ -52,8 +52,8 @@ Graphical Designer	– Sophie Kirschner (<inf21083@lehre.dhbw-stuttgart.de>)
 
 |**Version** |**Date** |**Author** |**Comment** |
 | :- | :- | :- | :- |
-|0\.1 |` `10.05.2023|` `Nils Hoffmann|` `created|
-|0\.2|11\.05.2023|` `Nils Hoffmann|` `Revision|
+|0\.1 |10.05.2023|Nils Hoffmann|created|
+|0\.2|11\.05.2023|Nils Hoffmann|Revision|
 
 
 
