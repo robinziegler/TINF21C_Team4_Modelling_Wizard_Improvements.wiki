@@ -169,18 +169,16 @@ If you click on “Create new File”, the standard Graphical User Interface wil
 
 
 1. # <a name="_toc134664985"></a>Graphical User Interface
-![Ein Bild, das Text, Screenshot, Software, Multimedia-Software enthält.
-
-Automatisch generierte Beschreibung](Aspose.Words.7400f07a-0e78-4b61-b22c-e392b0b058fc.003.png)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 003](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/102a5e1b-052f-40f5-8b9c-6d3b31bb3da9)
 
 ## <a name="_toc134664986"></a>4.1 General Information
 
 The purpose of this chapter is to explain the user interface for Modelling Wizard. There are four tabs in the program that contain information. The functions of each tab and their options will be explained in its own subsection.	
 
 ### 4\.1.1 Selecting and adding a Library 
-![Ein Bild, das Text, Screenshot, Software, Multimedia-Software enthält.
+There is a button labeled "Libraries" in the header bar. Libraries serve as templates for adding individual classes. You can select one of the already loaded libraries or add a new one. To add a library, press the "Add Library" button. Now the file explorer opens, and you can load the desired library.
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 004](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/0e2e4514-f249-47f7-86d3-c5800cc5a9c2)
 
-Automatisch generierte Beschreibung](Aspose.Words.7400f07a-0e78-4b61-b22c-e392b0b058fc.004.png)There is a button labeled "Libraries" in the header bar. Libraries serve as templates for adding individual classes. You can select one of the already loaded libraries or add a new one. To add a library, press the "Add Library" button. Now the file explorer opens, and you can load the desired library.
 
 ### <a name="_toc134664987"></a>4.1.2 System Classes tab
 This tab allows to view and edit the System Classes of the device. 
@@ -210,64 +208,48 @@ The Interface tab allows you to add Interfaces to the device. On the left side t
 Also, it is possible to remove added interfaces. To do this, move the mouse to the left navigation bar and right-click on the interface to be removed. Now a dialog window opens. Here you must confirm that you want to remove the desired interface. If you do not want to remove the selected interface, cancel the process with the "Cancel" button.
 
 
-![Ein Bild, das Text, Screenshot, Multimedia-Software, Software enthält.
-
-Automatisch generierte Beschreibung](Aspose.Words.7400f07a-0e78-4b61-b22c-e392b0b058fc.005.png)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 005](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/62894836-7735-4acc-8d97-3c0fde6decd4)
 
 ### <a name="_toc134664990"></a>4.1.4 Attachments tab
 The Attachments tab offers the possibility to add attachments like pictures or PDFs to your device file. To do as such, simply click “Add attachments” and a file browser opens where you can select your file to attach. For supported file formats (currently only txt files) the content is displayed on the right side.
 
 Also, it is possible to remove added attachments. To do this, move the mouse to the left navigation bar and right-click on the attachment to be removed. Now a dialog window opens. Here you must confirm that you want to remove the desired attachment. If you do not want to remove the selected attachment, cancel the process with the "Cancel" button.
 
-![Ein Bild, das Screenshot, Software, Multimedia-Software, Text enthält.
-
-Automatisch generierte Beschreibung](Aspose.Words.7400f07a-0e78-4b61-b22c-e392b0b058fc.006.png)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 006](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/d89d4658-f950-4ae5-b8f6-cdaefb91ea5f)
 
 2. ## <a name="_toc134664991"></a>File Import
 
 Like previously mentioned, the Modeling Wizard program offers the capacity to import a file and show its properties. Kindly note that you are simply ready to open files that are saved in the AML (.aml; .amlx; .edz;) document type. To open an AML document, start the Modelling Wizard and select in the header bar "File" - > "Open". A file browser will open, where you can select the file.
 
-![Ein Bild, das Text, Screenshot, Software, Multimedia-Software enthält.
-
-Automatisch generierte Beschreibung](Aspose.Words.7400f07a-0e78-4b61-b22c-e392b0b058fc.007.png)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 007](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/58369eeb-bb25-4914-b732-1ae0a562c7d2)
 
 2. ## <a name="_toc134664992"></a>File Export
 
 To Export your data, select on the header bar “File” -> “Save”. A file browser will open, where you can choose a name and a location for the exported file. The default name will be the manufacturer and the product code of the first AutomationComponent in System Classes separated by a dot. 
 
-![Ein Bild, das Text, Screenshot, Software, Multimedia-Software enthält.
-
-Automatisch generierte Beschreibung](Aspose.Words.7400f07a-0e78-4b61-b22c-e392b0b058fc.008.png)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 008](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/7e1a70f5-5702-4410-8443-a36219305ae6)
 
 2. ## <a name="_toc134664993"></a>Change editing mode
 
 In order to improve the usability and user friendliness the application was split into two separate modes. The "Easy" mode and the "Expert" mode. To switch between the modes, click the "option" button in the header bar. There you see the option "Expert mode" if you are in easy mode and "Easy mode" if you are in expert mode.
 
-![Ein Bild, das Text, Screenshot, Software, Multimedia-Software enthält.
-
-Automatisch generierte Beschreibung](Aspose.Words.7400f07a-0e78-4b61-b22c-e392b0b058fc.009.png)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 009](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/2367bcdd-2146-4f0d-9a59-42107aa5cf61)
 
 When you are in expert mode, the attribute list in the right-center of the screen contains more information than in easy mode.
 
-![Ein Bild, das Screenshot, Text, Software, Multimedia-Software enthält.
-
-Automatisch generierte Beschreibung](Aspose.Words.7400f07a-0e78-4b61-b22c-e392b0b058fc.010.png)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 010](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/7d9d0740-1ed7-4b67-8245-54924736ae27)
 
 2. ## <a name="_toc134664994"></a>Dark- and Lightmode
 
 To switch between dark- and lightmode, click the “Options” tab in the header bar and click on the Mode to switch to it. By the first run of the application the selected system theme from windows will be used.
 
-![Ein Bild, das Text, Screenshot, Software, Multimedia-Software enthält.
-
-Automatisch generierte Beschreibung](Aspose.Words.7400f07a-0e78-4b61-b22c-e392b0b058fc.011.png)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 011](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/9928f078-acfd-4afd-908d-63f88d70b5e2)
 
 2. ## <a name="_toc134664995"></a>Change CAEX Version
 
 To switch the current CAEX version you can select it in the "Options" which you can find in the toolbar menu.
 
-![Ein Bild, das Text, Screenshot, Software, Multimedia-Software enthält.
-
-Automatisch generierte Beschreibung](Aspose.Words.7400f07a-0e78-4b61-b22c-e392b0b058fc.012.png)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 012](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/bda7cb91-e19e-4e72-9d72-900c39f2ef7e)
 
 The different versions are CAEX 3.0 and 2.15. If you are currently in CAEX 3.0 then you have the possibility to switch to 2.15 displayed in "Options" and vice versa.
 
@@ -308,15 +290,3 @@ You should have received a copy of the GNU General Public License along with thi
 This program uses third-party software for the conversions of IODD and GSDML. All rights are reserved by the corresponding copyright owner.
 
 
-![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 001](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/0e29aa61-3c03-4320-90db-538bda8c67cb)
-![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 002](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/119d4e73-2f69-4860-9fcf-70c20b3e7298)
-![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 003](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/8f85af8f-9392-4e39-8c48-021c4b9de088)
-![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 004](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/afbd4c9c-a43f-4eb0-9632-ebbdec7d9828)
-![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 005](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/515ef9c0-b2ef-4697-ba49-a79aa52d21f7)
-![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 006](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/c090a859-abc8-4470-87a4-eb44919e8ba5)
-![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 007](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/c29812b6-c607-470a-b7bc-8d8514836b40)
-![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 008](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/6266e23a-042e-4294-91ae-e99afbb2bf2c)
-![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 009](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/0c458ba1-0a68-4f89-b237-be0d72411ea2)
-![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 010](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/e1019317-4eea-4f01-b85d-d1a3b5c8be91)
-![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 011](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/adbe31a3-2368-4fae-a0f9-de8edeafb89a)
-![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 012](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/031f65be-e7fd-4c19-b703-fe54bcd03bd0)
