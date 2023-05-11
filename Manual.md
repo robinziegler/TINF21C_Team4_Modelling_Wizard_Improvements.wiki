@@ -74,39 +74,39 @@ Graphical Designer	– Sophie Kirschner (<inf21083@lehre.dhbw-stuttgart.de>)
 
 
 # Table of Contents
-[1.	Introduction	4](#_toc134664980)
+[1.	Introduction](#_toc134664980)
 
-[1.1 Overview	4](#_toc134664981)
+[1.1 Overview](#_toc134664981)
 
-[1.2 Glossary	4](#_toc134664982)
+[1.2 Glossary](#_toc134664982)
 
-[2.	Installation	4](#_toc134664983)
+[2.	Installation](#_toc134664983)
 
-[3.	Starting screen	5](#_toc134664984)
+[3.	Starting screen](#_toc134664984)
 
-[4.	Graphical User Interface	6](#_toc134664985)
+[4.	Graphical User Interface](#_toc134664985)
 
-[4.1 General Information	6](#_toc134664986)
+[4.1 General Information](#_toc134664986)
 
-[4.1.1	6](#_toc134664987)
+[4.1.1	Selecting and adding a Library ](#_toc134664987)
 
-[4.1.2	7](#_toc134664988)
+[4.1.2	System Classes tab](#_toc134664988)
 
-[4.1.3 Interfaces tab	7](#_toc134664989)
+[4.1.3 Interfaces tab](#_toc134664989)
 
-[4.1.4 Attachments tab	8](#_toc134664990)
+[4.1.4 Attachments tab](#_toc134664990)
 
-[4.2	File Import	9](#_toc134664991)
+[4.2	File Import](#_toc134664991)
 
-[4.3	File Export	9](#_toc134664992)
+[4.3	File Export](#_toc134664992)
 
-[4.4	Change editing mode	10](#_toc134664993)
+[4.4	Change editing mode](#_toc134664993)
 
-[4.5	Dark- and Lightmode	10](#_toc134664994)
+[4.5	Dark- and Lightmode](#_toc134664994)
 
-[4.6	Change CAEX Version	11](#_toc134664995)
+[4.6	Change CAEX Version](#_toc134664995)
 
-[5.	Copyright	12](#_toc134664996)
+[5.	Copyright](#_toc134664996)
 
 
 #
