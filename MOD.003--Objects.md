@@ -17,9 +17,9 @@ The Modelling Wizard for Devices is a stand-alone software that can be used to c
 
 ## Requirements
 
-* LF40: Display a GUI and accept user input
-* LF50: Display the attributes of selected device
-* LF60: Edit the attributes of a device
+* NF11: GUI
+* NF12: Display device in a readable way
+* LF14: Edit device
 
 ## Module Context
 
@@ -41,6 +41,6 @@ Instances is where  we save the current state of the program like the currently 
 # Module Tests
 **Req.-ID** | **Test suite** | **Status** 
 -- | -- | -- 
-LF40| TS-001 | success
-LF50| TS-001 | success
-LF60| TS-001 | success
+NF11| TS-001 | success
+NF12| TS-001 | success
+LF14| TS-001 | success
