@@ -165,7 +165,7 @@ All modules have no external data.
 
 | **\<MOD.001\>** | Graphical User Interface |
 | --- | --- |
-| _ **System requirements covered:** _ |LF40: GUI, LF50: Display device in a readable way, LF60: Edit device|
+| _ **System requirements covered:** _ |NF11: GUI, NF12: Display device in a readable way, LF14: Edit device|
 | _ **Service:** _ | _The graphical user interface is taking input from the user and sending it to the controller by calling event functions._ |
 | _ **Interfaces:** _ | _-__--_ |
 | _ **Modul documentation:** _ | [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.001--Views-(GUI)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.001--Views-(GUI)) |
@@ -174,16 +174,16 @@ All modules have no external data.
 
 | _ **\<MOD.002\>** _ |Processes|
 | --- | --- |
-| _ **System requirements covered:** _ |LF10: Import, LF20: File validation, LF30: Error handling, LF70: Create device, LF80: Export device|
+| _ **System requirements covered:** _ |LF11: Import, LF12: File validation, LF13: Error handling, LF15: Create device, LF16: Export device|
 | _ **Service:** _ | _Logic distribution is handled by the controller. It is reacting to the events triggered by the GUI and takes care of creating the respective objects. Also the input and output functions are implemented in the controller._|
 | _ **Interfaces:** _ | _-__--_ |
 | _ **Modul documentation:** _ |  [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.002--Processes](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.002--Processes) |
 
 ## \<MOD.003\>: Objects
 
-| **\<MOD.002\>** |Objects|
+| **\<MOD.003\>** |Objects|
 | --- | --- |
-| _ **System requirements covered:** _ |LF40: Display a GUI and accept user input, LF50: Display the attributes of selected device, LF60: Edit the attributes of a device|
+| _ **System requirements covered:** _ |NF11: GUI, NF12: Display device in a readable way, LF14: Edit device|
 | _ **Service:** _ | _Logic distribution is handled by the controller. It is reacting to the events triggered by the GUI and takes care of creating the respective objects. Also the input and output functions are implemented in the controller._|
 | _ **Interfaces:** _ | _-__--_ |
 | _ **Modul documentation:** _ |  [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.003--Objects](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.003--Objects) |
