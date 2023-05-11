@@ -177,6 +177,7 @@ The purpose of this chapter is to explain the user interface for Modelling Wizar
 
 ### 4\.1.1 Selecting and adding a Library 
 There is a button labeled "Libraries" in the header bar. Libraries serve as templates for adding individual classes. You can select one of the already loaded libraries or add a new one. To add a library, press the "Add Library" button. Now the file explorer opens, and you can load the desired library.
+
 ![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 004](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/0e2e4514-f249-47f7-86d3-c5800cc5a9c2)
 
 
