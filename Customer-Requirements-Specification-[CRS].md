@@ -7,7 +7,7 @@
 |V0.4|06.10.2022|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Added Prototype|
 |V0.5|04.04.2023|[Michael Grote](https://github.com/michi3214)|Edited missing numbers of Features|
 |V0.6|14.04.2023|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Revision|
-|V1.0|11.05.2023|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Update|
+|V1.0|11.05.2023|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Final version|
 
 # 1. Goal
 The goal of this project is to revise the application. The focus should be on revising the user interface and improving the usability of the application. To improve the usability of the app, more parts of the simple mode should be moved to the advanced mode. The menu of the application should be revised. Menu items with similar functions are to be grouped together for a better overview. According to the requirements, the normal user would like to create or import only an existing device and change individual values and not create a complex device. For a better usability it is necessary to refactor the whole code, with the refactoring of the code the existing bugs have to be fixed. In case of an error, customers wished to be better informed and, if possible, to jump directly with the cursor to the field where the error was triggered.
