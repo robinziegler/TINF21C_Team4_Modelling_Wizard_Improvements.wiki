@@ -17,11 +17,11 @@ The Modelling Wizard for Devices is a stand-alone software that can be used to c
 
 ## Requirements
 
-* LF10: Import 
-* LF20: File validation
-* LF30: Error handling
-* LF70: Create device
-* LF80: Export device
+* LF11: Import 
+* LF12: File validation
+* LF13: Error handling
+* LF15: Create device
+* LF16: Export device
 
 ## Module Context
 
@@ -43,8 +43,8 @@ New is used when the user creates a new file. It asks the user if he wants to di
 # Module Tests
 **Req.-ID** | **Test suite** | **Status** 
 -- | -- | -- 
-LF10| TS-002 | success
-LF20| TS-002, TS-003 | success
-LF30| TS-003 | success
-LF70| TS-001 | success
-LF80| TS-002 | fail
+LF11| TS-002 | success
+LF12| TS-002, TS-003 | success
+LF13| TS-003 | success
+LF15| TS-001 | success
+LF16| TS-002 | fail
