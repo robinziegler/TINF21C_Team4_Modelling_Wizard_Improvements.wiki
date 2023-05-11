@@ -19,9 +19,9 @@ The Modelling Wizard for Devices is a stand-alone software, that can be used to 
 
 This module contains the user interface. Therefore it follows these requirements:
 
-* LF40: GUI
-* LF50: Display device in a readable way
-* LF60: Edit device
+* NF11: GUI
+* NF12: Display device in a readable way
+* LF14: Edit device
 
 ## Module Context
 
@@ -42,7 +42,7 @@ It is implemented via the WinUI3 Framework were we created different WPF objects
 # Module Tests
 **Req.-ID** | **Test suite** | **Status** 
 -- | -- | -- 
-LF40| TS-001 | success
-LF50| TS-001 | success
-LF60| TS-001 | success
+NF11| TS-001 | success
+NF12| TS-001 | success
+LF14| TS-001 | success
 
