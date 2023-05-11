@@ -1,54 +1,4 @@
-![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 001](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/144dfc30-9940-44a0-83c5-02ada91c5b24)
-
-
-
-
-
-
-
-**User Manual**
-
-(TINF21C, SWE) 
-
-
-
-
-
-
-
-
-
-
-
-**Project:**	Modelling Wizard Improvements 
-
-
-
-**Customer:**	Markus Rentschler 
-
-Christian Holder 
-
-
-
-**Team:**		Project Manager 	– Robin Ziegler (<inf21100@lehre.dhbw-stuttgart.de>) 
-
-Developer 		– Nils Hoffmann (<inf21194@lehre.dhbw-stuttgart.de>) 
-
-Test Manager 		– Michael Grote (<inf21111@lehre.dhbw-stuttgart.de>) 
-
-System Architect 	– Fabian Kreuzer (<inf21106@lehre.dhbw-stuttgart.de>) 
-
-Tech. Documentation	– Dana Frey (<inf21099@lehre.dhbw-stuttgart.de>) 
-
-Product Manager	– Maximilian Trumpp (<inf21123@lehre.dhbw-stuttgart.de>) 
-
-Graphical Designer	– Sophie Kirschner (<inf21083@lehre.dhbw-stuttgart.de>)
-
-
-
-
-
-**Change History** 
+# Change History
 
 |**Version** |**Date** |**Author** |**Comment** |
 | :- | :- | :- | :- |
@@ -56,75 +6,19 @@ Graphical Designer	– Sophie Kirschner (<inf21083@lehre.dhbw-stuttgart.de>)
 |0\.2|11\.05.2023|Nils Hoffmann|Revision|
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Table of Contents
-[1.	Introduction](#_toc134664980)
-
-[1.1 Overview](#_toc134664981)
-
-[1.2 Glossary](#_toc134664982)
-
-[2.	Installation](#_toc134664983)
-
-[3.	Starting screen](#_toc134664984)
-
-[4.	Graphical User Interface](#_toc134664985)
-
-[4.1 General Information](#_toc134664986)
-
-[4.1.1	Selecting and adding a Library ](#_toc134664987)
-
-[4.1.2	System Classes tab](#_toc134664988)
-
-[4.1.3 Interfaces tab](#_toc134664989)
-
-[4.1.4 Attachments tab](#_toc134664990)
-
-[4.2	File Import](#_toc134664991)
-
-[4.3	File Export](#_toc134664992)
-
-[4.4	Change editing mode](#_toc134664993)
-
-[4.5	Dark- and Lightmode](#_toc134664994)
-
-[4.6	Change CAEX Version](#_toc134664995)
-
-[5.	Copyright](#_toc134664996)
-
-
-#
-
-
-Note
+#Note
 
 Since most of the functionality has not been changed in comparison to the old version the user manual has similarities of some sorts. The main changes are a rework of the usability, the design and the overall functionality.
 
 
 
-1. # <a name="_toc134664980"></a>Introduction
+# 1.Introduction
 
-## <a name="_toc134664981"></a>1.1 Overview
+## 1.1 Overview
 
 The purpose of the user manual is to explain how to use the Modeling Wizard program. It is written in such a way that even novice users can understand how to use the standalone app. It includes instructions for installing the program, using the general interface, and importing and exporting files.
 
-## <a name="_toc134664982"></a>1.2 Glossary
+## 1.2 Glossary
 
 **AML** Automation mark-up language is an open standard data format for storing and exchanging plant planning data.
 
