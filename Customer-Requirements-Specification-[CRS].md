@@ -41,7 +41,7 @@ The project should not receive any new use cases, as this project is only about 
 
 
 ### 3.2.2 <UC.002> Save device
-|Use Cases Objective|The user wants to save a currently opened device, by using the "Save" button. 
+|Use Cases Objective|The user wants to save a currently opened device, by using the "Save" button. |
 |System Boundary|The application itself.|
 |Precondition|The user created a new device or has loaded an existing device from a file.|
 |Postcondition on success|The data from the program is saved correctly.|
