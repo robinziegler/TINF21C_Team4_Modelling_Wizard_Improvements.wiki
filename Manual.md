@@ -156,9 +156,18 @@ For the Installation process, please follow the guide located [here](https://git
 
 1. # <a name="_toc134664984"></a>Starting screen
 
-![Ein Bild, das Text, Screenshot enthält.
-
-Automatisch generierte Beschreibung](Aspose.Words.7400f07a-0e78-4b61-b22c-e392b0b058fc.002.png)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 002](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/d5b0ff18-0a74-4778-af4b-2f3d87ea43be)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 003](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/e5a8beff-51aa-4e26-8356-92c327115c03)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 004](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/0ae4cf33-0f41-45f2-849c-d962a5d518d7)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 005](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/6655a6bf-f256-4cf5-84ca-44c6f46a7f1b)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 006](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/1c374412-99a6-4c23-a53a-e042eee464ae)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 007](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/8241e175-8a27-443f-b9f9-fe27ed19c125)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 008](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/abb207ce-aea9-4718-bc71-d55b15c225d1)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 009](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/95f6b20a-4768-410a-9c48-60d722fc4f80)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 010](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/194209ec-2555-4c96-a02c-66e23a867bed)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 011](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/9f345d06-8cca-4cc5-8f67-9c618f45576f)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 012](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/a6feab6f-dc21-435c-85b3-fe65a4764c16)
+![Aspose Words 7400f07a-0e78-4b61-b22c-e392b0b058fc 001](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96349960/5a35af3d-c60e-4262-aa70-be24fd30b272)(Aspose.Words.7400f07a-0e78-4b61-b22c-e392b0b058fc.002.png)
 
 When you open the Modelling Wizard you should be confronted with this menu. 
 
