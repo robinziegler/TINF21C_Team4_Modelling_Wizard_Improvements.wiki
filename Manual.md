@@ -93,7 +93,7 @@ On the left side there is a navigation view with the loaded Role Classes. For a 
 
 Now you can select the desired class. After the selection, the attributes are displayed on the right side. If the object contains single components of attributes, they will be displayed collapsed. You can now expand the individual elements by clicking on the small arrow in front of the desired component name. 
 
-The individual attributes are displayed in a table and can now be edited. To do this, double-click on the value column of the desired attribute. Please note that Manufacturer and Productcode are required data. These are therefore also highlighted in color. If one of these values is not filled in, the row will be highlighted in red. After a valid input, the color will change to green. 
+The individual attributes are displayed in a table and can now be edited. To do this, double-click on the value column of the desired attribute.
 
 Also, it is possible to remove added role classes. To do this, move the mouse to the left navigation bar and right-click on the Role Class to be removed. Now a dialog window opens. Here you must confirm that you want to remove the desired class. If you do not want to remove the selected class, cancel the process with the "Cancel" button.
 
