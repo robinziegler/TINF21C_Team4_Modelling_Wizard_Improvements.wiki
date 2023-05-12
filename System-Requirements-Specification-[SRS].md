@@ -105,7 +105,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user has the need to add a system unit class to his device|
 
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/3e18a50a-bda1-4175-b3fd-0c2e194fc820)
+![UC6 drawio](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/4d89f067-fd94-4407-855a-3f59a70e145d)
 
 
 ## 2.7 <UC.007> Add role class to device
