@@ -118,7 +118,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user has the need to add a role class to his device|
 
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/9bf48a19-244e-4056-9e73-2f7ae0ff0a39)
+![UC7 drawio](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/37c861f3-53e1-4897-a52b-4045dfd6437e)
 
 
 ## 2.8 <UC.008> Add library to device
