@@ -8,7 +8,7 @@
 |V0.5|04.04.2023|[Michael Grote](https://github.com/michi3214)|Edited missing numbers of Features|
 |V0.6|14.04.2023|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Revision|
 |V1.0|11.05.2023|[Maximilian Trumpp](https://github.com/maximiliantrumpp)|Final version|
-
+Main author and responsible for this document: Maximilian Trumpp
 # 1. Introduction
 This document is the basis of the Modelling Wizard project of the TINF21C team. The document contains all requirements of the customer for this project. The other documents use this document as a basis. 
 
@@ -23,7 +23,7 @@ AutomationML (AML) is the short form of Automation MarkUp Language and is used t
 4.	PLCopen XML describes the logic. Internal behavior and states if objects, action-sequences and I/O connections are implemented via this format. An IODD (IO Device Description) file describes the sensor and actuator of a plant or component. It also contains information on identify, parameters, process data, communication and more. It is written in XML-format, same as AML, which ensures a conversion.
 
 # 4. Product Usage
-## .1 Business Process
+## 4.1 Business Process
 All Business Processes are included in the old [wiki](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/blob/04980943011ff843bdf6ded0b3f02ac33294d35e/PROJECT/CRS/TINF20C_CRS_ModellingDevices_Team_1_0v1-2.pdf) of the application. Due to the requirement to fix the bugs and improve usability, no new business processes have emerged.
 
 ## 4.2 Use Cases
