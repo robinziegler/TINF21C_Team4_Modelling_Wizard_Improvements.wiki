@@ -4,6 +4,7 @@
 | -- | -- | -- | -- |
 |0.1 |10.05.2023|Nils Hoffmann|created|
 |0.2|11.05.2023|Nils Hoffmann|Revision|
+|1.0| 12.05.2023 | Nils Hoffmann | Improvements|
 
 
 Note
