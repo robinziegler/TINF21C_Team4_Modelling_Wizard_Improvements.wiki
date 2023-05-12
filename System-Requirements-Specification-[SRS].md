@@ -131,7 +131,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user has the need to add a library to his device|
 
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/3c41546d-74db-4e53-b9d1-b27b8fcfadd1)
+![UC8 drawio](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/729ead01-9e45-452d-809c-eac25c14aed6)
 
 
 
