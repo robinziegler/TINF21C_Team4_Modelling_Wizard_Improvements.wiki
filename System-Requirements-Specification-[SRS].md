@@ -255,6 +255,8 @@ The application should be executable on every current system such as Windows 10 
 
 [/BUG230/UpdateStatus](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/137)
 
+[/BUG240/AddRoleClass](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/85)
+
 
 
 # 6. Enhancements
@@ -325,17 +327,15 @@ The Enhancements describe different concept realizations our team implemented. B
 
 [/ENH320/StartDialog](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/79)
 
-[/ENH330/AddRoleClass](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/85)
+[/ENH330/VisualLoading](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/88)
 
-[/ENH340/VisualLoading](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/88)
+[/ENH340/SaveOptions](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/89)
 
-[/ENH350/SaveOptions](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/89)
+[/ENH350/AutomaticExpansion](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/112)
 
-[/ENH360/AutomaticExpansion](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/112)
+[/ENH360/NavBarIcons](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/113)
 
-[/ENH370/NavBarIcons](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/113)
-
-[/ENH380/BackArrow](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/116)
+[/ENH370/BackArrow](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/116)
 
 
 # 7. References
