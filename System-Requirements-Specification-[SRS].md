@@ -39,7 +39,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user opens the application and uses the 'New' function to create a new device|
 
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/47038a84-6de4-4eed-8b16-76ae6e6a8d0f)
+![UC1 drawio](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/8f8c9257-20cf-48e8-b30b-69af342e74f6)
 
 
 ## 2.2 <UC.002> Save device
@@ -52,7 +52,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user has an opened device which the user wants to save|
 
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/4459af2a-d23e-4e4b-8dae-924c9ba56b2f)
+![UC2 drawio](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/de507dba-0a21-48f5-bc04-5a00d1a2ddce)
 
 
 ## 2.3 <UC.003> Create interface from existing library
