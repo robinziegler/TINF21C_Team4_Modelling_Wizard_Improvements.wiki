@@ -258,6 +258,8 @@ The application should be executable on every current system such as Windows 10 
 
 # 6. Enhancements
 
+The Enhancements describe different concept realizations our team implemented, which all have different purposes. By clicking on each link you will receive a more detailed description on what each enhancement stands for.
+
 [/ENH10/DataModels](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/13)
 
 [/ENH20/DeviceName](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/11)
