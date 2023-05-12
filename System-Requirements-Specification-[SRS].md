@@ -78,7 +78,8 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user wants to view device data|
 
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/b839c540-e41e-40a9-ac9e-5c0f4a0020e3)
+![UC4 drawio](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/745557af-7c13-450d-b52c-a05eec0c7db4)
+
 
 
 ## 2.5 <UC.005> Add attachments to device
