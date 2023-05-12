@@ -92,7 +92,8 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user has the need to edit device data and add attachments such as icons.|
 
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/ef8cb196-fd3a-4ff0-86dd-28c198c83f63)
+![UC5 drawio](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/8b45f261-fba0-4ae2-a7ab-ddd03f51ba40)
+
 
 ## 2.6 <UC.006> Add system unit classes to device
 
