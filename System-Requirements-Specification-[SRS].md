@@ -52,7 +52,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user has an opened device which the user wants to save|
 
-![UC2 drawio](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/de507dba-0a21-48f5-bc04-5a00d1a2ddce)
+![UC2 drawio](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/a7f51c4f-85c2-4c40-b591-67a5cc343aad)
 
 
 ## 2.3 <UC.003> Create interface from existing library
