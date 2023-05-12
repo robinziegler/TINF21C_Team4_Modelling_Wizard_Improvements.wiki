@@ -52,7 +52,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user has an opened device which the user wants to save|
 
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/9acdcdad-bf12-49f2-a26f-3b522d3a3ea8)
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/4459af2a-d23e-4e4b-8dae-924c9ba56b2f)
 
 
 
