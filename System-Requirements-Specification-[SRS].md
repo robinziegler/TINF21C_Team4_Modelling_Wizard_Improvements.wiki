@@ -55,7 +55,6 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 ![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/4459af2a-d23e-4e4b-8dae-924c9ba56b2f)
 
 
-
 ## 2.3 <UC.003> Create interface from existing library
 
 |Use Case's Objective:|User wants to create a device interface by adding an interface from one of the existing libraries
@@ -66,7 +65,7 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 |Involved Users:|Every end-user of the application|
 |Triggering Event:|When the user wants to add a device interface|
 
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/8e44d6f0-dc2b-4816-a092-747eee29a7c9)
+![UC3 drawio](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/77ea3770-8e40-489f-afb6-cf3f69909d7c)
 
 
 ## 2.4 <UC.004> View device data 
