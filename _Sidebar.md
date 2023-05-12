@@ -4,7 +4,7 @@
 * [Installation Instructions](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Instruction)
 * Requirements
     * [Customer Requirements Specification](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Customer-Requirements-Specification-%5BCRS%5D)
-    * [Software Requirements Specification](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D)
+    * [System Requirements Specification](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/System-Requirements-Specification-%5BSRS%5D)
 * Usability
     * [Usability Analysis of Previous Team](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Usability-Analysis-of-Previous-Team)
     * [New Usability Concept](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/New-Usability-Concept)
