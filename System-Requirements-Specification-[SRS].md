@@ -167,19 +167,13 @@ When the user has edited a device, he should be able to save the device to a fil
 
 ## 4.1.1 /NF11/ GUI
 
-The system should display a graphical user interface after startup of the standalone application. The user will interact with this GUI for every other functionality of the application. For this, the application must be converted from a plugin to a full application on its own.
+The system should display a graphical user interface after startup of the standalone application. The user will interact with this GUI for every other functionality of the application.
 
 Old GUI from the previous Modelling Wizard team (in easy mode):
 ![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/335f61af-303b-414c-aa3f-b67212cee81e)
 
 Old GUI from the previous Modelling Wizard team (in "advanced" mode = expert mode):
 ![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/ee388c6d-c5ea-418e-9631-ed22edb0b592)
-
-First prototype of GUI (in easy mode):
-![image](https://user-images.githubusercontent.com/96415701/198368049-ee5204db-92a5-42d2-9af4-f271c6bd99a3.png)
-
-First prototype of GUI (in expert mode):
-![image](https://user-images.githubusercontent.com/96415701/198368274-31b90d77-8c9d-4c3b-a896-dc7238a1e8a6.png)
 
 Final GUI version (in easy mode):
 ![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/55d6560e-66b5-44cb-9f01-a1f7357d31e4)
