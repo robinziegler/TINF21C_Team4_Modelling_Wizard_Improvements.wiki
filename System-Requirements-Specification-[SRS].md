@@ -307,7 +307,7 @@ The Enhancements describe different concept realizations our team implemented. B
 
 [/ENH220/AMLFiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/57)
 
-[/ENH230/Attachements](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/58)
+[/ENH230/Attachments](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/58)
 
 [/ENH240/DarkLightMode](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/issues/61)
 
