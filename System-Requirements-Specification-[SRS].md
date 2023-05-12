@@ -122,15 +122,15 @@ Our project doesn't include new added Use Cases and focuses more on the improvem
 ![UC7 drawio](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/37c861f3-53e1-4897-a52b-4045dfd6437e)
 
 
-## 2.8 <UC.008> Add library to device
+## 2.8 <UC.008> Add individual library
 
-|Use Case's Objective:|User wants to add a library to existing device|
+|Use Case's Objective:|User wants to add an individual library to application|
 | -- | -- |
 |System Boundary:|The application itself|
 |Precondition:|The user created or loaded a device|
-|Postcondition on success:|The user has successfully added a library to his device|
+|Postcondition on success:|The user has successfully added an individual library  to application|
 |Involved Users:|Every end-user of the application|
-|Triggering Event:|When the user has the need to add a library to his device|
+|Triggering Event:|When the user has the need to add an own library|
 
 ![UC8 drawio](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/729ead01-9e45-452d-809c-eac25c14aed6)
 
