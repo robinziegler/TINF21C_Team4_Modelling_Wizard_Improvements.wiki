@@ -179,16 +179,16 @@ When the user wants to display additional attribute information -which was not v
 The system should display a graphical user interface after startup of the standalone application. The user will interact with this GUI for every other functionality of the application. The first prototype includes the changes in the existing UI and is shown in the [Usability Concept](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/New-Usability-Concept). The final prototype is a complete redesign of the old interface.
 
 **Old GUI from the previous Modelling Wizard team (in easy mode):**
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/335f61af-303b-414c-aa3f-b67212cee81e)
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/9277ce96-826a-4da1-be43-08806576c49e)
 
 **Old GUI from the previous Modelling Wizard team (in "advanced" mode = expert mode):**
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/ee388c6d-c5ea-418e-9631-ed22edb0b592)
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/f8fdc2fc-3241-424b-af61-ff78f9bc55e7)
 
 **Final GUI version (in easy mode):**
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/55d6560e-66b5-44cb-9f01-a1f7357d31e4)
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/6125102d-76d5-49eb-8373-ad4d8a2df89d)
 
 **Final GUI version (in expert mode):**
-![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/6eb49083-359f-474c-8be9-26c54f8424a3)
+![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/fb020faa-28d2-45e2-8860-457b80f75608)
 
 The graphical user interface should be user friendly. There should not be an overwhelming amount of information, button areas should easily be clickable, there should be no unnecessary buttons, etc..
 
