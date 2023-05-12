@@ -7,7 +7,8 @@
 |0.3|17.10.2022|**[Dana Frey](https://github.com/DanaFrey)**|Added 'Features'|
 |0.4|19.10.2022|**[Dana Frey](https://github.com/DanaFrey)**|reworks|
 |0.5|20.10.2022|**[Dana Frey](https://github.com/DanaFrey)**|Added 'Enhancements' and did reworks|
-|1.0|10.05.2023|**[Dana Frey](https://github.com/DanaFrey)**|Updates for the final version|
+|0.6|10.05.2023|**[Dana Frey](https://github.com/DanaFrey)**|Updates for each chapter|
+|1.0|12.05.2023|**[Dana Frey](https://github.com/DanaFrey)**|Updates for the final version|
 
 # 1. Introduction
 
