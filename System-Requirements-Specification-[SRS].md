@@ -169,16 +169,16 @@ When the user has edited a device, he should be able to save the device to a fil
 
 The system should display a graphical user interface after startup of the standalone application. The user will interact with this GUI for every other functionality of the application. The first prototype includes the changes in the existing UI and is shown in the [Usability Concept](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/New-Usability-Concept). The final prototype is a complete redesign of the old interface.
 
-Old GUI from the previous Modelling Wizard team (in easy mode):
+**Old GUI from the previous Modelling Wizard team (in easy mode):**
 ![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/335f61af-303b-414c-aa3f-b67212cee81e)
 
-Old GUI from the previous Modelling Wizard team (in "advanced" mode = expert mode):
+**Old GUI from the previous Modelling Wizard team (in "advanced" mode = expert mode):**
 ![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/ee388c6d-c5ea-418e-9631-ed22edb0b592)
 
-Final GUI version (in easy mode):
+**Final GUI version (in easy mode):**
 ![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/55d6560e-66b5-44cb-9f01-a1f7357d31e4)
 
-Final GUI version (in expert mode):
+**Final GUI version (in expert mode):**
 ![image](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96415701/6eb49083-359f-474c-8be9-26c54f8424a3)
 
 The graphical user interface should be user friendly. There should not be an overwhelming amount of information, button areas should easily be clickable, there should be no unnecessary buttons, etc..
