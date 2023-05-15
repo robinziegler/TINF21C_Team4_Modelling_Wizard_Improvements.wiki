@@ -4,6 +4,7 @@
 | -- | -- | -- | -- |
 |0.1|16.03.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Initial setup|
 |1.0|04.05.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Improvements|
+|1.1|15.05.2023|[Sophie Kirschner](https://github.com/sophiekirschner)|Final Improvements|
 
 # 1. Introduction
 The analysis was based on the DIN EN ISO 9241 guidelines with a special focus on part 110 – “Grundsätze der Dialoggestaltung”. In this, there are seven principles that play a key role in ensuring usability: Task appropriateness, self-descriptiveness, conformity to expectations, controllability, individualizability, conduciveness to learning, error tolerance.
@@ -50,7 +51,7 @@ _Picture 4: Help Menu_
 
 # 3. Generic Data
 
-![image](https://user-images.githubusercontent.com/96117790/236135057-80430b7a-48d7-4d2a-86db-c419f49b9e79.png)
+![Screenshot 2023-05-15 122632](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117790/1bec4f87-c83a-44c4-a2b4-5250513f52d3)
 
 _Picture 5: Generic Data Overview_
 
@@ -77,7 +78,7 @@ _Picture 6: Generic Data Attributes in advanced mode_
 
 # 4. Interfaces
 
-![image](https://user-images.githubusercontent.com/96117790/236135449-14d25475-0c34-4def-bb41-1d53bc1501ef.png)
+![Screenshot 2023-05-15 122527](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117790/92fafd2c-8e0c-40a8-abbc-9d0281442ae0)
 
 _Picture 7: Interfaces Overview_
 
@@ -98,7 +99,7 @@ _Picture 7: Interfaces Overview_
 
 # 5. Attachments
 
-![image](https://user-images.githubusercontent.com/96117790/236135622-7dda7c3d-736c-43d8-939b-92fb2a737f51.png)
+![Screenshot 2023-05-15 122425](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/assets/96117790/801feb9e-2d21-4e9e-9dd1-d4fcf3c26914)
 
 _Picture 8: Attachments Overview_
 
