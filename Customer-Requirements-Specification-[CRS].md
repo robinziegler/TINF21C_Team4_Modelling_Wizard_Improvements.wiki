@@ -143,10 +143,10 @@ When the user creates a new device, it should not have any values except for the
 ### 4.3.6 /LF16/ Export device
 After the end of the editor the user should have the possibility to save the device in a file.
 
-### 4.3.7 /LF16/ Easy Mode
+### 4.3.7 /LF17/ Easy Mode
 The user wants to be able to view and edit basic information of the attributes.
 
-### 4.3.8 /LF16/ Expert Mode
+### 4.3.8 /LF18/ Expert Mode
 The user wants to be able to view and edit advanced information of the attributes.
 
 ## 4.4 Non-functional Requirements
@@ -156,13 +156,13 @@ The application should present an appealing interface. The graphical user interf
 ### 4.4.2 /NF12/Display device in a readable way
 The informations from the either opened or created device should be displayed in a readable way for the user. In expert mode the user can view more details of the device.
 
-### 4.4.3 /NF15/Portable
+### 4.4.3 /NF13/Portable
 If possible, the application should be able to run as a portable, without an installation. 
 
-### 4.4.4 /NF16/Performance
+### 4.4.4 /NF14/Performance
 The application should respond instantly after a user's action. There should not be long loading times.
 
-### 4.4.5 /NF17/Compatibility
+### 4.4.5 /NF15/Compatibility
 The application should be executable on every current system such as Windows 10 or higher. Furthermore the application is only executable on the Windows platform.
 
 # 5. Prototypes of the UI 
