@@ -8,14 +8,14 @@
 | 0.4 | 16.04.2023 | [Michael Grote](https://github.com/michi3214) | Add testcases |
 | 0.5 | 08.05.2023 | [Michael Grote](https://github.com/michi3214) | Add file paths |
 | 1.0 | 09.05.2023 | [Michael Grote](https://github.com/michi3214) | Add reviewer and tester |
-| 1.1 | 10.05.2023 | [Michael Grote](https://github.com/michi3214) | Content addition |
+| 1.1 | 16.05.2023 | [Michael Grote](https://github.com/michi3214) | Content addition |
 
 
 # 1. Introduction 
-The STP (Software Test Plan) is used to validate the "Modeling Wizard" application. The Modeling Wizard is an application that can be used to create and edit a device. The created devices can be exported to an aml-file or an existing device can be imported from a file. The tests should check whether the customer's requirements for the software are fulfilled. The requirements are taken over here from the [SRS (System Requirements Specification)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D). 
+The STP (Software Test Plan) is used to validate the "Modeling Wizard" application. The Modeling Wizard is an application that can be used to create and edit a device. The created devices can be exported to an aml-file or an existing device can be imported from a file. The tests should check whether the customer's requirements for the software are fulfilled. The requirements are taken over here from the [SRS (System Requirements Specification)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/System-Requirements-Specification-%5BSRS%5D). 
 
 ## 1.1 Scope
-The tests check the fulfillment of the requirements from the [SRS](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D) in the software. The tests check whether the functional and non-functional requirements are covered by the implemented functions. 
+The tests check the fulfillment of the requirements from the [SRS](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/System-Requirements-Specification-%5BSRS%5D) in the software. The tests check whether the functional and non-functional requirements are covered by the implemented functions. 
 The document derived from the STP is the [STR (System Test Report)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/System-Test-Report-(STR)), which also lists the results.
 
 ## 1.2 Glossary
@@ -35,7 +35,7 @@ The document derived from the STP is the [STR (System Test Report)](https://gith
 
 The following test objects must be verified:
 
-| **Ref.-Id.** | **Product Number** | **Product Name** | **Product Description** |
+| Ref.-Id. | Product Number | Product Name | Product Description |
 | --- | --- | --- | --- |
 | 1 | Build v1.0.0 | Modelling Wizard | Windows Standalone Application with a GUI |
 
@@ -51,13 +51,12 @@ The following requirements must be verified, as long as they are not classified 
 | LF14: Edit device | Edit the attributes of a device. | A | TS-001 |
 | LF15: Create device | Create an own device by the imports from the libraries. | A | TS-001 |
 | LF16: Export device | Save created device into file. | A | TS-002 |
+| LF17: Easy Mode | Only show a minimal view of attributes information |  | \*not to be tested\* |
+| LF18: Expert Mode | Show more information of an attribute to the user |  |\*not to be tested\* |
 | NF11: GUI | Display a GUI and accept user input. | A | TS-001 |
-| NF12: Display device in a readable way | Display the attributes of selected device.| A | TS-001 |
-| NF13: Easy Mode | Only show a minimal view of attributes information |  | \*not to be tested\* |
-| NF14: Expert Mode | Show more information of an attribute to the user |  |\*not to be tested\* |
-| NF15: Portable | Program can be executed without installation |  | \*not to be tested\* |
-| NF16: Performance | Application should response instantly after user interaction |  | \*not to be tested\* |
-| NF17: Compatibility |The software should be executable on Windows 10 or higher |  | \*not to be tested\* |
+| NF12: Portable | Program can be executed without installation |  | \*not to be tested\* |
+| NF13: Performance | Application should response instantly after user interaction |  | \*not to be tested\* |
+| NF14: Compatibility |The software should be executable on Windows 10 or higher |  | \*not to be tested\* |
 
 
 # 3. Test Preparation Strategy
@@ -92,7 +91,7 @@ The following equipment must be available for testing:
 
 - A computer with Windows 10 or higher
 - The standalone Device Modelling Wizard software
-- Testfiles (They can be downloaded on GitHub (see [Testfiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STP/Testfiles))
+- Testfiles (They can be downloaded on GitHub (see [Testfiles](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STP/Testfiles)))
 
 
 # 6. Test Schedule and Budget
@@ -111,7 +110,9 @@ No budget is needed for the tests, as they are all performed by hand. Only the t
 
 # 8. References
 
-The Software Requirements Specification (SRS) can be found in Github. (See [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D))
+The Software Requirements Specification (SRS) can be found in Github (See [https://github.com/robinziegler/TINF21C\_Team4\_Modelling\_Wizard\_Improvements/wiki/Software-Requirements-Specification-%5BSRS%5D](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/System-Requirements-Specification-%5BSRS%5D)).
+<br />
+The needed test files can be found [here](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/PROJECT/STP/Testfiles).
 
 
 # 9. Appendix: Testcases
@@ -133,7 +134,7 @@ Test data = \<TD-**TS_number**-**TC_number**\>
 | Testcase-ID: | TC-001-001 |
 | --- | --- |
 | Testcase-Name: | Create new device |
-| Req.-ID: | NF11, NF12, LF14, LF15 |
+| Req.-ID: | NF11, LF14, LF15 |
 | Description | The test case verifies that the application can create a new device. |
 
 | Step | Action | Expected result |
@@ -148,7 +149,7 @@ Test data = \<TD-**TS_number**-**TC_number**\>
 | Testcase-ID: | TC-001-002 |
 | --- | --- |
 | Testcase-Name: | Edit attribute of devices |
-| Req.-ID: | NF11, NF12, LF14 |
+| Req.-ID: | NF11, LF14 |
 | Description | The test case verifies that the application can create a new device. |
 
 | Step | Action | Expected result |
@@ -163,7 +164,7 @@ Test data = \<TD-**TS_number**-**TC_number**\>
 | Testcase-ID: | TC-001-003 |
 | --- | --- |
 | Testcase-Name: | Add attachment to device |
-| Req.-ID: | NF11, NF12, LF14 |
+| Req.-ID: | NF11, LF14 |
 | Description | The test case verifies that the application can add a new attachment to a device. |
 
 | Step | Action | Expected result |
@@ -184,7 +185,7 @@ Test data:  TD-001-003
 | Testcase-ID: | TC-001-004 |
 | --- | --- |
 | Testcase-Name: | Change the theme |
-| Req.-ID: | NF11, NF12 |
+| Req.-ID: | NF11 |
 | Description | The test case verifies that the application can change the colour theme. |
 
 
@@ -193,7 +194,7 @@ Test data:  TD-001-003
 | 1 | Open the Application Modelling Wizard. | Application starts without problems. |
 | 2 | Create a new device by clicking "Create new File". | In "System Classes" should be one device with the name "AutomationComponent". |
 | 3 | Click on the "Options" in the menu bar and click on "Darkmode" or "Lightmode" depends on your actual theme. | The theme of the application should be changed. |
-| 4 | Open the "System Classes", "Interfaces", "Role Classes" and "Attachments" and compare the design with the expected design pattern. | The colour theme should be used in every menu. In Darkmode the text colour should be white and the background light grey. In lightmode the background should be white and the text colour should be black. |
+| 4 | Open the "System Classes", "Interfaces", "Role Classes" and "Attachments" and compare the design with the expected design pattern. | The color theme should be used in every menu. In Darkmode the text color should be white and the background light grey. In lightmode the background should be white and the text color should be black. |
 
 
 #### \<TC-001-005\> Load a new valid library
@@ -225,7 +226,7 @@ Test data: TD-001-005
 | Testcase-ID: | TC-002-001 |
 | --- | --- |
 | Testcase-Name: | Loading of a valid file with validation |
-| Req.-ID: | LF11, LF12, NF12 |
+| Req.-ID: | LF11, LF12 |
 | Description | The test case verifies that the application can load a valid file. |
 
 | Step | Action | Expected result |
@@ -246,7 +247,7 @@ Test data: TD-002-001
 | Testcase-ID: | TC-002-002 |
 | --- | --- |
 | Testcase-Name: | Export of a valid device in a file with validation |
-| Req.-ID: | LF11, LF12, NF12, LF14, LF16 |
+| Req.-ID: | LF11, LF12, LF14, LF16 |
 | Description | The test case verifies that the application can export a valid file. |
 
 | Step | Action | Expected result |
