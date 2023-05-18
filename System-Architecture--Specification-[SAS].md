@@ -3,8 +3,8 @@
 | **Version** | **Date** | **Author** | **Comment** |
 | --- | --- | --- | --- |
 | 0.1 | 13.10.2022 | Fabian Kreuzer | created |
-| 0.2 | 16.10.2022 | Nils Hoffmann | Added points 1-3 |
-| 0.3 | 18.10.2022 | Nils Hoffmann | Rework of some chapters |
+| 0.2 | 16.10.2022 | Fabian Kreuzer | Added points 1-3 |
+| 0.3 | 18.10.2022 | Fabian Kreuzer | Rework of some chapters |
 | 1.0 | 20.10.2022 | Fabian Kreuzer | Visual updates |
 | 1.1 | 13.04.2023 | Fabian Kreuzer | New Version Start |
 | 1.2 | 14.04.2023 | Fabian Kreuzer | Removed previos points 1-3/Redundance|
