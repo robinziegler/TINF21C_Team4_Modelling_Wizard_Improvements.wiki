@@ -165,31 +165,31 @@ All modules have no external data.
 
 | **\<MOD.001\>** | Graphical User Interface |
 | --- | --- |
-| _ **System requirements covered:** _ |NF11: GUI, NF12: Display device in a readable way, LF14: Edit device|
-| _ **Service:** _ | _The graphical user interface is taking input from the user and sending it to the controller by calling event functions._ |
-| _ **Interfaces:** _ | _-__--_ |
-| _ **Modul documentation:** _ | [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.001--Views-(GUI)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.001--Views-(GUI)) |
-| _ **Source Location:** _ | [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/ModellingWizard/UIs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/ModellingWizard/UIs)|
+| **System requirements covered:** |NF11: GUI, NF12: Display device in a readable way, LF14: Edit device|
+| **Service:**| The graphical user interface is taking input from the user and sending it to the controller by calling event functions. |
+| **Interfaces:** | _-__--_ |
+| **Modul documentation:** | [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.001--Views-(GUI)](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.001--Views-(GUI)) |
+| **Source Location:** | [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/ModellingWizard/UIs](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/ModellingWizard/UIs)|
 
 ## \<MOD.002\>: Processes
 
-| _ **\<MOD.002\>** _ |Processes|
+| **\<MOD.002\>** |Processes|
 | --- | --- |
-| _ **System requirements covered:** _ |LF11: Import, LF12: File validation, LF13: Error handling, LF15: Create device, LF16: Export device|
-| _ **Service:** _ | _Logic distribution is handled by the controller. It is reacting to the events triggered by the GUI and takes care of creating the respective objects. Also the input and output functions are implemented in the controller._|
-| _ **Interfaces:** _ | _-__--_ |
-| _ **Modul documentation:** _ |  [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.002--Processes](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.002--Processes) |
-| _ **Source Location:** _ | [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/ModellingWizard/Processes](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/ModellingWizard/Processes)|
+|  **System requirements covered:** |LF11: Import, LF12: File validation, LF13: Error handling, LF15: Create device, LF16: Export device|
+| **Service:** | Logic distribution is handled by the controller. It is reacting to the events triggered by the GUI and takes care of creating the respective objects. Also the input and output functions are implemented in the controller.|
+|  **Interfaces:** | _-__--_ |
+| **Modul documentation:** |  [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.002--Processes](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.002--Processes) |
+| **Source Location:** | [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/ModellingWizard/Processes](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/ModellingWizard/Processes)|
 
 ## \<MOD.003\>: Objects
 
 | **\<MOD.003\>** |Objects|
 | --- | --- |
-| _ **System requirements covered:** _ |NF11: GUI, NF12: Display device in a readable way, LF14: Edit device|
-| _ **Service:** _ | _Logic distribution is handled by the controller. It is reacting to the events triggered by the GUI and takes care of creating the respective objects. Also the input and output functions are implemented in the controller._|
-| _ **Interfaces:** _ | _-__--_ |
-| _ **Modul documentation:** _ |  [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.003--Objects](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.003--Objects) |
-| _ **Source Location:** _ | [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/ModellingWizard/Objects](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/ModellingWizard/Objects)|
+| **System requirements covered:** |NF11: GUI, NF12: Display device in a readable way, LF14: Edit device|
+| **Service:** | Logic distribution is handled by the controller. It is reacting to the events triggered by the GUI and takes care of creating the respective objects. Also the input and output functions are implemented in the controller.|
+| **Interfaces:** | _-__--_ |
+| **Modul documentation:** |  [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.003--Objects](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/wiki/MOD.003--Objects) |
+| **Source Location:** | [https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/ModellingWizard/Objects](https://github.com/robinziegler/TINF21C_Team4_Modelling_Wizard_Improvements/tree/master/SOURCE/ModellingWizard/Objects)|
 
 # Technical Concepts
 
