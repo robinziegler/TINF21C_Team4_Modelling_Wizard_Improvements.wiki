@@ -60,7 +60,7 @@ a proper user manual for the software is missing.
 | -- | -- | -- |
 |Customer|<ul><li>Defines the project framework</li><li>Sets out the customer requirements</li></ul> |<ul><li>Rentschler, Markus  </li><li>Holder, Christian  </li></ul> |
 |Project leader|<ul><li>Control of the distribution of tasks</li><li>Coordination of the members</li><li>Allocation of resources</li></ul> |Robin Ziegler|
-|Project team|<ul><li>Product Manger</li><li>Test Manager</li>System Architect</li><li>Tech. Documentation</li><li>Developer</li><li>Graphical Designer</li></ul>|<ul><li>Maximilian Trumpp</li><li>Michael Grote</li><li>Fabian Kreuzer</li><li>Dana Frey</li><li>Nils Hoffmann</li><li>Sophie Kirschner</li></ul>|
+|Project team|<ul><li>Product Manger</li><li>Test Manager</li><li>System Architect</li><li>Tech. Documentation</li><li>Developer</li><li>Graphical Designer</li></ul>|<ul><li>Maximilian Trumpp</li><li>Michael Grote</li><li>Fabian Kreuzer</li><li>Dana Frey</li><li>Nils Hoffmann</li><li>Sophie Kirschner</li></ul>|
 
 
 # 4. Work Breakdown Structure (PSP)
